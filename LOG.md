@@ -1,6 +1,6 @@
 # Project log and evidence status
 
-## Original notebook run (recorded in `01_pynb.ipynb`)
+## Original notebook run (recorded in `ioi_activation_patching.ipynb`)
 
 The original notebook records an executed GPT-2 Small experiment on a Tesla T4 using Python 3.13.15, PyTorch 2.11.0+cu128, TransformerLens 4.0.0, and Transformers 5.17.0. Its printed output records D0 (100 prompts, seed 0), D1 (held-out template, seed 1), and D2 (held-out lexical list, seed 2), head patching and ablation sweeps, bootstrapped head intervals, cumulative patching, attention visualisations, and whole-MLP interventions.
 

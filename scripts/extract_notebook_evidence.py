@@ -13,7 +13,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "01_pynb.ipynb"
+NOTEBOOK = ROOT / "ioi_activation_patching.ipynb"
 RESULTS = ROOT / "results"
 
 BASELINES = [
@@ -34,7 +34,7 @@ HEADS = [
     (5, 9, .093, .066, .123, .238, .070),
 ]
 EVIDENCE = {
-    "provenance": "Transcribed from printed outputs in 01_pynb.ipynb; this script does not rerun the model.",
+    "provenance": "Transcribed from printed outputs in ioi_activation_patching.ipynb; this script does not rerun the model.",
     "baselines": BASELINES,
     "ranking_agreement": {"d0_patch_vs_zero_spearman": .485, "d0_vs_d1_patch_spearman": .933, "d0_vs_d2_patch_spearman": .912, "d0_d1_top10_overlap": 10, "d0_d2_top10_overlap": 10},
     "cumulative_patching_fraction_gap_removed": [{"k": k, "top_k": top, "random_k": random} for k, top, random in [(1,.38,.00),(2,.52,.06),(3,.69,-.00),(5,.83,.10),(8,1.00,.09),(10,.97,.11),(15,1.00,.13),(20,1.02,.32)]],

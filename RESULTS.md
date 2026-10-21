@@ -2,7 +2,7 @@
 
 ## Evidence source
 
-Every number in this document comes from a printed output cell in [`01_pynb.ipynb`](01_pynb.ipynb). The notebook evidently ran on a Tesla T4, but neither raw tensors nor the referenced `results/` artifacts were committed. Accordingly, this is a **reconciled record of an existing execution**, not a rerun or independent replication.
+Every number in this document comes from a printed output cell in [`ioi_activation_patching.ipynb`](ioi_activation_patching.ipynb). The notebook evidently ran on a Tesla T4, but neither raw tensors nor the referenced `results/` artifacts were committed. Accordingly, this is a **reconciled record of an existing execution**, not a rerun or independent replication.
 
 Run `python3 scripts/extract_notebook_evidence.py` to create the accompanying CSV/JSON tables and recover the four embedded figures. The script never executes the model.
 

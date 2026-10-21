@@ -1,5 +1,5 @@
 {
-  "provenance": "Transcribed from printed outputs in 01_pynb.ipynb; this script does not rerun the model.",
+  "provenance": "Transcribed from printed outputs in ioi_activation_patching.ipynb; this script does not rerun the model.",
   "baselines": [
     {
       "dataset": "D0",

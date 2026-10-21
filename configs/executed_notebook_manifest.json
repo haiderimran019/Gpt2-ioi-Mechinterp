@@ -1,6 +1,6 @@
 {
   "evidence_status": "executed notebook outputs; not independently rerun in this repository checkout",
-  "source_notebook": "01_pynb.ipynb",
+  "source_notebook": "ioi_activation_patching.ipynb",
   "model": "GPT-2 Small",
   "environment_recorded_in_notebook": {
     "python": "3.13.15",

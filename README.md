@@ -1,22 +1,26 @@
-# GPT-2 Small IOI: an audited intervention study
+# How GPT-2 Small Solves Indirect Object Identification
 
-This repository records a first mechanistic-interpretability study of GPT-2 Small on **Indirect Object Identification (IOI)**. The original work is in [`01_pynb.ipynb`](01_pynb.ipynb). This revision makes a crucial distinction: the notebook contains evidence of a completed run, but this checkout does **not** contain its raw tensors or a runnable environment. The reported values below are therefore **stored notebook outputs**, not a newly rerun experiment.
+A mechanistic-interpretability study of **GPT-2 Small** on the Indirect Object Identification (IOI) task — e.g. *"When Mary and John went to the store, John gave a drink to ___"* → **Mary**. Using activation patching and ablation, it measures which attention heads and MLP layers the model actually relies on, and checks whether those findings hold up when the prompts change.
 
-The full paper is [`REPORT.md`](REPORT.md); the concise evidence audit is [`RESULTS.md`](RESULTS.md).
+📄 **[Read the paper (PDF)](output/pdf/gpt2_ioi_research_paper.pdf)** · [Full report](REPORT.md) · [Results audit](RESULTS.md) · [Notebook](ioi_activation_patching.ipynb)
 
-## Current stage
+![Per-head activation patching and zero-ablation heatmaps for GPT-2 Small on IOI](results/figures/notebook_figure_01.png)
 
-The repository now contains the completed evidence based paper, its PDF, the corrected notebook, and the full audit record. The paper is a replication and audit report based on stored notebook outputs. It does not claim a new circuit or a completed head and MLP interaction experiment.
+## Key findings
 
-## What the stored run supports
+- **The model solves the task reliably:** on 100 prompts it prefers the correct name with a mean logit difference of **3.60** (−0.32 when corrupted) and **100%** accuracy.
+- **One head stands out:** patching **L8H6** alone removes **37.9%** of the clean–corrupted gap (bootstrap 95% CI 0.350–0.409).
+- **The ranking is robust:** the same top-10 heads reappear under a reworded template and a new name vocabulary (rank correlations **0.933** and **0.912**).
+- **Known circuit roles reappear:** the top heads include S-inhibition, induction-related, duplicate-token and name-mover heads, and L10H7 / L11H10 show the negative scores expected of negative name movers — consistent with Wang et al. (2022).
+- **MLPs matter too:** patching whole MLP outputs has large effects, especially at layer 0 (0.973) and layer 5 (0.224).
 
-On 100 D0 prompts, the notebook reported a clean IOI logit difference of 3.60, a corrupted value of -0.32, and 100% IO-over-subject accuracy. Corrupted-activation patching ranked L8H6 highest (0.379 fraction of the clean-corrupted gap removed; bootstrap 95% CI [0.350, 0.409]). The ten highest-ranked heads were reproduced exactly in the notebook’s held-out template and lexical-set sweeps (rank correlations 0.933 and 0.912 respectively).
+**Stack:** Python · PyTorch · TransformerLens · NumPy/SciPy · Matplotlib
 
-It also reports broad MLP-output patching effects, especially at layer 0 (0.973) and layer 5 (0.224). This is evidence that those **whole MLP outputs are causally consequential under the stated intervention**. It is not evidence that a particular MLP mediates a particular head: no head-by-MLP factorial or path-patching experiment was run.
+## Evidence status
 
-The notebook also records the canonical role pattern described in earlier IOI work. The patching top ten include S inhibition, induction related, duplicate token, and name mover heads. Negative patching scores for L10H7 and L11H10 have the sign expected for negative name movers. These are role comparisons with prior work, not a new circuit discovery.
+This is a replication and audit report. The numbers above are the **stored outputs of the executed notebook** (run on a Tesla T4); the raw tensors are not in this repository, so nothing here was independently re-run. The report is explicit about what the evidence does and does not support.
 
-In beginner-friendly terms: an intervention temporarily swaps or removes an internal signal and checks whether the model’s answer changes. A “logit difference” is simply the model’s preference for the correct name over the competing name. D0 is the main prompt set, D1 changes the wording, and D2 changes the vocabulary.
+In plain terms: an intervention temporarily swaps or removes an internal signal and checks whether the model's answer changes. A "logit difference" is the model's preference for the correct name over the competing one. D0 is the main prompt set, D1 changes the wording, and D2 changes the vocabulary.
 
 ## What this repository does not claim
 
@@ -28,7 +32,7 @@ In beginner-friendly terms: an intervention temporarily swaps or removes an inte
 ## Files
 
 ```text
-01_pynb.ipynb                         original executed notebook and embedded figures
+ioi_activation_patching.ipynb         original executed notebook and embedded figures
 configs/executed_notebook_manifest.json exact study record and evidence limits
 scripts/extract_notebook_evidence.py   extracts the stored evidence; does not run GPT-2
 results/                               generated CSV/JSON evidence tables and notebook figures
