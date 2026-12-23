@@ -1,0 +1,8 @@
+# For scripts/rerun.py (plain Hugging Face model, CPU is enough)
+torch
+transformers>=5
+numpy
+scipy
+pandas
+matplotlib
+pytest

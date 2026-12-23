@@ -1,0 +1,32 @@
+name: Tests and re-run
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements-rerun.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pytest -q tests
+      - run: python scripts/extract_notebook_evidence.py
+  experiment:
+    # The full experiment takes up to an hour, so it only runs on demand.
+    if: github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements-rerun.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: python scripts/rerun.py --out rerun
+      - uses: actions/upload-artifact@v4
+        with: {name: rerun, path: rerun}

@@ -2,7 +2,7 @@
 
 ## Evidence source
 
-Every number in this document comes from a printed output cell in [`ioi_activation_patching.ipynb`](ioi_activation_patching.ipynb). The notebook evidently ran on a Tesla T4, but neither raw tensors nor the referenced `results/` artifacts were committed. Accordingly, this is a **reconciled record of an existing execution**, not a rerun or independent replication.
+Unless a section says otherwise, every number in this document comes from a printed output cell in [`ioi_activation_patching.ipynb`](ioi_activation_patching.ipynb). The notebook evidently ran on a Tesla T4, but neither raw tensors nor the referenced `results/` artifacts were committed. Accordingly, this is a **reconciled record of an existing execution**, not a rerun or independent replication.
 
 Run `python3 scripts/extract_notebook_evidence.py` to create the accompanying CSV/JSON tables and recover the four embedded figures. The script never executes the model.
 
@@ -45,10 +45,23 @@ Cumulative patching also favored the top-ranked heads over a notebook random bas
 
 The notebook’s whole-output MLP patching sweep ranked L0 (0.973), L5 (0.224), L4 (0.131), L2 (0.095), and L1 (0.082). Its zero-ablation sweep ranked L0 (1.253), L5 (0.321), L7 (0.246), L6 (0.214), and L4 (0.209).
 
-This establishes a useful **follow-up target**, not an interaction discovery. MLP0 is an early layer and may partly re encode token identity, so its high score is not automatically an IOI mechanism. A zero-ablation score above one is an intervention effect beyond the corrupted reference, not a percentage of a circuit. Replacing or zeroing a whole MLP output also changes all of its dimensions, while a head intervention changes one 64 dimensional head output. Because the stored study never patches a head and MLP jointly or tests a route between them, it cannot tell whether L8H6, for example, works through a later MLP, works independently, or is compensated elsewhere.
+This establishes a useful **follow-up target**, not an interaction discovery. MLP0 is an early layer and may partly re encode token identity, so its high score is not automatically an IOI mechanism. A zero-ablation score above one is an intervention effect beyond the corrupted reference, not a percentage of a circuit. Replacing or zeroing a whole MLP output also changes all of its dimensions, while a head intervention changes one 64 dimensional head output. Because the notebook never patches a head and MLP jointly or tests a route between them, it cannot tell whether L8H6, for example, works through a later MLP, works independently, or is compensated elsewhere.
+
+## Independent re-run (December 2026)
+
+[`scripts/rerun.py`](scripts/rerun.py) repeats the study with Hugging Face GPT-2 and PyTorch hooks. Files are in [`results/rerun/`](results/rerun/).
+
+| Check | Notebook | Re-run |
+|---|---|---|
+| D0 clean / corrupted logit difference | 3.60 / −0.32 | 3.599 / −0.324 |
+| Largest gap in any stored head score | – | 0.0005 |
+| Rank correlation D0–D1, D0–D2 | 0.933, 0.912 | 0.933, 0.912 |
+| Top-ten overlap | 10/10, 10/10 | 10/10, 10/10 |
+
+The head-by-MLP test crossed the top 12 heads with all 12 MLPs. Interactions were significant (Holm, p < 0.05) in 88, 90 and 84 of 144 pairs on D0, D1 and D2, and in 65 pairs on all three with the same sign. Eleven of those involve MLP0, where patching the MLP alone already removes 97% of the gap. The clearest remaining pair is L8H6 with MLP5, at about −0.122 on every set. This shows overlap, not a route.
 
 ## Corrections to old prose
 
 - Use D2 \(\rho=0.912\), 10/10 overlap—not the conflicting 0.781, 9/10 claim found in a notebook prose cell.
 - Do not claim external result files exist: the earlier documentation named files absent from this checkout.
-- Do not describe the work as a newly verified complete circuit or an original head–MLP finding.
+- Do not describe the work as a newly verified complete circuit or claim a route from an MLP to a head.
