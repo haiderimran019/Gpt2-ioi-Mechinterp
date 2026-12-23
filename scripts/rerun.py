@@ -69,7 +69,7 @@ class Patcher:
             hooks.append(b.attn.c_proj.register_forward_pre_hook(lambda m, a, i=i: z.__setitem__(i, a[0].clone())))
             hooks.append(b.mlp.register_forward_hook(lambda m, a, out, i=i: mlp.__setitem__(i, out.clone())))
         try:
-            logits = self.model(tokens).logits[:, -1]
+            logits = self.model(tokens, logits_to_keep=1).logits[:, -1]
         finally:
             for h in hooks:
                 h.remove()
@@ -105,7 +105,7 @@ class Patcher:
                 return mlp[layer] if mode == "patch" else self.blocks[layer].mlp.c_proj.bias.expand_as(out)
             hooks.append(self.blocks[layer].mlp.register_forward_hook(swap))
         try:
-            return self.model(tokens).logits[:, -1]
+            return self.model(tokens, logits_to_keep=1).logits[:, -1]
         finally:
             for h in hooks:
                 h.remove()
