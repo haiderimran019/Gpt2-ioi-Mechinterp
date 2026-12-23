@@ -1,0 +1,16 @@
+{
+  "prompts_per_dataset": 100,
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1",
+  "machine": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "max_abs_difference_patch_vs_notebook": 0.0004652538047112409,
+  "max_abs_difference_zero_vs_notebook": 0.00041369805907054413,
+  "spearman_D0_D1": 0.9329917209227555,
+  "spearman_D0_D2": 0.9119001687967206,
+  "pairs_significant": {
+    "D0": 88,
+    "D1": 90,
+    "D2": 84
+  },
+  "pairs_significant_in_all_with_same_sign": 65
+}

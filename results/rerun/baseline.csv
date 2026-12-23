@@ -1,0 +1,4 @@
+dataset,clean_logit_difference,corrupted_logit_difference,io_over_subject_accuracy
+D0,3.5989,-0.3242,1.0
+D1,3.4235,-0.1932,1.0
+D2,3.8757,-0.2261,0.99

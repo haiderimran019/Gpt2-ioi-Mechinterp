@@ -22,10 +22,17 @@ Actions completed:
 - Added the published IOI role comparison, negative mover observations, the L0H9 zero-ablation caveat, the MLP layer-order correction, and the limitations around rank uncertainty and circular cumulative patching.
 - Added a readable PDF at `output/pdf/gpt2_ioi_research_paper.pdf` generated from `REPORT.md`.
 
+## Independent re-run, 23 December 2026
+
+- Added `scripts/rerun.py`, which repeats the study without TransformerLens, and tests for it.
+- Ran it on GitHub Actions (CPU, PyTorch 2.16.0, Transformers 5.27.1). Stored head scores matched to within 0.0005.
+- Ran the head-by-MLP factorial test that the paper had listed as future work, and added the results to the paper.
+- After that run, changed the script to compute only the last position's output. A check with a randomly initialised model gave identical values. The committed results come from the version before this change.
+
 ## Reproducibility status
 
-**Evidence-preserving, not fully reproducible from this checkout.** The code for the original run is present in the notebook, but raw activation caches, per-prompt outcomes, generated figures/tensors, dependency lockfile, and the original runtime are not. A future rerun must create a new dated evidence bundle rather than overwrite these stored results.
+**Reproduced.** The notebook's raw tensors and original runtime are not in this repository. The re-run is separate, saves every per-prompt result, and does not overwrite the stored notebook evidence.
 
 ## Paper status
 
-The repository now contains the finalized paper for this project stage and its PDF. It is a narrow robustness and replication report based on stored notebook measurements. It does not present the unexecuted head-by-MLP factorial test as a finding. It is suitable for public project sharing, but not yet a claim of a new published discovery.
+The paper and its PDF include the re-run and the factorial test. Path patching has not been done, and no new circuit is claimed.

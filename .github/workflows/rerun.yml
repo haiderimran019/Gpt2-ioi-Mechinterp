@@ -17,8 +17,8 @@ jobs:
       - run: python -m pytest -q tests
       - run: python scripts/extract_notebook_evidence.py
   experiment:
-    # The full experiment runs on demand and on pull requests, not on every push.
-    if: github.event_name != 'push'
+    # The full experiment takes up to an hour, so it only runs on demand.
+    if: github.event_name == 'workflow_dispatch'
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 90

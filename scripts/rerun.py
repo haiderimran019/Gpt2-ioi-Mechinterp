@@ -14,7 +14,7 @@ seeds and word lists, which makes them the same prompts.
 
 Every per-prompt logit difference is saved, so any statistic here can be recomputed.
 
-Usage: python scripts/rerun.py [--n 100] [--out results/rerun]     (about 10 minutes on a 4-core CPU)
+Usage: python scripts/rerun.py [--n 100] [--out results/rerun]     (no GPU needed; allow up to an hour on a small CPU)
 """
 from __future__ import annotations
 

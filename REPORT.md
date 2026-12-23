@@ -8,7 +8,7 @@ Haider Imran, independent researcher
 
 ### Author note
 
-This report is written by Haider Imran as an independent research project in mechanistic interpretability. The goal is to explain the work clearly and honestly. The study is based on the outputs saved inside the original notebook in this repository. It is not presented as a new run performed during this documentation update. The original notebook, its printed results, and its embedded figures are the primary evidence.
+This report is written by Haider Imran as an independent research project in mechanistic interpretability. The goal is to explain the work clearly and honestly. Sections 4 and 5 are based on the outputs saved inside the original notebook, unless they say otherwise. Section 5.7 reports an independent run made in December 2026 with separate code, and Section 5.8 reports a new experiment from that run.
 
 ## Abstract
 
@@ -16,7 +16,7 @@ Large language models often produce correct answers without showing us how they 
 
 The original notebook evaluated one main prompt set with 100 examples and two held out prompt sets. The first held out set changed the wording. The second used different names, places, and objects. The notebook reported a clean logit difference of 3.60 on the main set and 100 percent pairwise accuracy. Corrupted activation patching ranked L8H6 as the strongest head, with a score of 0.379 and a bootstrap 95 percent interval from 0.350 to 0.409. The ranking was similar on the held out wording set, with Spearman correlation 0.933 and ten of ten top heads shared. It was also similar on the held out vocabulary set, with correlation 0.912 and ten of ten top heads shared.
 
-The notebook also tested complete MLP outputs. MLP layer 0 and MLP layer 5 had large effects under these interventions. However, the study did not perform a factorial head and MLP experiment or path patching. Therefore, it does not show that a particular MLP carries the effect of a particular attention head. The most careful conclusion is that the stored experiment gives evidence for stable head rankings within a small controlled IOI setting. It does not claim a new circuit or a new head and MLP mechanism.
+The notebook also tested complete MLP outputs. MLP layer 0 and MLP layer 5 had large effects under these interventions. An independent run with a different library reproduced the stored head scores to within 0.0005. It also added a factorial experiment that patched the twelve strongest heads and all twelve MLP layers separately and together. In 65 of 144 pairs the joint effect differed from the sum of the separate effects, in the same direction on all three prompt sets. The clearest case away from MLP0 is L8H6 with MLP5, where the overlap is about a third of the L8H6 effect. This is evidence of interaction, not of a route, because path patching was not performed. The paper does not claim a new circuit.
 
 The top ten heads also line up with roles described in the published IOI circuit work. L8H6, L8H10, L7H9, and L7H3 are commonly described as S inhibition heads. L5H5 and L6H9 are induction related heads, L3H0 is a duplicate token head, and L9H9 and L10H0 are name mover heads. This is a comparison with a published circuit, not a new circuit discovery. The notebook also recorded negative patching scores for L10H7 at negative 0.483 and L11H10 at negative 0.251. In this metric, those scores mean that patching the head increased the clean IO over subject gap. This sign is consistent with negative name mover behavior, but the stored run did not reproduce the full causal analysis from the published work.
 
@@ -46,9 +46,9 @@ The original project started as a learning and replication exercise. It reproduc
 
 The question in this paper is deliberately modest:
 
-> Are attention head intervention rankings stable when the wording and vocabulary of the IOI prompts are changed, and what can the existing MLP results tell us about a possible interaction between attention heads and MLP layers?
+> Are attention head intervention rankings stable when the wording and vocabulary of the IOI prompts are changed, and do the effects of attention heads and MLP layers interact?
 
-The first part can be answered by the stored notebook outputs. The second part cannot be answered fully because a direct head and MLP interaction experiment was not run. Reporting that boundary is part of the result.
+The first part is answered by the notebook outputs and confirmed by the independent run. The second part is answered by the factorial experiment in Section 5.8, which shows interaction but not the path behind it.
 
 ## 2. Prior work
 
@@ -72,7 +72,7 @@ Several lines of work explain why single component interventions can be difficul
 
 These ideas matter for the present MLP results. Removing or replacing one component can change the activation distribution seen by later components. As a result, the effect of removing two components together may be larger or smaller than the sum of their separate effects.
 
-This point motivates the next experiment for this project. A complete head and MLP study must test the two components alone and together. The existing notebook does not contain those four condition comparisons for any selected head and MLP pair.
+This point motivates the next experiment for this project. A complete head and MLP study must test the two components alone and together. The original notebook does not contain those comparisons. Section 5.8 adds them.
 
 ### 2.4 How this project fits the literature
 
@@ -100,7 +100,7 @@ The first expectation was that some heads would be more important than others, b
 
 The notebook records GPT 2 Small with 12 transformer layers and 12 attention heads in each layer. It records Python 3.13.15, PyTorch 2.11.0 with CUDA 12.8, TransformerLens 4.0.0, Transformers 5.17.0, and a Tesla T4 GPU.
 
-These details come from the notebook output. The current repository does not contain the original machine image, activation caches, or a dependency lock file. For that reason, this paper calls the measurements stored notebook results rather than a fresh independent replication.
+These details come from the notebook output. The current repository does not contain the original machine image, activation caches, or a dependency lock file. For that reason, this paper calls them stored notebook results. The independent run in Section 5.7 used PyTorch 2.16.0 on a CPU and Transformers 5.27.1, without TransformerLens.
 
 ### 4.2 Prompt sets
 
@@ -134,7 +134,7 @@ The notebook also set each head output to zero one at a time. This tests a diffe
 
 ### 4.6 Bootstrap intervals
 
-The notebook calculated bootstrap 95 percent intervals for the strongest D0 patching scores. The interval estimates the variation produced by resampling the prompt examples. The original prompt level values are not present as a separate file in this checkout, so the intervals are preserved as reported results and cannot be independently recalculated here.
+The notebook calculated bootstrap 95 percent intervals for the strongest D0 patching scores. The interval estimates the variation produced by resampling the prompt examples. The original prompt level values are not present as a separate file in this checkout, so the notebook intervals are preserved as reported. The independent run saves every prompt level value, and its intervals can be recalculated.
 
 ### 4.7 Cumulative patching
 
@@ -200,6 +200,30 @@ These values show that whole MLP outputs can have large effects on the chosen lo
 
 The stored results also do not answer which heads provide information to an MLP, whether the MLP acts before or after a head’s contribution, or whether another component compensates for the intervention.
 
+### 5.7 Independent run
+
+The study was run again with separate code. It used the Hugging Face GPT 2 model with plain PyTorch hooks, while the notebook used TransformerLens. The prompts came from the same seeds and word lists. For the ten heads stored from the notebook, the largest difference was 0.0005 for patching and 0.0004 for zero ablation. The rank correlations were 0.933 between D0 and D1 and 0.912 between D0 and D2, and all ten top heads were shared in both comparisons. These match the notebook.
+
+The run also measured how certain the top ten is. The prompts were resampled 2,000 times and the heads were ranked again each time. The first nine heads stayed in the top ten in at least 94 percent of resamples on every prompt set. L5H9, in tenth place, stayed in 88 percent on D0, 52 percent on D1, and 97 percent on D2. Tenth place is therefore close to a tie.
+
+### 5.8 Head and MLP factorial experiment
+
+The twelve heads with the highest D0 patching scores were crossed with all twelve MLP layers. For each of the 144 pairs, the head was patched alone, the MLP was patched alone, and both were patched together on the same prompts. The interaction is the joint effect minus the two separate effects, as a share of the clean to corrupted gap. A negative value means the two overlap. Each pair was tested with a paired t test, with Holm correction over the 144 pairs in each prompt set. Heads were chosen on D0, so D1 and D2 are the fairer test.
+
+The interaction differed from zero in 88 pairs on D0, 90 on D1, and 84 on D2. In 65 pairs it was significant with the same sign on all three.
+
+| Pair | D0 | D1 | D2 |
+| --- | --- | --- | --- |
+| L8H6 and MLP5 | -0.122 | -0.122 | -0.123 |
+| L6H9 and MLP5 | -0.092 | -0.078 | -0.072 |
+| L9H9 and MLP5 | -0.078 | -0.065 | -0.059 |
+| L8H6 and MLP4 | -0.079 | -0.069 | -0.050 |
+| L0H1 and MLP1 | 0.048 | 0.064 | 0.092 |
+
+Pairs with MLP0 have the largest values, such as -0.365 for L8H6, but they say little. Patching MLP0 alone already removes 97 percent of the gap, so a head has almost nothing left to remove. Eleven of the 65 consistent pairs involve MLP0, and 54 do not.
+
+The L8H6 and MLP5 overlap is about a third of the L8H6 effect of 0.379. When MLP5 carries the corrupted signal, part of what patching L8H6 would do has already happened.
+
 ## 6. Discussion
 
 ### 6.1 What the results mean in simple terms
@@ -214,21 +238,21 @@ The results do not tell us that the model has one small independent circuit in w
 
 The MLP finding is a useful starting point for a stronger follow up study. A beginner might look at a strong L8H6 head score and a strong MLP5 score and conclude that L8H6 must send its information through MLP5. That is not only untested but also has the causal direction backwards. In a GPT 2 block, attention is computed before that block’s MLP. An L8H6 output can directly influence MLP8 or later through the residual stream, but it cannot send information backwards into MLP5. MLP5 could influence a later head, or both components could matter independently. The apparent effect could also involve a different residual stream route or compensation by other heads.
 
-The correct next test is a factorial intervention. For one selected head and one selected MLP, measure four conditions on the same prompts. The first condition leaves both components unchanged. The second intervenes on the head only. The third intervenes on the MLP only. The fourth intervenes on both. The combined effect can then be compared with the sum of the two separate effects.
+The factorial intervention in Section 5.8 tests this. For one selected head and one selected MLP, measure four conditions on the same prompts. The first condition leaves both components unchanged. The second intervenes on the head only. The third intervenes on the MLP only. The fourth intervenes on both. The combined effect can then be compared with the sum of the two separate effects.
 
-If the combined effect is reliably larger or smaller than the additive expectation, that would be evidence of an interaction. It would still not fully explain the mechanism. Path patching and additional controls would be needed to determine the direction of information flow.
+The combined effect was reliably smaller than the sum for L8H6 and MLP5. MLP5 comes before layer 8, so any influence between them must run from MLP5 to L8H6. That fits a picture in which L8H6 reads something MLP5 helped to write. It is not proof. Overlap can also come from layer normalisation, from self repair by other heads [3], or from both components feeding the same later heads. Path patching from MLP5 into L8H6 would separate these explanations.
 
 ### 6.3 Relationship to prior IOI research
 
 The result is consistent with the broader picture from Wang et al. [1], where multiple heads with different roles contribute to IOI. The present top ten can be mapped cautiously onto that published picture: L8H6, L8H10, L7H9, and L7H3 match the S inhibition group; L5H5 and L6H9 match induction related support; L3H0 matches duplicate token detection; and L9H9 and L10H0 match name mover roles. The negative scores for L10H7 and L11H10 also agree in sign with the published negative name mover group. This is a role comparison, not a replacement for the published circuit analysis. Wang and colleagues used a wider set of causal tests and evaluated their explanation using faithfulness, completeness, and minimality.
 
-The result also fits the warning from ACDC [2] and related work [3, 4]. Finding components with large marginal effects is an important step, but a circuit explanation requires studying connections and interactions. The current project has completed the component ranking stage and is ready for a carefully designed interaction study.
+The result also fits the warning from ACDC [2] and related work [3, 4]. Finding components with large marginal effects is an important step, but a circuit explanation requires studying connections and interactions. The current project has completed the component ranking stage and a first interaction test. It has not studied connections directly.
 
 ## 7. Limitations
 
-### 7.1 Stored output rather than independent rerun
+### 7.1 What the independent run does and does not check
 
-The largest limitation is evidence provenance. The numerical values come from the original notebook’s printed outputs. The current checkout does not include raw activation caches, per prompt intervention values, or the old result tensor files named in earlier documentation. The new JSON and CSV files are a transparent transcription of the notebook output. They are not newly generated model measurements.
+The original notebook did not save its raw activations or prompt level values. The independent run now does, and it agrees with the notebook. Because it uses the same prompts and the same pretrained model, it checks the code and the library. It does not add evidence from new prompts or new models.
 
 ### 7.2 Small and artificial prompt distribution
 
@@ -236,7 +260,7 @@ Each dataset contains 100 controlled prompts. The templates are short, and the l
 
 ### 7.3 One model and one recorded run
 
-Only GPT 2 Small is represented. The notebook records one seed for each dataset. The results do not measure variation across independently loaded model copies, training checkpoints, random seeds, or model sizes.
+Only GPT 2 Small is represented. The study uses one seed for each dataset. The results do not measure variation across independently loaded model copies, training checkpoints, random seeds, or model sizes.
 
 ### 7.4 Marginal interventions are not a complete circuit
 
@@ -244,11 +268,11 @@ The head scores are marginal effects. They do not reveal all important edges. Th
 
 ### 7.5 Ranking uncertainty and held out evaluation
 
-The stored notebook gives bootstrap intervals for several D0 head scores, but it does not give confidence intervals for the Spearman correlations, uncertainty for top ten overlap, or a same template new seed noise ceiling. It also does not evaluate the D0 selected top k sets on D1 and D2. Therefore, the reported stability is descriptive. A stronger study would predefine an instability threshold, report rank uncertainty, use top k agreement and scatter plots, and evaluate selected sets on held out data.
+The stored notebook gives bootstrap intervals for several D0 head scores, and the independent run adds how often each head stays in the top ten. There are still no confidence intervals for the Spearman correlations and no same template new seed noise ceiling. The study also does not evaluate the D0 selected top k sets on D1 and D2. Therefore, the reported stability is descriptive. A stronger study would predefine an instability threshold and evaluate selected sets on held out data.
 
-### 7.6 No direct head and MLP interaction test
+### 7.6 Interaction is not a path
 
-The central uncompleted experiment is a joint intervention design. Since it was not run, the paper does not claim that any particular head works through any particular MLP layer. This limitation is not a failure of the project. It identifies a precise next experiment.
+The factorial experiment shows that some heads and MLP layers overlap. It does not show that information travels from one to the other. Path patching was not run. The interaction is also measured only for replacement with corrupted activations, and other interventions could give different values.
 
 ### 7.7 Historical documentation errors
 
@@ -258,21 +282,21 @@ The original repository contained conflicting prose about the D2 correlation and
 
 The original notebook remains the historical source. The manifest in `configs/executed_notebook_manifest.json` records the model, data splits, metric, interventions, and known evidence limits. The extractor script creates `results/executed_notebook_evidence.json`, `results/baseline_summary.csv`, and `results/head_patching_summary.csv`. It also extracts the four figures embedded in the notebook.
 
-The README explains how a reader can materialise this evidence without downloading a model. A future replication should preserve every prompt, every per prompt logit difference, every intervention value, the full software environment, and the random seeds. It should also save the exact model identifier and checksum. The generated PDF is stored at `output/pdf/gpt2_ioi_research_paper.pdf` and is built from this report by `scripts/build_paper_pdf.py`.
+The independent run is in `scripts/rerun.py`, with tests in `tests`. Its results are in `results/rerun`, including every prompt level logit difference. The generated PDF is stored at `output/pdf/gpt2_ioi_research_paper.pdf` and is built from this report by `scripts/build_paper_pdf.py`.
 
 ## 9. Conclusion
 
-This project provides a clear and limited result. In the stored GPT 2 Small IOI experiment, corrupted activation patching produced a stable attention head ranking across one held out wording template and one held out vocabulary set. The main D0 result identified L8H6 as the strongest head, and the top ten overlap was complete in both held out comparisons.
+This project provides a clear and limited result. In GPT 2 Small on the IOI task, corrupted activation patching produced a stable attention head ranking across one held out wording template and one held out vocabulary set. The main D0 result identified L8H6 as the strongest head, and the top ten overlap was complete in both held out comparisons. A separate implementation gave the same scores.
 
-The experiment also showed that whole MLP interventions can strongly affect the same metric. That observation motivates a head and MLP interaction study, but it does not establish one. The honest contribution of this paper is therefore a documented robustness and replication result with a clear boundary between measured evidence and planned work.
+The experiment also showed that whole MLP interventions can strongly affect the same metric. The factorial experiment then showed that heads and MLP layers often overlap instead of adding up, most clearly for L8H6 and MLP5. The contribution of this paper is a documented replication, a check of how stable its ranking is, and a first measurement of those interactions.
 
-The next research decision is to choose whether to submit this as a replication and audit report or to run and document the factorial interaction experiment first. Either choice can be scientifically useful. The important requirement is that the final paper should say exactly what was measured, what was inferred, and what remains unknown.
+The next experiment is path patching from MLP5 into L8H6. It would show whether their overlap is a direct route or a side effect of something both share.
 
 ## Acknowledgements and credit
 
 This project builds on the IOI task and mechanistic interpretability methods developed by earlier researchers. Special credit goes to Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, and Jacob Steinhardt for the original GPT 2 Small IOI circuit study. Credit also goes to Arthur Conmy and his coauthors for ACDC, and to the Transformer Circuits authors for the discussion of induction heads and interactions in models with MLPs.
 
-The software used by the original notebook included TransformerLens and Hugging Face Transformers. The current repository preserves the original notebook rather than claiming that the present documentation update independently reproduced its execution.
+The software used by the original notebook included TransformerLens and Hugging Face Transformers. The original notebook is preserved unchanged, and the independent run is kept separately.
 
 ## References
 
