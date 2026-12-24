@@ -2,7 +2,7 @@
 
 This literature review is divided into two related areas: **mechanistic interpretability** and **relational learning**.
 
-The first two papers focus on understanding and discovering internal computational circuits in neural networks. The third explores a different but related question: how neural networks can learn from structured relationships in data.
+The first four papers focus on understanding and discovering internal computational circuits in neural networks. The last one explores a different but related question: how neural networks can learn from structured relationships in data.
 
 ---
 
@@ -54,7 +54,7 @@ Focus:
 **Main question:**
 Can other components change their behavior after one component is ablated?
 
-[Paper →](https://arxiv.org/abs/2307.15771)
+[Paper →](https://arxiv.org/abs/2307.15771) · [My notes →](./Hydra_2023.md)
 
 ### Heimersheim and Nanda (2024)
 
@@ -68,7 +68,7 @@ Focus:
 **Main question:**
 What can activation patching scores support, and what common conclusions go beyond the evidence?
 
-[Paper →](https://arxiv.org/abs/2404.15255)
+[Paper →](https://arxiv.org/abs/2404.15255) · [My notes →](./activation-patching_Heimersheim_Nanda_2024.md)
 
 ---
 
