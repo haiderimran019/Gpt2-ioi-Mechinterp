@@ -8,7 +8,7 @@ on:
       script:
         description: Which experiment to run
         type: choice
-        options: [path_patch, rerun, try_prompt]
+        options: [path_patch, rerun, new_prompts, try_prompt]
         default: path_patch
 permissions:
   contents: read

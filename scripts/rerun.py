@@ -157,6 +157,11 @@ def drop(r, edited) -> np.ndarray:
     return (r["clean"].mean() - edited.mean(-1)) / (r["clean"].mean() - r["corrupt"].mean())
 
 
+def resampled_heads(r, boots) -> np.ndarray:
+    """Every head's patch score on each bootstrap resample of the prompts."""
+    return np.stack([(r["clean"][i].mean() - r["head_patch"][..., i].mean(-1)) / (r["clean"][i].mean() - r["corrupt"][i].mean()) for i in boots])
+
+
 def holm(p: np.ndarray) -> np.ndarray:
     flat = p.ravel()
     order = np.argsort(flat)
@@ -220,8 +225,7 @@ def main() -> None:
 
     rows = []
     for k, (_, r) in raw.items():
-        gap = lambda i: r["clean"][i].mean() - r["corrupt"][i].mean()
-        b = np.stack([(r["clean"][i].mean() - r["head_patch"][..., i].mean(-1)) / gap(i) for i in boots])
+        b = resampled_heads(r, boots)
         lo, hi = np.quantile(b, [0.025, 0.975], axis=0)
         ranks = (-b.reshape(len(b), -1)).argsort(1).argsort(1).reshape(b.shape)
         zero = drop(r, r["head_zero"])
