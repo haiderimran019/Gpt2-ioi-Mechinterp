@@ -8,7 +8,7 @@ Haider Imran, independent researcher
 
 ### Author note
 
-This report is written by Haider Imran as an independent research project in mechanistic interpretability. The goal is to explain the work clearly and honestly. Sections 4 and 5 are based on the outputs saved inside the original notebook, unless they say otherwise. Section 5.7 reports an independent run made in December 2026 with separate code, and Section 5.8 reports a new experiment from that run.
+This report is written by Haider Imran as an independent research project in mechanistic interpretability. The goal is to explain the work clearly and honestly. Sections 4 and 5 are based on the outputs saved inside the original notebook, unless they say otherwise. Section 5.7 reports an independent run made in December 2026 with separate code. Sections 5.8 to 5.10 report three new experiments built on that code.
 
 ## Abstract
 
@@ -17,6 +17,8 @@ Large language models often produce correct answers without showing us how they 
 The original notebook evaluated one main prompt set with 100 examples and two held out prompt sets. The first held out set changed the wording. The second used different names, places, and objects. The notebook reported a clean logit difference of 3.60 on the main set and 100 percent pairwise accuracy. Corrupted activation patching ranked L8H6 as the strongest head, with a score of 0.379 and a bootstrap 95 percent interval from 0.350 to 0.409. The ranking was similar on the held out wording set, with Spearman correlation 0.933 and ten of ten top heads shared. It was also similar on the held out vocabulary set, with correlation 0.912 and ten of ten top heads shared.
 
 The notebook also tested complete MLP outputs. MLP layer 0 and MLP layer 5 had large effects under these interventions. An independent run with a different library reproduced the stored head scores to within 0.0005. It also added a factorial experiment that patched the twelve strongest heads and all twelve MLP layers separately and together. In 65 of 144 pairs the joint effect differed from the sum of the separate effects, in the same direction on all three prompt sets. The clearest case away from MLP0 is L8H6 with MLP5, where the overlap is about a third of the L8H6 effect. Path patching then showed that part of this overlap is a direct route. MLP5 feeds L8H6 directly with about 7 percent of the gap, while the induction head L5H5 is its largest input at 21 to 23 percent. The paper does not claim a new circuit.
+
+Finally, the ranking was tested on eight new sentence types with a rule fixed before the run. The rule asked for at least eight of the ten top heads and a rank correlation of at least 0.8 with the main set. GPT 2 Small could do the task on seven of the eight, and the ranking did not pass on any of them. Five of the seven kept eight or more of the top heads, but the correlations ran from 0.64 to 0.79. Fresh prompts with the original wording gave 0.97. The group of strong heads mostly carries over to new wording. The full ranking, and the first place of L8H6, do not.
 
 The top ten heads also line up with roles described in the published IOI circuit work. L8H6, L8H10, L7H9, and L7H3 are commonly described as S inhibition heads. L5H5 and L6H9 are induction related heads, L3H0 is a duplicate token head, and L9H9 and L10H0 are name mover heads. This is a comparison with a published circuit, not a new circuit discovery. The notebook also recorded negative patching scores for L10H7 at negative 0.483 and L11H10 at negative 0.251. In this metric, those scores mean that patching the head increased the clean IO over subject gap. This sign is consistent with negative name mover behavior, but the stored run did not reproduce the full causal analysis from the published work.
 
@@ -48,7 +50,7 @@ The question in this paper is deliberately modest:
 
 > Are attention head intervention rankings stable when the wording and vocabulary of the IOI prompts are changed, and do the effects of attention heads and MLP layers interact?
 
-The first part is answered by the notebook outputs and confirmed by the independent run. The second part is answered by the factorial experiment in Section 5.8, which shows interaction but not the path behind it.
+The first part is answered for one small rewording by the notebook outputs and confirmed by the independent run. Section 5.10 asks it again with eight larger changes of wording and gets a different answer. The second part is answered by the factorial experiment in Section 5.8, which shows interaction but not the path behind it.
 
 ## 2. Prior work
 
@@ -146,7 +148,7 @@ The notebook repeated the patching and zero ablation idea for the post activatio
 
 ### 4.9 Evidence preservation
 
-The original notebook is preserved without edits. The new script `scripts/extract_notebook_evidence.py` copies the printed numerical record into JSON and CSV files and extracts the four non empty figures embedded in the notebook. The script does not load a model and does not create new measurements.
+The code and outputs of the original notebook are preserved. Only prose cells that contradicted the printed output were corrected, as Section 7.7 explains. The script `scripts/extract_notebook_evidence.py` copies the printed numerical record into JSON and CSV files and extracts the four non empty figures embedded in the notebook. The script does not load a model and does not create new measurements.
 
 ## 5. Results
 
@@ -244,11 +246,53 @@ Holding L8H6 at its clean output while MLP5 is patched shows how much of MLP5's 
 
 Further along, L8H6 feeds the name mover heads L9H9 (0.124, 0.101 and 0.083) and L10H0 (0.072, 0.085 and 0.074) directly. Of the 1,013 paths, 290 were significant with the same sign on all three sets. Most of these are very small.
 
+### 5.10 New wording
+
+D1 changed only a few words of the main template. This experiment changed the structure. Eight new templates were written, with 100 prompts each and the same names, places, and objects as D0. A control set called C0 kept the D0 template and drew 100 fresh prompts, to show how much the ranking moves from sampling alone.
+
+| Set | Template |
+| --- | --- |
+| C0 | When {first} and {second} went to the {place}, {subject} gave a {object} to |
+| W1 | Then {first} and {second} had a long argument, and afterwards {subject} said to |
+| W2 | Yesterday {first} and {second} were working at the {place}. Later {subject} decided to give a {object} to |
+| W3 | While {first} was waiting at the {place}, {second} walked in. After a minute {subject} offered a {object} to |
+| W4 | The {object} was found at the {place} by {first} and {second}, so {subject} handed it to |
+| W5 | Earlier today {first} and {second} met at the {place}. It was cold, the rain had not stopped, and nobody else was there. Before leaving, {subject} lent a {object} to |
+| W6 | I think {first} and {second} are at the {place} because {subject} wanted to buy a {object} for |
+| W7 | Question: {first} and {second} were at the {place} and {subject} gave a {object} to someone. Who was it? Answer: |
+| W8 | The long meeting at the {place} had tired out {first} and {second}, and in the end {subject} left the {object} with |
+
+The rule was written into the script and committed before the experiment ran. A wording is testable if the model prefers the right name on at least 90 percent of prompts and the clean to corrupted gap is at least 1 logit. The ranking holds on a wording if at least eight of the top ten D0 heads stay in its top ten and the Spearman correlation with D0 over all 144 heads is at least 0.8. It holds in general only if it holds on every testable wording and at least six are testable. The thresholds are a judgement. D1 and D2 had scored ten of ten, with 0.93 and 0.91.
+
+| Set | Accuracy | Top ten kept | Correlation with D0 | 95% interval | Rank of L8H6 | Holds |
+| --- | --- | --- | --- | --- | --- | --- |
+| C0 | 99% | 10 | 0.973 | 0.946 to 0.977 | 1 | yes |
+| W1 | 94% | 9 | 0.726 | 0.686 to 0.741 | 3 | no |
+| W2 | 97% | 10 | 0.726 | 0.687 to 0.754 | 2 | no |
+| W3 | 91% | 7 | 0.768 | 0.719 to 0.775 | 17 | no |
+| W4 | 98% | 8 | 0.642 | 0.583 to 0.682 | 1 | no |
+| W5 | 98% | 10 | 0.794 | 0.763 to 0.801 | 1 | no |
+| W6 | 94% | 9 | 0.766 | 0.736 to 0.788 | 1 | no |
+| W7 | 61% | 6 | 0.431 | 0.360 to 0.475 | 8 | not testable |
+| W8 | 94% | 7 | 0.766 | 0.714 to 0.786 | 3 | no |
+
+![Ranks and scores of the ten strongest D0 heads on every wording](results/new_prompts/top_heads.png)
+
+Seven wordings were testable and the ranking held on none of them, so the answer under the rule is no. W5 missed the correlation threshold by less than 0.01. The intervals come from resampling the prompts of each set, which adds noise, so they sit slightly low.
+
+The two parts of the rule disagree. Five of the seven testable wordings kept at least eight of the top ten heads. Four heads, L5H5, L7H9, L8H10, and L3H0, were in the top ten on all seven. Every testable wording failed on the correlation.
+
+L8H6 was first on three of the seven testable wordings. Its largest change was on W3, where the two names are introduced in separate clauses. There it fell from 0.379 to 0.031 (95% CI 0.018 to 0.042), while L8H10 took first place with 0.321. The name mover L9H9 also fell to 0.016 on that set. The model still solved the task on 91 percent of these prompts, so it was relying more on other heads.
+
+W7 asks the question directly. GPT 2 Small preferred the right name on only 61 percent of prompts, and the gap was 0.19 logits. Dividing by such a small gap gives scores above one, and they should not be read as importance.
+
+One check was added after seeing the result, so it explains the outcome and does not change it. The 144 heads were split into the 30 with the largest D0 scores and the other 114. On the testable wordings the correlation was 0.81 to 0.97 within the 30 and 0.47 to 0.60 within the 114. On the control it was 0.95 even within the 114. Most of those heads have scores close to zero on D0, and their order changes with the wording. The strong heads agree much better.
+
 ## 6. Discussion
 
 ### 6.1 What the results mean in simple terms
 
-The strongest simple conclusion is that the same small group of attention heads remained important when the prompt wording and vocabulary were changed in the two ways tested by the notebook. The model’s behavior was also stable at the basic level. It preferred the correct indirect object on nearly every example.
+The strongest simple conclusion is that the same small group of attention heads remained important when the prompt wording and vocabulary were changed in the two ways tested by the notebook. Section 5.10 shows the limit of that conclusion. With larger changes of structure, most of the group stays important, but the order changes and a leading head can almost drop out. On the three original sets the model’s behavior was also stable at the basic level. It preferred the correct indirect object on nearly every example.
 
 In ordinary language, this means that the result did not appear to be caused only by one exact sentence or one small list of names. The model seems to use internal signals that are useful for the relation being tested.
 
@@ -272,11 +316,11 @@ The result also fits the warning from ACDC [2] and related work [3, 4]. Finding 
 
 ### 7.1 What the independent run does and does not check
 
-The original notebook did not save its raw activations or prompt level values. The independent run now does, and it agrees with the notebook. Because it uses the same prompts and the same pretrained model, it checks the code and the library. It does not add evidence from new prompts or new models.
+The original notebook did not save its raw activations or prompt level values. The independent run now does, and it agrees with the notebook. Because it uses the same prompts and the same pretrained model, it checks the code and the library. It does not add evidence from new prompts or new models. Section 5.10 adds new prompts, but the model is the same.
 
 ### 7.2 Small and artificial prompt distribution
 
-Each dataset contains 100 controlled prompts. The templates are short, and the lexical lists are curated. This is appropriate for a first study because it reduces unwanted variation. It also limits the scope of the result. The paper cannot claim that the ranking holds for ordinary prose, other languages, other tasks, or larger models.
+Each dataset contains 100 controlled prompts. The templates are short, including the eight in Section 5.10, which were written by hand and are not a sample of natural text. The factorial and path patching experiments were not repeated on them. The lexical lists are curated. This is appropriate for a first study because it reduces unwanted variation. It also limits the scope of the result. The paper cannot claim that the ranking holds for ordinary prose, other languages, other tasks, or larger models.
 
 ### 7.3 One model and one recorded run
 
@@ -288,7 +332,7 @@ The head scores are marginal effects. They do not reveal all important edges. Th
 
 ### 7.5 Ranking uncertainty and held out evaluation
 
-The stored notebook gives bootstrap intervals for several D0 head scores, and the independent run adds how often each head stays in the top ten. There are still no confidence intervals for the Spearman correlations and no same template new seed noise ceiling. The study also does not evaluate the D0 selected top k sets on D1 and D2. Therefore, the reported stability is descriptive. A stronger study would predefine an instability threshold and evaluate selected sets on held out data.
+The stored notebook gives bootstrap intervals for several D0 head scores, and the independent run adds how often each head stays in the top ten. Section 5.10 adds intervals for its own correlations, a control set with the same template and a new seed, and a threshold fixed in advance. The correlations for D1 and D2 were reported without a threshold, so that comparison is descriptive. The intervals treat the D0 ranking as fixed, although it also comes from 100 prompts. The study does not evaluate the D0 selected top k sets, patched together, on any other set.
 
 ### 7.6 Interaction is not a path
 
@@ -300,23 +344,25 @@ The original repository contained conflicting prose about the D2 correlation and
 
 ## 8. Reproducibility and project files
 
-The original notebook remains the historical source. The manifest in `configs/executed_notebook_manifest.json` records the model, data splits, metric, interventions, and known evidence limits. The extractor script creates `results/executed_notebook_evidence.json`, `results/baseline_summary.csv`, and `results/head_patching_summary.csv`. It also extracts the four figures embedded in the notebook.
+The original notebook remains the historical source. The manifest in `results/executed_notebook_manifest.json` records the model, data splits, metric, interventions, and known evidence limits. The extractor script creates `results/executed_notebook_evidence.json`, `results/baseline_summary.csv`, and `results/head_patching_summary.csv`. It also extracts the four figures embedded in the notebook.
 
-The independent run is in `scripts/rerun.py`, with tests in `tests`. Its results are in `results/rerun`, including every prompt level logit difference. Path patching is in `scripts/path_patch.py`, with results in `results/path_patching`. The generated PDF is stored at `output/pdf/gpt2_ioi_research_paper.pdf` and is built from this report by `scripts/build_paper_pdf.py`.
+The independent run is in `scripts/rerun.py`, with tests in `tests`. Its results are in `results/rerun`, including every prompt level logit difference. Path patching is in `scripts/path_patch.py`, with results in `results/path_patching`. The new wording experiment is in `scripts/new_prompts.py`, with every prompt and prompt level value in `results/new_prompts`. The generated PDF is stored at `output/pdf/gpt2_ioi_research_paper.pdf` and is built from this report by `scripts/build_paper_pdf.py`.
 
 ## 9. Conclusion
 
 This project provides a clear and limited result. In GPT 2 Small on the IOI task, corrupted activation patching produced a stable attention head ranking across one held out wording template and one held out vocabulary set. The main D0 result identified L8H6 as the strongest head, and the top ten overlap was complete in both held out comparisons. A separate implementation gave the same scores.
 
+That stability did not extend to eight sentence types with a different structure. Under a rule fixed in advance, the full ranking held on none of the seven that the model could solve. Most of the strong heads carried over, but their order did not, and L8H6 lost nearly all its effect on one wording.
+
 The experiment also showed that whole MLP interventions can strongly affect the same metric. The factorial experiment then showed that heads and MLP layers often overlap instead of adding up, most clearly for L8H6 and MLP5. Path patching showed that MLP5 feeds L8H6 directly, but that L8H6 reads mainly from the induction heads L5H5 and L6H9. The contribution of this paper is a documented replication, a check of how stable its ranking is, and a measurement of those interactions and routes.
 
-The next experiment is to repeat the path analysis on new prompts with more varied wording. Every experiment here uses the same three sets of template sentences.
+The next experiment is to repeat the path analysis on the wording where L8H6 drops out. That would show whether L8H10 receives the same signal through the same route, or whether the model solves that sentence in another way.
 
 ## Acknowledgements and credit
 
 This project builds on the IOI task and mechanistic interpretability methods developed by earlier researchers. Special credit goes to Kevin Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, and Jacob Steinhardt for the original GPT 2 Small IOI circuit study. Credit also goes to Arthur Conmy and his coauthors for ACDC, and to the Transformer Circuits authors for the discussion of induction heads and interactions in models with MLPs.
 
-The software used by the original notebook included TransformerLens and Hugging Face Transformers. The original notebook is preserved unchanged, and the independent run is kept separately.
+The software used by the original notebook included TransformerLens and Hugging Face Transformers. The code and outputs of the original notebook are preserved, and the independent run is kept separately.
 
 ## References
 
@@ -328,7 +374,7 @@ The software used by the original notebook included TransformerLens and Hugging 
 
 [4] Stefan Heimersheim and Neel Nanda. “How to use and interpret activation patching.” 2024. [https://arxiv.org/abs/2404.15255](https://arxiv.org/abs/2404.15255)
 
-[5] Christopher Olsson and colleagues. “In Context Learning and Induction Heads.” Transformer Circuits Thread, 2022. [https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html)
+[5] Catherine Olsson and colleagues. “In Context Learning and Induction Heads.” Transformer Circuits Thread, 2022. [https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html)
 
 [6] TransformerLens documentation and source project. “TransformerLens.” [https://github.com/TransformerLensOrg/TransformerLens](https://github.com/TransformerLensOrg/TransformerLens)
 

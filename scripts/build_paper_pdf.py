@@ -66,7 +66,7 @@ def make_styles(font: str, bold_font: str):
 
 def column_widths(rows: list[list[str]]) -> list[float]:
     """Share the page width out by the longest text in each column, within limits."""
-    longest = [min(max(max(len(x) for x in col), 8), 34) for col in zip(*rows)]
+    longest = [min(max(max(len(x) for x in col), 10), 34) for col in zip(*rows)]
     return [PAGE_WIDTH * n / sum(longest) for n in longest]
 
 
