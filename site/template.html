@@ -18,6 +18,8 @@ section{background:var(--card);border:1px solid var(--grid);border-radius:12px;p
 .map{display:grid;gap:2px;margin-top:14px;font-size:11.5px;font-variant-numeric:tabular-nums}.map span{color:var(--ink2);display:grid;place-items:center;min-width:0}.map .l{justify-content:end;padding-right:6px}
 .map button{appearance:none;border:0;border-radius:3px;aspect-ratio:1.25;min-width:0;padding:0;font:inherit;color:var(--ink);cursor:pointer;overflow:hidden}.map button:focus-visible,.map button[aria-pressed=true]{outline:2.5px solid var(--ink);outline-offset:1px;z-index:1}
 .map button:disabled{cursor:default}@media(max-width:560px){.map button,.map .n{font-size:0}.map .n{font-size:10px}}
+#words button{aspect-ratio:1.5;font-size:12px}#words .n{font-size:11.5px}#words button.in{font-weight:700}#words button[aria-pressed=true]:not(:focus-visible){outline-width:1.5px}#words button.off{opacity:.6}@media(max-width:560px){#words button{font-size:10px;aspect-ratio:.95}#words .n{font-size:10px}}
+.quote{font-size:16px;margin:10px 0 4px}.quote b{border-bottom:2px solid var(--s1)}
 .key{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);margin-top:12px}.key i{flex:0 1 180px;height:10px;border-radius:3px;background:linear-gradient(90deg,var(--neg),var(--mid),var(--pos))}
 .big{font-size:40px;line-height:1.1;letter-spacing:-.03em;font-weight:700;margin:4px 0 8px}.big small{font-size:15px;font-weight:400;letter-spacing:0;color:var(--ink2)}
 table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 6px;border-bottom:1px solid var(--grid)}th:first-child,td:first-child{text-align:left}th{color:var(--ink2);font-weight:500}
@@ -39,6 +41,10 @@ footer{color:var(--ink2);font-size:14px;margin-top:24px}
 <label>Method<select id="how"><option value="0">Swap in the corrupted value</option><option value="3">Remove the head</option></select></label></div>
 <div class="two"><div><div class="map" id="heads" role="group" aria-label="Heads by layer"></div><div class="key"><span>Works against</span><i></i><span>Carries the answer</span></div></div><div id="detail" aria-live="polite"></div></div></section>
 
+<section><h2>Does the ranking survive new wording?</h2><p class="sub" id="wordsum"></p>
+<div class="controls"><label>Wording<select id="word"></select></label></div>
+<div class="two"><div><div class="map" id="words" role="group" aria-label="Rank of the ten strongest heads on each wording"></div><div class="trail sub">Numbers are ranks out of 144, and bold means still in the top 10. Colour is the share of the preference the head carries.</div></div><div id="wordnote" aria-live="polite"></div></div></section>
+
 <section><h2>What feeds a head?</h2><p class="sub">Now only one connection is changed: what the chosen head reads from one earlier part. Select an underlined head to follow the signal back.</p>
 <div class="controls"><label>Head<select id="rec"></select></label></div><div class="trail" id="trail"></div>
 <div class="legend"><span><i style="background:var(--s1)"></i>Main set</span><span><i style="background:var(--s2)"></i>Reworded</span><span><i style="background:var(--s3)"></i>New names</span></div>
@@ -47,7 +53,7 @@ footer{color:var(--ink2);font-size:14px;margin-top:24px}
 <section><h2>Which heads and MLP layers overlap?</h2><p class="sub">Swap a head and an MLP layer together. Red means the pair loses less than the two losses added up, so they share some of the work. Dimmed cells are not statistically clear. The layer 0 column is a ceiling effect: that layer alone removes 97%.</p>
 <div class="map" id="pairs" role="group" aria-label="Overlap between heads and MLP layers"></div><div class="trail" id="pairnote" aria-live="polite"></div></section>
 
-<footer>GPT-2 Small, 100 prompts per set. Lines and brackets are bootstrap 95% intervals. This is one small model on short template sentences, and no new circuit is claimed. The heads found here match the roles in <a href="https://arxiv.org/abs/2211.00593">Wang et al. (2022)</a>.</footer>
+<footer>GPT-2 Small, 100 prompts per set. The maps of overlap and connections use the first three prompt sets only. Lines and brackets are bootstrap 95% intervals. This is one small model on short template sentences, and no new circuit is claimed. The heads found here match the roles in <a href="https://arxiv.org/abs/2211.00593">Wang et al. (2022)</a>.</footer>
 </main>
 <div id="tip" role="status"></div>
 <script>
@@ -74,7 +80,7 @@ function drawPaths(){const t=$("trail"),box=$("paths");t.replaceChildren();trail
  const W=Math.max(340,Math.min(1000,box.clientWidth||900)),row=30,L=82,R=16,B=40,H=list.length*row+B+6,all=list.flatMap(s=>SETS.map(d=>D.paths[d][rec+"|"+s])),lo=Math.min(0,...all.map(v=>v[1])),hi=Math.max(.05,...all.map(v=>v[2])),X=v=>L+(v-lo)/(hi-lo)*(W-L-R),s=document.createElementNS(NS,"svg");
  s.setAttribute("viewBox",`0 0 ${W} ${H}`);s.setAttribute("role","img");s.setAttribute("aria-label",`Strongest direct inputs to ${rec}`);box.replaceChildren(s);
  const step=[.02,.05,.1,.2].find(x=>(hi-lo)/x<=W/90)||.2;for(let v=Math.ceil(lo/step)*step;v<=hi+1e-9;v+=step){el(s,"line",{x1:X(v),x2:X(v),y1:0,y2:H-B,stroke:Math.abs(v)<1e-9?"var(--axis)":"var(--grid)"});el(s,"text",{x:X(v),y:H-B+16,"text-anchor":"middle"},pc(v,0))}
- el(s,"text",{x:(L+W-R)/2,y:H-4,"text-anchor":"middle"},"Share of the preference carried by this one connection");
+ el(s,"text",{x:(L+W-R)/2,y:H-4,"text-anchor":"middle"},W<500?"Share carried by this connection":"Share of the preference carried by this one connection");
  list.forEach((n,i)=>{const y=i*row+row/2+2,on=D.receivers.includes(n),x=el(s,"text",{x:L-10,y:y+4,"text-anchor":"end",class:on?"go":"strong"},n);
   if(on){x.setAttribute("tabindex",0);x.setAttribute("role","button");x.setAttribute("aria-label","Follow the signal back to "+n);x.onclick=()=>go(n);x.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go(n)}}}
   SETS.forEach((d,j)=>{const v=D.paths[d][rec+"|"+n],yy=y+(j-1)*7;el(s,"line",{x1:X(v[1]),x2:X(v[2]),y1:yy,y2:yy,stroke:COL[j],"stroke-width":2,"stroke-linecap":"round",opacity:.55});el(s,"circle",{cx:X(v[0]),cy:yy,r:3.8,fill:COL[j]})});
@@ -82,12 +88,20 @@ function drawPaths(){const t=$("trail"),box=$("paths");t.replaceChildren();trail
  const S=D.summary,m=S.MLP5_to_L8H6_direct_path.qkv,f=o=>SETS.map(d=>o[d][0]),rg=a=>{const l=(Math.min(...a)*100).toFixed(0),h=(Math.max(...a)*100).toFixed(0);return l===h?`about ${l}%`:`${l} to ${h}%`};
  $("pathnote").textContent=rec==="L8H6"?`L8H6 reads mostly from L5H5 and L6H9. MLP5 also feeds it directly (${rg(f(m))}). Swapping MLP5 costs ${rg(f(S.MLP5_total_effect))}, or ${rg(f(S.MLP5_effect_with_L8H6_held_clean))} if L8H6 is held at its normal value, so a little under half of MLP5's effect depends on L8H6.`:"The 12 strongest inputs, ranked on the main set."}
 
+function words(){const W=D.wordings,g=$("words"),cur=$("word").value;g.style.gridTemplateColumns=`46px repeat(${W.length},minmax(0,1fr))`;g.replaceChildren();cell(g,"");W.forEach(w=>cell(g,w.id).className="n");
+ W[0].heads.forEach(([h],i)=>{cell(g,h).className="l";W.forEach(w=>{const [,v,r]=w.heads[i],b=document.createElement("button"),t=`${h}, ${w.name.toLowerCase()}: rank ${r}, ${pc(v)}`;b.style.background=fill(v,.4);b.textContent=r;b.className=(r<=10?"in":"")+(w.testable===false?" off":"");b.setAttribute("aria-label",t);b.disabled=w.id==="D0";if(!b.disabled)b.setAttribute("aria-pressed",w.id===cur);b.onclick=()=>{$("word").value=w.id;words();g.querySelectorAll("[aria-pressed=true]")[i].focus()};b.onpointermove=e=>show(e,t);b.onpointerleave=hide;g.append(b)})});
+ const w=W.find(x=>x.id===cur),box=$("wordnote"),q=document.createElement("p"),b=document.createElement("b"),t=document.createElement("table"),r=document.createElement("p");q.className="quote";b.textContent=w.answer;q.append(w.text+" ",b);r.className="sub";r.style.marginTop="10px";
+ t.innerHTML=`<tr><th>${w.id}</th><th>Result</th></tr><tr><td>Right name preferred</td><td>${pc(w.accuracy,0)}</td></tr><tr><td>Top 10 heads kept</td><td>${w.shared} of 10</td></tr><tr><td>Rank correlation, all 144 heads</td><td>${w.rho.toFixed(2)}</td></tr>`;
+ r.textContent=w.id==="C0"?"This set repeats the original wording with fresh prompts. It shows how little the ranking moves from sampling alone.":!w.testable?"GPT-2 mostly fails this one, so its ranking says nothing about the task.":w.holds?"The ranking holds here: at least 8 heads kept and a correlation of at least 0.80.":`The ranking does not hold here: ${[w.shared<8?"fewer than 8 heads kept":"",w.rho<.8?"correlation below 0.80":""].filter(Boolean).join(" and ")}.`;box.replaceChildren(q,t,r)}
+{const say=n=>["none","one","two","three","four","five","six","seven","eight"][n],cap=s=>s[0].toUpperCase()+s.slice(1),N=D.wordings.filter(w=>/^W/.test(w.id)),T=N.filter(w=>w.testable),first=T.filter(w=>w.heads[0][2]===1).length;D.wordings.slice(1).forEach(w=>$("word").add(new Option(`${w.id}: ${w.name}`,w.id)));$("word").value="W3";$("word").onchange=words;
+ $("wordsum").textContent=`The strong heads mostly do, the full ranking does not. ${cap(say(N.length))} new sentence types were tested against a rule fixed in advance: keep 8 of the top 10 heads and a rank correlation of at least 0.80. GPT-2 could do the task on ${say(T.length)} of them. ${cap(say(T.filter(w=>w.shared>=8).length))} of those kept 8 or more heads, but ${say(T.filter(w=>w.holds).length)} passed on correlation as well. L8H6 stayed first on ${say(first)}.`}
+
 function pairs(){const g=$("pairs"),ds=$("ds").value;g.style.gridTemplateColumns="50px repeat(12,minmax(0,1fr))";g.replaceChildren();cell(g,"");for(let m=0;m<12;m++)cell(g,m).className="n";
  D.receivers.forEach(r=>{cell(g,r).className="l";for(let m=0;m<12;m++){const k=r+"|"+m,v=D.pairs[ds][k],b=document.createElement("button");b.style.background=fill(v[0],.15);b.style.aspectRatio=2;if(v[3]>=.05)b.style.opacity=.4;b.textContent=v[3]<.05&&Math.abs(v[0])>=.02?Math.round(v[0]*100):"";b.setAttribute("aria-label",`${r} and MLP${m}, ${pc(v[0])}`);b.setAttribute("aria-pressed",k===pair);
   b.onclick=()=>{pair=k;pairs();g.querySelector("[aria-pressed=true]").focus()};b.onpointermove=e=>show(e,`${r} and MLP${m}: ${pc(v[0])}`);b.onpointerleave=hide;g.append(b)}});
  if(pair){const [r,m]=pair.split("|");$("pairnote").textContent=`${r} and MLP${m}: `+SETS.map(d=>{const v=D.pairs[d][pair];return`${SN[d].toLowerCase()} ${pc(v[0])} (${pc(v[1])} to ${pc(v[2])}${v[3]<.05?"":", not clear"})`}).join(" · ")}else $("pairnote").textContent="Columns are MLP layers. Select a cell for all three prompt sets."}
 D.receivers.forEach(r=>$("rec").add(new Option(r,r)));$("rec").onchange=e=>go(e.target.value,true);$("ds").onchange=()=>{heads();detail();pairs()};$("how").onchange=()=>{heads();detail()};
-let w=innerWidth;addEventListener("resize",()=>{if(innerWidth!==w){w=innerWidth;drawPaths()}});heads();detail();go("L8H6",true);pairs();
+let w=innerWidth;addEventListener("resize",()=>{if(innerWidth!==w){w=innerWidth;drawPaths()}});heads();detail();go("L8H6",true);pairs();words();
 </script>
 </body>
 </html>
