@@ -1,4 +1,5 @@
 """The new-wording experiment, on the tiny random GPT-2 and a stand-in tokenizer. No download."""
+import json
 import re
 
 import numpy as np
@@ -82,3 +83,22 @@ def test_overall_verdict(testable, holds, answer):
 def test_reference_is_the_published_ranking():
     published = pd.read_csv(R.ROOT / "results" / "rerun" / "heads.csv").query("dataset == 'D0'")
     np.testing.assert_allclose(N.load_reference().ravel(), published.patch, atol=6e-5)
+
+
+def test_explore_separates_strong_heads_from_the_rest(reference):
+    strong = np.abs(reference) >= np.sort(np.abs(reference).ravel())[-30]
+    shuffled = np.where(strong, reference, 0)
+    shuffled[~strong] = np.random.default_rng(3).permutation(reference[~strong])
+    t = N.explore({"C0": fake(shuffled, noise=1e-6)}, reference)
+    assert t.spearman_strongest_30[0] > 0.99 and abs(t.spearman_other_114[0]) < 0.4
+
+
+def test_published_results_follow_from_the_saved_values():
+    folder = R.ROOT / "results" / "new_prompts"
+    raw, reference = N.load_saved(folder), N.load_reference()
+    table, heads = N.analyse(raw, reference, np.random.default_rng(0).integers(0, 100, (2000, 100)))
+    for made, name in ((table, "wordings"), (heads, "heads"), (N.explore(raw, reference), "after_the_fact")):
+        pd.testing.assert_frame_equal(made, pd.read_csv(folder / f"{name}.csv"), atol=6e-5, rtol=0, check_dtype=False)
+    summary = json.loads((folder / "summary.json").read_text())
+    assert summary["ranking_holds_on_new_wording"] == N.verdict(table)
+    assert summary["templates"] == {k: t for k, (_, _, t) in N.WORDINGS.items()}

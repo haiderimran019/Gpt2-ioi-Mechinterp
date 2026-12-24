@@ -25,13 +25,19 @@ The thresholds are a judgement, not a standard. D1 and D2 scored 10 of 10, with 
 
 Every per-prompt logit difference and every prompt is saved, so any statistic here can be recomputed.
 
+Added after the run, once the correlation had failed everywhere: `explore` splits it into the 30 heads
+that matter most on D0 and the other 114, to see where the disagreement comes from. It explains the
+result and does not change it.
+
 Usage: python scripts/new_prompts.py [--n 100] [--out results/new_prompts]     (CPU is enough)
+       python scripts/new_prompts.py --saved      rebuild the tables and figure from the saved values, no model
 """
 from __future__ import annotations
 
 import argparse
 import json
 import platform
+import textwrap
 from pathlib import Path
 
 import numpy as np
@@ -111,6 +117,23 @@ def analyse(raw, reference: np.ndarray, boots) -> tuple[pd.DataFrame, pd.DataFra
     return pd.DataFrame(rows), heads[["dataset", *heads.columns.drop("dataset")]]
 
 
+def explore(raw, reference: np.ndarray, strongest: int = 30) -> pd.DataFrame:
+    """Rank correlation with D0, separately for the heads with the largest D0 scores and for the rest."""
+    ref = reference.ravel()
+    order = np.argsort(-np.abs(ref))
+    rows = []
+    for k, r in raw.items():
+        score = drop(r, r["head_patch"]).ravel()
+        a, b = (stats.spearmanr(ref[i], score[i])[0] for i in (order[:strongest], order[strongest:]))
+        rows.append({"dataset": k, f"spearman_strongest_{strongest}": a, f"spearman_other_{len(ref) - strongest}": b})
+    return pd.DataFrame(rows)
+
+
+def load_saved(folder: Path) -> dict[str, dict[str, np.ndarray]]:
+    z = np.load(folder / "per_prompt_logit_differences.npz")
+    return {k: {n: z[f"{k}_{n}"].astype(float) for n in ("clean", "corrupt", "head_patch")} for k in WORDINGS}
+
+
 def load_reference() -> np.ndarray:
     """D0's patch score for every head, from the saved per-prompt values."""
     z = np.load(ROOT / "results" / "rerun" / "per_prompt_logit_differences.npz")
@@ -131,8 +154,9 @@ def figure(table: pd.DataFrame, heads: pd.DataFrame, reference: np.ndarray, path
     for (i, j), v in np.ndenumerate(m):
         ax.text(j, i, f"{v:.2f}\n#{place[i, j]}", ha="center", va="center", fontsize=8.5, color="white" if abs(v) > 0.26 else "#222",
                 fontweight="bold" if place[i, j] <= TOP else "normal")
-    labels = ["D0\noriginal"] + [f"{s}\n{w}" for s, w in zip(sets, table.wording)]
-    ax.set_xticks(range(len(labels)), ["\n".join([x.split("\n")[0], *_wrap(x.split("\n")[1])]) for x in labels], fontsize=8.5)
+    labels = ["D0\noriginal"] + [f"{s}\n{textwrap.fill(w, 13)}" + ("" if ok else "\n(not testable)")
+                                  for s, w, ok in zip(sets, table.wording, table.testable)]
+    ax.set_xticks(range(len(labels)), labels, fontsize=8.5)
     ax.set_yticks(range(TOP), [f"L{l}H{h}" for l, h in top])
     ax.axvline(1.5, c="#191919", lw=1)
     ax.set_title("D0's ten strongest heads on new wording: share of the gap lost, and rank out of 144 (bold: still in the top 10)", fontsize=11)
@@ -140,16 +164,25 @@ def figure(table: pd.DataFrame, heads: pd.DataFrame, reference: np.ndarray, path
     fig.savefig(path, dpi=150)
 
 
-def _wrap(text: str) -> list[str]:
-    import textwrap
-    return textwrap.wrap(text, 13)
+def write_tables(raw, out: Path) -> pd.DataFrame:
+    reference, n = load_reference(), len(raw[CONTROL]["clean"])
+    table, heads = analyse(raw, reference, np.random.default_rng(0).integers(0, n, (2000, n)))
+    table.round(4).to_csv(out / "wordings.csv", index=False)
+    heads.round(4).to_csv(out / "heads.csv", index=False)
+    explore(raw, reference).round(4).to_csv(out / "after_the_fact.csv", index=False)
+    figure(table, heads, reference, out / "top_heads.png")
+    return table
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--out", type=Path, default=ROOT / "results" / "new_prompts")
+    ap.add_argument("--saved", action="store_true", help="rebuild the tables and figure from the saved values, without the model")
     a = ap.parse_args()
+    if a.saved:
+        write_tables(load_saved(a.out), a.out)
+        return
     import transformers
     from transformers import GPT2LMHeadModel, GPT2TokenizerFast
     tok = GPT2TokenizerFast.from_pretrained("openai-community/gpt2")
@@ -162,14 +195,11 @@ def main() -> None:
         raw[k] = measure(p, d)
         print(f"{k}: done, accuracy {(raw[k]['clean'] > 0).mean():.0%}", flush=True)
 
-    reference = load_reference()
-    table, heads = analyse(raw, reference, np.random.default_rng(0).integers(0, a.n, (2000, a.n)))
+    table = write_tables(raw, a.out)
     text = lambda ids: tok.decode(ids[1:])       # drop the start token
     pd.DataFrame([{"dataset": k, "clean": text(d.clean[i]), "corrupted": text(d.corrupt[i]), "answer": tok.decode([d.io[i]]).strip(),
                    "subject": tok.decode([d.s[i]]).strip()} for k, d in data.items() for i in range(a.n)]).to_csv(a.out / "prompts.csv", index=False)
     np.savez_compressed(a.out / "per_prompt_logit_differences.npz", **{f"{k}_{n}": v.astype(np.float32) for k, r in raw.items() for n, v in r.items()})
-    table.round(4).to_csv(a.out / "wordings.csv", index=False)
-    heads.round(4).to_csv(a.out / "heads.csv", index=False)
     new = table[table.dataset != CONTROL]
     summary = {
         "prompts_per_dataset": a.n, "torch": torch.__version__, "transformers": transformers.__version__, "machine": platform.platform(),
@@ -178,7 +208,6 @@ def main() -> None:
         "testable": int(new.testable.sum()), "holds": int(new.holds.sum()), "best_head_first": int((new.best_head_rank == 1).sum()),
         "ranking_holds_on_new_wording": verdict(table)}
     (a.out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
-    figure(table, heads, reference, a.out / "top_heads.png")
     print(table.round(3).to_string(index=False), "\n", json.dumps(summary, indent=2))
 
 

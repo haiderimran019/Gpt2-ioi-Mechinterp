@@ -1,0 +1,901 @@
+dataset,clean,corrupted,answer,subject
+C0,"When Laura and Sarah went to the school, Laura gave a cake to","When Laura and Sarah went to the school, Grace gave a cake to",Sarah,Laura
+C0,"When Susan and Jack went to the park, Susan gave a book to","When Susan and Jack went to the park, James gave a book to",Jack,Susan
+C0,"When Mark and Mary went to the beach, Mary gave a letter to","When Mark and Mary went to the beach, David gave a letter to",Mark,Mary
+C0,"When David and Anna went to the office, Anna gave a coin to","When David and Anna went to the office, Sarah gave a coin to",David,Anna
+C0,"When David and Jack went to the station, David gave a ball to","When David and Jack went to the station, Alex gave a ball to",Jack,David
+C0,"When Anna and Alex went to the school, Anna gave a drink to","When Anna and Alex went to the school, James gave a drink to",Alex,Anna
+C0,"When Grace and Sarah went to the office, Grace gave a gift to","When Grace and Sarah went to the office, Anna gave a gift to",Sarah,Grace
+C0,"When Laura and Emma went to the school, Laura gave a drink to","When Laura and Emma went to the school, Alex gave a drink to",Emma,Laura
+C0,"When Susan and Frank went to the beach, Susan gave a coin to","When Susan and Frank went to the beach, Lisa gave a coin to",Frank,Susan
+C0,"When Peter and Kate went to the store, Peter gave a book to","When Peter and Kate went to the store, Alex gave a book to",Kate,Peter
+C0,"When Mark and Jack went to the market, Mark gave a note to","When Mark and Jack went to the market, Emma gave a note to",Jack,Mark
+C0,"When Mark and Sarah went to the beach, Sarah gave a gift to","When Mark and Sarah went to the beach, Mary gave a gift to",Mark,Sarah
+C0,"When James and Mark went to the office, James gave a ball to","When James and Mark went to the office, Mary gave a ball to",Mark,James
+C0,"When David and Grace went to the beach, Grace gave a note to","When David and Grace went to the beach, Kate gave a note to",David,Grace
+C0,"When James and Peter went to the park, Peter gave a letter to","When James and Peter went to the park, David gave a letter to",James,Peter
+C0,"When Alex and James went to the station, Alex gave a drink to","When Alex and James went to the station, Sarah gave a drink to",James,Alex
+C0,"When Mary and Anna went to the store, Mary gave a letter to","When Mary and Anna went to the store, Peter gave a letter to",Anna,Mary
+C0,"When James and Anna went to the school, James gave a letter to","When James and Anna went to the school, Mary gave a letter to",Anna,James
+C0,"When Mark and James went to the market, Mark gave a drink to","When Mark and James went to the market, Tom gave a drink to",James,Mark
+C0,"When Laura and Peter went to the station, Laura gave a letter to","When Laura and Peter went to the station, Paul gave a letter to",Peter,Laura
+C0,"When Mark and Jack went to the office, Jack gave a cake to","When Mark and Jack went to the office, Sarah gave a cake to",Mark,Jack
+C0,"When Frank and Mark went to the garden, Mark gave a book to","When Frank and Mark went to the garden, Alex gave a book to",Frank,Mark
+C0,"When Alex and Mary went to the store, Alex gave a ball to","When Alex and Mary went to the store, Mark gave a ball to",Mary,Alex
+C0,"When Mary and John went to the garden, John gave a letter to","When Mary and John went to the garden, Henry gave a letter to",Mary,John
+C0,"When Emma and Tom went to the store, Emma gave a book to","When Emma and Tom went to the store, Lisa gave a book to",Tom,Emma
+C0,"When Paul and Kate went to the store, Paul gave a gift to","When Paul and Kate went to the store, Laura gave a gift to",Kate,Paul
+C0,"When John and Tom went to the school, John gave a gift to","When John and Tom went to the school, Kate gave a gift to",Tom,John
+C0,"When John and Frank went to the market, Frank gave a gift to","When John and Frank went to the market, Paul gave a gift to",John,Frank
+C0,"When Laura and David went to the school, David gave a ball to","When Laura and David went to the school, Grace gave a ball to",Laura,David
+C0,"When Laura and Sarah went to the park, Sarah gave a ball to","When Laura and Sarah went to the park, Jack gave a ball to",Laura,Sarah
+C0,"When Grace and James went to the store, Grace gave a cake to","When Grace and James went to the store, Emma gave a cake to",James,Grace
+C0,"When Kate and Jack went to the park, Kate gave a drink to","When Kate and Jack went to the park, Tom gave a drink to",Jack,Kate
+C0,"When John and Jack went to the station, John gave a book to","When John and Jack went to the station, Sarah gave a book to",Jack,John
+C0,"When James and Lisa went to the school, James gave a gift to","When James and Lisa went to the school, Henry gave a gift to",Lisa,James
+C0,"When Grace and Henry went to the school, Grace gave a coin to","When Grace and Henry went to the school, Sarah gave a coin to",Henry,Grace
+C0,"When James and Alex went to the beach, James gave a book to","When James and Alex went to the beach, Peter gave a book to",Alex,James
+C0,"When Peter and Lisa went to the beach, Lisa gave a letter to","When Peter and Lisa went to the beach, Emma gave a letter to",Peter,Lisa
+C0,"When John and Emma went to the park, Emma gave a book to","When John and Emma went to the park, Susan gave a book to",John,Emma
+C0,"When Mary and Peter went to the station, Peter gave a letter to","When Mary and Peter went to the station, Kate gave a letter to",Mary,Peter
+C0,"When Grace and Susan went to the store, Grace gave a book to","When Grace and Susan went to the store, Mark gave a book to",Susan,Grace
+C0,"When Mary and Grace went to the station, Grace gave a drink to","When Mary and Grace went to the station, Emma gave a drink to",Mary,Grace
+C0,"When Kate and Paul went to the garden, Paul gave a book to","When Kate and Paul went to the garden, James gave a book to",Kate,Paul
+C0,"When Laura and David went to the park, David gave a gift to","When Laura and David went to the park, Paul gave a gift to",Laura,David
+C0,"When Frank and Sarah went to the market, Sarah gave a book to","When Frank and Sarah went to the market, David gave a book to",Frank,Sarah
+C0,"When David and Frank went to the garden, David gave a gift to","When David and Frank went to the garden, Paul gave a gift to",Frank,David
+C0,"When John and Laura went to the school, John gave a note to","When John and Laura went to the school, David gave a note to",Laura,John
+C0,"When Mary and Henry went to the beach, Henry gave a drink to","When Mary and Henry went to the beach, Laura gave a drink to",Mary,Henry
+C0,"When Mary and Jack went to the school, Jack gave a letter to","When Mary and Jack went to the school, Alex gave a letter to",Mary,Jack
+C0,"When David and Mark went to the office, Mark gave a ball to","When David and Mark went to the office, Grace gave a ball to",David,Mark
+C0,"When Alex and Mark went to the store, Mark gave a ball to","When Alex and Mark went to the store, Paul gave a ball to",Alex,Mark
+C0,"When Anna and Susan went to the market, Anna gave a book to","When Anna and Susan went to the market, Mary gave a book to",Susan,Anna
+C0,"When Anna and James went to the beach, Anna gave a letter to","When Anna and James went to the beach, Peter gave a letter to",James,Anna
+C0,"When Emma and Susan went to the store, Emma gave a note to","When Emma and Susan went to the store, Alex gave a note to",Susan,Emma
+C0,"When Mary and Mark went to the store, Mark gave a book to","When Mary and Mark went to the store, Peter gave a book to",Mary,Mark
+C0,"When Mark and Grace went to the garden, Grace gave a cake to","When Mark and Grace went to the garden, Laura gave a cake to",Mark,Grace
+C0,"When Sarah and Anna went to the beach, Sarah gave a note to","When Sarah and Anna went to the beach, Frank gave a note to",Anna,Sarah
+C0,"When Jack and Frank went to the station, Jack gave a book to","When Jack and Frank went to the station, Emma gave a book to",Frank,Jack
+C0,"When Tom and Anna went to the park, Tom gave a drink to","When Tom and Anna went to the park, Emma gave a drink to",Anna,Tom
+C0,"When Peter and Mark went to the beach, Peter gave a cake to","When Peter and Mark went to the beach, Emma gave a cake to",Mark,Peter
+C0,"When Mark and Frank went to the beach, Mark gave a coin to","When Mark and Frank went to the beach, Peter gave a coin to",Frank,Mark
+C0,"When Tom and Susan went to the school, Susan gave a coin to","When Tom and Susan went to the school, Lisa gave a coin to",Tom,Susan
+C0,"When Alex and Emma went to the store, Alex gave a drink to","When Alex and Emma went to the store, Jack gave a drink to",Emma,Alex
+C0,"When Henry and Tom went to the garden, Henry gave a cake to","When Henry and Tom went to the garden, James gave a cake to",Tom,Henry
+C0,"When Henry and Peter went to the store, Henry gave a note to","When Henry and Peter went to the store, Mark gave a note to",Peter,Henry
+C0,"When Anna and Lisa went to the park, Anna gave a note to","When Anna and Lisa went to the park, Tom gave a note to",Lisa,Anna
+C0,"When Susan and David went to the beach, Susan gave a gift to","When Susan and David went to the beach, Tom gave a gift to",David,Susan
+C0,"When Susan and Mary went to the beach, Mary gave a cake to","When Susan and Mary went to the beach, Alex gave a cake to",Susan,Mary
+C0,"When Grace and Jack went to the park, Jack gave a note to","When Grace and Jack went to the park, Emma gave a note to",Grace,Jack
+C0,"When Lisa and John went to the store, Lisa gave a note to","When Lisa and John went to the store, Jack gave a note to",John,Lisa
+C0,"When Lisa and Frank went to the station, Lisa gave a note to","When Lisa and Frank went to the station, David gave a note to",Frank,Lisa
+C0,"When Sarah and Susan went to the school, Sarah gave a letter to","When Sarah and Susan went to the school, Peter gave a letter to",Susan,Sarah
+C0,"When Alex and Lisa went to the store, Alex gave a cake to","When Alex and Lisa went to the store, John gave a cake to",Lisa,Alex
+C0,"When Emma and Grace went to the office, Emma gave a note to","When Emma and Grace went to the office, Sarah gave a note to",Grace,Emma
+C0,"When Jack and Lisa went to the market, Lisa gave a cake to","When Jack and Lisa went to the market, Grace gave a cake to",Jack,Lisa
+C0,"When James and Peter went to the school, James gave a drink to","When James and Peter went to the school, Henry gave a drink to",Peter,James
+C0,"When Mary and John went to the market, John gave a cake to","When Mary and John went to the market, Susan gave a cake to",Mary,John
+C0,"When John and James went to the office, James gave a cake to","When John and James went to the office, Tom gave a cake to",John,James
+C0,"When Susan and Anna went to the beach, Anna gave a coin to","When Susan and Anna went to the beach, Peter gave a coin to",Susan,Anna
+C0,"When Mark and Tom went to the office, Tom gave a cake to","When Mark and Tom went to the office, Jack gave a cake to",Mark,Tom
+C0,"When Henry and Mary went to the station, Mary gave a cake to","When Henry and Mary went to the station, Kate gave a cake to",Henry,Mary
+C0,"When Sarah and Peter went to the garden, Peter gave a drink to","When Sarah and Peter went to the garden, Kate gave a drink to",Sarah,Peter
+C0,"When James and Susan went to the office, Susan gave a gift to","When James and Susan went to the office, Alex gave a gift to",James,Susan
+C0,"When Tom and Mary went to the station, Tom gave a coin to","When Tom and Mary went to the station, Susan gave a coin to",Mary,Tom
+C0,"When Grace and Kate went to the beach, Grace gave a letter to","When Grace and Kate went to the beach, David gave a letter to",Kate,Grace
+C0,"When Susan and Lisa went to the beach, Lisa gave a coin to","When Susan and Lisa went to the beach, Paul gave a coin to",Susan,Lisa
+C0,"When Anna and Lisa went to the office, Lisa gave a letter to","When Anna and Lisa went to the office, Laura gave a letter to",Anna,Lisa
+C0,"When Sarah and Alex went to the station, Alex gave a gift to","When Sarah and Alex went to the station, Peter gave a gift to",Sarah,Alex
+C0,"When Emma and Anna went to the garden, Emma gave a ball to","When Emma and Anna went to the garden, Grace gave a ball to",Anna,Emma
+C0,"When Peter and Lisa went to the garden, Lisa gave a coin to","When Peter and Lisa went to the garden, Henry gave a coin to",Peter,Lisa
+C0,"When Frank and Alex went to the market, Frank gave a note to","When Frank and Alex went to the market, Henry gave a note to",Alex,Frank
+C0,"When Jack and Susan went to the market, Jack gave a gift to","When Jack and Susan went to the market, John gave a gift to",Susan,Jack
+C0,"When Paul and Mark went to the beach, Mark gave a cake to","When Paul and Mark went to the beach, Kate gave a cake to",Paul,Mark
+C0,"When Anna and Sarah went to the park, Sarah gave a note to","When Anna and Sarah went to the park, James gave a note to",Anna,Sarah
+C0,"When Mary and Anna went to the station, Mary gave a note to","When Mary and Anna went to the station, Henry gave a note to",Anna,Mary
+C0,"When Grace and Lisa went to the market, Lisa gave a book to","When Grace and Lisa went to the market, Tom gave a book to",Grace,Lisa
+C0,"When Laura and Frank went to the store, Frank gave a gift to","When Laura and Frank went to the store, Lisa gave a gift to",Laura,Frank
+C0,"When Grace and Laura went to the beach, Grace gave a drink to","When Grace and Laura went to the beach, Tom gave a drink to",Laura,Grace
+C0,"When Frank and Henry went to the park, Frank gave a book to","When Frank and Henry went to the park, James gave a book to",Henry,Frank
+C0,"When Henry and Jack went to the garden, Henry gave a drink to","When Henry and Jack went to the garden, James gave a drink to",Jack,Henry
+C0,"When John and Laura went to the store, Laura gave a cake to","When John and Laura went to the store, Anna gave a cake to",John,Laura
+W1,"Then Grace and David had a long argument, and afterwards David said to","Then Grace and David had a long argument, and afterwards Henry said to",Grace,David
+W1,"Then David and Susan had a long argument, and afterwards David said to","Then David and Susan had a long argument, and afterwards Emma said to",Susan,David
+W1,"Then David and Paul had a long argument, and afterwards Paul said to","Then David and Paul had a long argument, and afterwards Laura said to",David,Paul
+W1,"Then Tom and Laura had a long argument, and afterwards Laura said to","Then Tom and Laura had a long argument, and afterwards Henry said to",Tom,Laura
+W1,"Then Paul and Emma had a long argument, and afterwards Emma said to","Then Paul and Emma had a long argument, and afterwards Alex said to",Paul,Emma
+W1,"Then Lisa and Laura had a long argument, and afterwards Lisa said to","Then Lisa and Laura had a long argument, and afterwards David said to",Laura,Lisa
+W1,"Then Mark and Alex had a long argument, and afterwards Alex said to","Then Mark and Alex had a long argument, and afterwards Grace said to",Mark,Alex
+W1,"Then Jack and John had a long argument, and afterwards John said to","Then Jack and John had a long argument, and afterwards Laura said to",Jack,John
+W1,"Then Kate and John had a long argument, and afterwards Kate said to","Then Kate and John had a long argument, and afterwards Grace said to",John,Kate
+W1,"Then Sarah and Mary had a long argument, and afterwards Mary said to","Then Sarah and Mary had a long argument, and afterwards Jack said to",Sarah,Mary
+W1,"Then Sarah and Alex had a long argument, and afterwards Alex said to","Then Sarah and Alex had a long argument, and afterwards Kate said to",Sarah,Alex
+W1,"Then Susan and Lisa had a long argument, and afterwards Lisa said to","Then Susan and Lisa had a long argument, and afterwards Anna said to",Susan,Lisa
+W1,"Then Kate and Grace had a long argument, and afterwards Kate said to","Then Kate and Grace had a long argument, and afterwards Henry said to",Grace,Kate
+W1,"Then Laura and Frank had a long argument, and afterwards Laura said to","Then Laura and Frank had a long argument, and afterwards Sarah said to",Frank,Laura
+W1,"Then Laura and Henry had a long argument, and afterwards Laura said to","Then Laura and Henry had a long argument, and afterwards Sarah said to",Henry,Laura
+W1,"Then Paul and Alex had a long argument, and afterwards Alex said to","Then Paul and Alex had a long argument, and afterwards Tom said to",Paul,Alex
+W1,"Then Mark and David had a long argument, and afterwards Mark said to","Then Mark and David had a long argument, and afterwards Paul said to",David,Mark
+W1,"Then Laura and Mark had a long argument, and afterwards Laura said to","Then Laura and Mark had a long argument, and afterwards David said to",Mark,Laura
+W1,"Then Paul and Emma had a long argument, and afterwards Emma said to","Then Paul and Emma had a long argument, and afterwards James said to",Paul,Emma
+W1,"Then Laura and Alex had a long argument, and afterwards Laura said to","Then Laura and Alex had a long argument, and afterwards Mary said to",Alex,Laura
+W1,"Then Peter and David had a long argument, and afterwards David said to","Then Peter and David had a long argument, and afterwards Henry said to",Peter,David
+W1,"Then Sarah and Lisa had a long argument, and afterwards Lisa said to","Then Sarah and Lisa had a long argument, and afterwards Kate said to",Sarah,Lisa
+W1,"Then Mary and Emma had a long argument, and afterwards Emma said to","Then Mary and Emma had a long argument, and afterwards Susan said to",Mary,Emma
+W1,"Then James and Sarah had a long argument, and afterwards Sarah said to","Then James and Sarah had a long argument, and afterwards Paul said to",James,Sarah
+W1,"Then David and Kate had a long argument, and afterwards Kate said to","Then David and Kate had a long argument, and afterwards Susan said to",David,Kate
+W1,"Then Henry and Paul had a long argument, and afterwards Paul said to","Then Henry and Paul had a long argument, and afterwards Lisa said to",Henry,Paul
+W1,"Then Jack and David had a long argument, and afterwards David said to","Then Jack and David had a long argument, and afterwards Laura said to",Jack,David
+W1,"Then Grace and Paul had a long argument, and afterwards Paul said to","Then Grace and Paul had a long argument, and afterwards Laura said to",Grace,Paul
+W1,"Then David and Mary had a long argument, and afterwards Mary said to","Then David and Mary had a long argument, and afterwards Laura said to",David,Mary
+W1,"Then Laura and Mark had a long argument, and afterwards Mark said to","Then Laura and Mark had a long argument, and afterwards Sarah said to",Laura,Mark
+W1,"Then James and Mark had a long argument, and afterwards James said to","Then James and Mark had a long argument, and afterwards Tom said to",Mark,James
+W1,"Then Tom and Sarah had a long argument, and afterwards Sarah said to","Then Tom and Sarah had a long argument, and afterwards Peter said to",Tom,Sarah
+W1,"Then Kate and Emma had a long argument, and afterwards Kate said to","Then Kate and Emma had a long argument, and afterwards David said to",Emma,Kate
+W1,"Then Anna and Frank had a long argument, and afterwards Frank said to","Then Anna and Frank had a long argument, and afterwards David said to",Anna,Frank
+W1,"Then Susan and David had a long argument, and afterwards Susan said to","Then Susan and David had a long argument, and afterwards Grace said to",David,Susan
+W1,"Then Paul and John had a long argument, and afterwards Paul said to","Then Paul and John had a long argument, and afterwards Susan said to",John,Paul
+W1,"Then Frank and James had a long argument, and afterwards Frank said to","Then Frank and James had a long argument, and afterwards Mary said to",James,Frank
+W1,"Then Sarah and Alex had a long argument, and afterwards Sarah said to","Then Sarah and Alex had a long argument, and afterwards Mary said to",Alex,Sarah
+W1,"Then Mary and James had a long argument, and afterwards James said to","Then Mary and James had a long argument, and afterwards Lisa said to",Mary,James
+W1,"Then Henry and Alex had a long argument, and afterwards Henry said to","Then Henry and Alex had a long argument, and afterwards Frank said to",Alex,Henry
+W1,"Then Emma and Lisa had a long argument, and afterwards Lisa said to","Then Emma and Lisa had a long argument, and afterwards Alex said to",Emma,Lisa
+W1,"Then Jack and Sarah had a long argument, and afterwards Sarah said to","Then Jack and Sarah had a long argument, and afterwards Anna said to",Jack,Sarah
+W1,"Then Mark and David had a long argument, and afterwards Mark said to","Then Mark and David had a long argument, and afterwards John said to",David,Mark
+W1,"Then Lisa and Emma had a long argument, and afterwards Lisa said to","Then Lisa and Emma had a long argument, and afterwards Susan said to",Emma,Lisa
+W1,"Then Sarah and Alex had a long argument, and afterwards Sarah said to","Then Sarah and Alex had a long argument, and afterwards Mark said to",Alex,Sarah
+W1,"Then Mark and Mary had a long argument, and afterwards Mary said to","Then Mark and Mary had a long argument, and afterwards Laura said to",Mark,Mary
+W1,"Then John and Kate had a long argument, and afterwards Kate said to","Then John and Kate had a long argument, and afterwards Peter said to",John,Kate
+W1,"Then Mary and Emma had a long argument, and afterwards Emma said to","Then Mary and Emma had a long argument, and afterwards John said to",Mary,Emma
+W1,"Then Alex and James had a long argument, and afterwards James said to","Then Alex and James had a long argument, and afterwards Anna said to",Alex,James
+W1,"Then Lisa and David had a long argument, and afterwards Lisa said to","Then Lisa and David had a long argument, and afterwards Alex said to",David,Lisa
+W1,"Then Peter and Lisa had a long argument, and afterwards Lisa said to","Then Peter and Lisa had a long argument, and afterwards Emma said to",Peter,Lisa
+W1,"Then John and James had a long argument, and afterwards John said to","Then John and James had a long argument, and afterwards Peter said to",James,John
+W1,"Then Frank and Lisa had a long argument, and afterwards Lisa said to","Then Frank and Lisa had a long argument, and afterwards Sarah said to",Frank,Lisa
+W1,"Then Laura and Sarah had a long argument, and afterwards Laura said to","Then Laura and Sarah had a long argument, and afterwards Tom said to",Sarah,Laura
+W1,"Then Peter and James had a long argument, and afterwards James said to","Then Peter and James had a long argument, and afterwards Henry said to",Peter,James
+W1,"Then Alex and Kate had a long argument, and afterwards Alex said to","Then Alex and Kate had a long argument, and afterwards Anna said to",Kate,Alex
+W1,"Then Susan and Henry had a long argument, and afterwards Susan said to","Then Susan and Henry had a long argument, and afterwards Jack said to",Henry,Susan
+W1,"Then Mary and Kate had a long argument, and afterwards Kate said to","Then Mary and Kate had a long argument, and afterwards James said to",Mary,Kate
+W1,"Then Susan and Anna had a long argument, and afterwards Susan said to","Then Susan and Anna had a long argument, and afterwards Sarah said to",Anna,Susan
+W1,"Then David and Tom had a long argument, and afterwards David said to","Then David and Tom had a long argument, and afterwards Sarah said to",Tom,David
+W1,"Then James and Sarah had a long argument, and afterwards Sarah said to","Then James and Sarah had a long argument, and afterwards Peter said to",James,Sarah
+W1,"Then Frank and Anna had a long argument, and afterwards Frank said to","Then Frank and Anna had a long argument, and afterwards Peter said to",Anna,Frank
+W1,"Then Kate and Anna had a long argument, and afterwards Kate said to","Then Kate and Anna had a long argument, and afterwards Tom said to",Anna,Kate
+W1,"Then John and Paul had a long argument, and afterwards Paul said to","Then John and Paul had a long argument, and afterwards Mary said to",John,Paul
+W1,"Then Anna and Jack had a long argument, and afterwards Jack said to","Then Anna and Jack had a long argument, and afterwards Emma said to",Anna,Jack
+W1,"Then Grace and Paul had a long argument, and afterwards Paul said to","Then Grace and Paul had a long argument, and afterwards Kate said to",Grace,Paul
+W1,"Then Frank and Lisa had a long argument, and afterwards Frank said to","Then Frank and Lisa had a long argument, and afterwards Grace said to",Lisa,Frank
+W1,"Then John and Sarah had a long argument, and afterwards John said to","Then John and Sarah had a long argument, and afterwards Alex said to",Sarah,John
+W1,"Then Mark and Anna had a long argument, and afterwards Mark said to","Then Mark and Anna had a long argument, and afterwards David said to",Anna,Mark
+W1,"Then Sarah and David had a long argument, and afterwards Sarah said to","Then Sarah and David had a long argument, and afterwards James said to",David,Sarah
+W1,"Then John and Alex had a long argument, and afterwards John said to","Then John and Alex had a long argument, and afterwards Lisa said to",Alex,John
+W1,"Then Alex and Mary had a long argument, and afterwards Mary said to","Then Alex and Mary had a long argument, and afterwards Kate said to",Alex,Mary
+W1,"Then Henry and Lisa had a long argument, and afterwards Lisa said to","Then Henry and Lisa had a long argument, and afterwards John said to",Henry,Lisa
+W1,"Then Susan and David had a long argument, and afterwards David said to","Then Susan and David had a long argument, and afterwards Frank said to",Susan,David
+W1,"Then Anna and Kate had a long argument, and afterwards Anna said to","Then Anna and Kate had a long argument, and afterwards John said to",Kate,Anna
+W1,"Then Emma and Lisa had a long argument, and afterwards Lisa said to","Then Emma and Lisa had a long argument, and afterwards Laura said to",Emma,Lisa
+W1,"Then Laura and Kate had a long argument, and afterwards Kate said to","Then Laura and Kate had a long argument, and afterwards Mary said to",Laura,Kate
+W1,"Then Tom and Kate had a long argument, and afterwards Kate said to","Then Tom and Kate had a long argument, and afterwards Grace said to",Tom,Kate
+W1,"Then Alex and Laura had a long argument, and afterwards Alex said to","Then Alex and Laura had a long argument, and afterwards Lisa said to",Laura,Alex
+W1,"Then Anna and Henry had a long argument, and afterwards Henry said to","Then Anna and Henry had a long argument, and afterwards David said to",Anna,Henry
+W1,"Then James and Grace had a long argument, and afterwards James said to","Then James and Grace had a long argument, and afterwards Sarah said to",Grace,James
+W1,"Then Jack and Frank had a long argument, and afterwards Jack said to","Then Jack and Frank had a long argument, and afterwards Paul said to",Frank,Jack
+W1,"Then Jack and Sarah had a long argument, and afterwards Jack said to","Then Jack and Sarah had a long argument, and afterwards Susan said to",Sarah,Jack
+W1,"Then Lisa and John had a long argument, and afterwards Lisa said to","Then Lisa and John had a long argument, and afterwards Kate said to",John,Lisa
+W1,"Then Tom and Anna had a long argument, and afterwards Tom said to","Then Tom and Anna had a long argument, and afterwards Lisa said to",Anna,Tom
+W1,"Then Kate and Sarah had a long argument, and afterwards Kate said to","Then Kate and Sarah had a long argument, and afterwards John said to",Sarah,Kate
+W1,"Then Susan and John had a long argument, and afterwards John said to","Then Susan and John had a long argument, and afterwards Lisa said to",Susan,John
+W1,"Then Alex and James had a long argument, and afterwards Alex said to","Then Alex and James had a long argument, and afterwards Grace said to",James,Alex
+W1,"Then Grace and Tom had a long argument, and afterwards Grace said to","Then Grace and Tom had a long argument, and afterwards James said to",Tom,Grace
+W1,"Then Tom and Jack had a long argument, and afterwards Jack said to","Then Tom and Jack had a long argument, and afterwards David said to",Tom,Jack
+W1,"Then Anna and James had a long argument, and afterwards James said to","Then Anna and James had a long argument, and afterwards Tom said to",Anna,James
+W1,"Then Alex and Laura had a long argument, and afterwards Laura said to","Then Alex and Laura had a long argument, and afterwards Tom said to",Alex,Laura
+W1,"Then Tom and Anna had a long argument, and afterwards Tom said to","Then Tom and Anna had a long argument, and afterwards David said to",Anna,Tom
+W1,"Then Kate and Anna had a long argument, and afterwards Kate said to","Then Kate and Anna had a long argument, and afterwards Mary said to",Anna,Kate
+W1,"Then Jack and Susan had a long argument, and afterwards Susan said to","Then Jack and Susan had a long argument, and afterwards Mary said to",Jack,Susan
+W1,"Then Tom and Alex had a long argument, and afterwards Alex said to","Then Tom and Alex had a long argument, and afterwards Sarah said to",Tom,Alex
+W1,"Then Paul and Susan had a long argument, and afterwards Paul said to","Then Paul and Susan had a long argument, and afterwards Frank said to",Susan,Paul
+W1,"Then Sarah and Jack had a long argument, and afterwards Sarah said to","Then Sarah and Jack had a long argument, and afterwards Henry said to",Jack,Sarah
+W1,"Then Mark and Susan had a long argument, and afterwards Susan said to","Then Mark and Susan had a long argument, and afterwards Henry said to",Mark,Susan
+W1,"Then Anna and Laura had a long argument, and afterwards Anna said to","Then Anna and Laura had a long argument, and afterwards David said to",Laura,Anna
+W2,Yesterday Sarah and Kate were working at the school. Later Kate decided to give a cake to,Yesterday Sarah and Kate were working at the school. Later Anna decided to give a cake to,Sarah,Kate
+W2,Yesterday Jack and Grace were working at the school. Later Grace decided to give a cake to,Yesterday Jack and Grace were working at the school. Later Mary decided to give a cake to,Jack,Grace
+W2,Yesterday Sarah and Susan were working at the store. Later Sarah decided to give a gift to,Yesterday Sarah and Susan were working at the store. Later Tom decided to give a gift to,Susan,Sarah
+W2,Yesterday Susan and Laura were working at the school. Later Susan decided to give a note to,Yesterday Susan and Laura were working at the school. Later Emma decided to give a note to,Laura,Susan
+W2,Yesterday Peter and Tom were working at the park. Later Tom decided to give a coin to,Yesterday Peter and Tom were working at the park. Later Emma decided to give a coin to,Peter,Tom
+W2,Yesterday David and Susan were working at the market. Later Susan decided to give a cake to,Yesterday David and Susan were working at the market. Later Jack decided to give a cake to,David,Susan
+W2,Yesterday Kate and Anna were working at the park. Later Kate decided to give a letter to,Yesterday Kate and Anna were working at the park. Later David decided to give a letter to,Anna,Kate
+W2,Yesterday Sarah and Jack were working at the station. Later Sarah decided to give a ball to,Yesterday Sarah and Jack were working at the station. Later Henry decided to give a ball to,Jack,Sarah
+W2,Yesterday Peter and Henry were working at the office. Later Henry decided to give a cake to,Yesterday Peter and Henry were working at the office. Later Laura decided to give a cake to,Peter,Henry
+W2,Yesterday Grace and David were working at the school. Later Grace decided to give a coin to,Yesterday Grace and David were working at the school. Later Henry decided to give a coin to,David,Grace
+W2,Yesterday Alex and James were working at the school. Later James decided to give a ball to,Yesterday Alex and James were working at the school. Later Peter decided to give a ball to,Alex,James
+W2,Yesterday Susan and Alex were working at the market. Later Alex decided to give a gift to,Yesterday Susan and Alex were working at the market. Later Mark decided to give a gift to,Susan,Alex
+W2,Yesterday Laura and David were working at the office. Later David decided to give a cake to,Yesterday Laura and David were working at the office. Later Anna decided to give a cake to,Laura,David
+W2,Yesterday Frank and Peter were working at the office. Later Peter decided to give a drink to,Yesterday Frank and Peter were working at the office. Later Henry decided to give a drink to,Frank,Peter
+W2,Yesterday Mark and Alex were working at the park. Later Mark decided to give a book to,Yesterday Mark and Alex were working at the park. Later Sarah decided to give a book to,Alex,Mark
+W2,Yesterday Jack and John were working at the beach. Later Jack decided to give a ball to,Yesterday Jack and John were working at the beach. Later Mark decided to give a ball to,John,Jack
+W2,Yesterday Emma and Jack were working at the office. Later Emma decided to give a ball to,Yesterday Emma and Jack were working at the office. Later Frank decided to give a ball to,Jack,Emma
+W2,Yesterday John and David were working at the office. Later John decided to give a note to,Yesterday John and David were working at the office. Later Laura decided to give a note to,David,John
+W2,Yesterday Emma and David were working at the park. Later Emma decided to give a gift to,Yesterday Emma and David were working at the park. Later Mark decided to give a gift to,David,Emma
+W2,Yesterday Alex and Peter were working at the store. Later Peter decided to give a ball to,Yesterday Alex and Peter were working at the store. Later Sarah decided to give a ball to,Alex,Peter
+W2,Yesterday Anna and Emma were working at the office. Later Anna decided to give a gift to,Yesterday Anna and Emma were working at the office. Later Jack decided to give a gift to,Emma,Anna
+W2,Yesterday Peter and James were working at the school. Later Peter decided to give a ball to,Yesterday Peter and James were working at the school. Later Frank decided to give a ball to,James,Peter
+W2,Yesterday Anna and Frank were working at the office. Later Frank decided to give a gift to,Yesterday Anna and Frank were working at the office. Later Mary decided to give a gift to,Anna,Frank
+W2,Yesterday Alex and Frank were working at the park. Later Alex decided to give a coin to,Yesterday Alex and Frank were working at the park. Later Peter decided to give a coin to,Frank,Alex
+W2,Yesterday Laura and Frank were working at the school. Later Frank decided to give a drink to,Yesterday Laura and Frank were working at the school. Later Emma decided to give a drink to,Laura,Frank
+W2,Yesterday Mark and Henry were working at the station. Later Henry decided to give a letter to,Yesterday Mark and Henry were working at the station. Later Sarah decided to give a letter to,Mark,Henry
+W2,Yesterday David and Henry were working at the store. Later David decided to give a ball to,Yesterday David and Henry were working at the store. Later Laura decided to give a ball to,Henry,David
+W2,Yesterday Henry and Grace were working at the station. Later Grace decided to give a ball to,Yesterday Henry and Grace were working at the station. Later Anna decided to give a ball to,Henry,Grace
+W2,Yesterday Anna and Mark were working at the park. Later Mark decided to give a book to,Yesterday Anna and Mark were working at the park. Later Henry decided to give a book to,Anna,Mark
+W2,Yesterday David and Sarah were working at the school. Later Sarah decided to give a cake to,Yesterday David and Sarah were working at the school. Later Tom decided to give a cake to,David,Sarah
+W2,Yesterday Jack and Sarah were working at the station. Later Sarah decided to give a ball to,Yesterday Jack and Sarah were working at the station. Later Paul decided to give a ball to,Jack,Sarah
+W2,Yesterday Laura and Emma were working at the station. Later Emma decided to give a letter to,Yesterday Laura and Emma were working at the station. Later David decided to give a letter to,Laura,Emma
+W2,Yesterday Paul and Mary were working at the station. Later Paul decided to give a book to,Yesterday Paul and Mary were working at the station. Later Kate decided to give a book to,Mary,Paul
+W2,Yesterday David and Laura were working at the station. Later David decided to give a drink to,Yesterday David and Laura were working at the station. Later John decided to give a drink to,Laura,David
+W2,Yesterday Susan and Lisa were working at the store. Later Susan decided to give a note to,Yesterday Susan and Lisa were working at the store. Later John decided to give a note to,Lisa,Susan
+W2,Yesterday Mary and Alex were working at the office. Later Mary decided to give a note to,Yesterday Mary and Alex were working at the office. Later Laura decided to give a note to,Alex,Mary
+W2,Yesterday Mark and Emma were working at the school. Later Mark decided to give a ball to,Yesterday Mark and Emma were working at the school. Later Paul decided to give a ball to,Emma,Mark
+W2,Yesterday David and James were working at the garden. Later James decided to give a book to,Yesterday David and James were working at the garden. Later Frank decided to give a book to,David,James
+W2,Yesterday Henry and Mark were working at the office. Later Mark decided to give a letter to,Yesterday Henry and Mark were working at the office. Later Lisa decided to give a letter to,Henry,Mark
+W2,Yesterday Henry and Anna were working at the office. Later Henry decided to give a ball to,Yesterday Henry and Anna were working at the office. Later Emma decided to give a ball to,Anna,Henry
+W2,Yesterday David and John were working at the market. Later David decided to give a letter to,Yesterday David and John were working at the market. Later Laura decided to give a letter to,John,David
+W2,Yesterday Anna and Alex were working at the store. Later Alex decided to give a drink to,Yesterday Anna and Alex were working at the store. Later Peter decided to give a drink to,Anna,Alex
+W2,Yesterday Lisa and Susan were working at the office. Later Susan decided to give a coin to,Yesterday Lisa and Susan were working at the office. Later Tom decided to give a coin to,Lisa,Susan
+W2,Yesterday Alex and Tom were working at the park. Later Tom decided to give a note to,Yesterday Alex and Tom were working at the park. Later Jack decided to give a note to,Alex,Tom
+W2,Yesterday Kate and John were working at the garden. Later John decided to give a drink to,Yesterday Kate and John were working at the garden. Later James decided to give a drink to,Kate,John
+W2,Yesterday Peter and Susan were working at the school. Later Susan decided to give a letter to,Yesterday Peter and Susan were working at the school. Later Mary decided to give a letter to,Peter,Susan
+W2,Yesterday Emma and Alex were working at the school. Later Alex decided to give a drink to,Yesterday Emma and Alex were working at the school. Later Paul decided to give a drink to,Emma,Alex
+W2,Yesterday Susan and Lisa were working at the station. Later Lisa decided to give a cake to,Yesterday Susan and Lisa were working at the station. Later Mary decided to give a cake to,Susan,Lisa
+W2,Yesterday Mary and John were working at the beach. Later John decided to give a coin to,Yesterday Mary and John were working at the beach. Later Peter decided to give a coin to,Mary,John
+W2,Yesterday James and Emma were working at the beach. Later Emma decided to give a letter to,Yesterday James and Emma were working at the beach. Later Mark decided to give a letter to,James,Emma
+W2,Yesterday Sarah and Kate were working at the park. Later Sarah decided to give a cake to,Yesterday Sarah and Kate were working at the park. Later Alex decided to give a cake to,Kate,Sarah
+W2,Yesterday Anna and Kate were working at the market. Later Anna decided to give a coin to,Yesterday Anna and Kate were working at the market. Later Emma decided to give a coin to,Kate,Anna
+W2,Yesterday Anna and Lisa were working at the market. Later Lisa decided to give a note to,Yesterday Anna and Lisa were working at the market. Later Kate decided to give a note to,Anna,Lisa
+W2,Yesterday Sarah and Susan were working at the beach. Later Susan decided to give a coin to,Yesterday Sarah and Susan were working at the beach. Later John decided to give a coin to,Sarah,Susan
+W2,Yesterday David and James were working at the store. Later David decided to give a cake to,Yesterday David and James were working at the store. Later Emma decided to give a cake to,James,David
+W2,Yesterday Sarah and Laura were working at the school. Later Sarah decided to give a book to,Yesterday Sarah and Laura were working at the school. Later Susan decided to give a book to,Laura,Sarah
+W2,Yesterday Frank and Sarah were working at the beach. Later Sarah decided to give a note to,Yesterday Frank and Sarah were working at the beach. Later Peter decided to give a note to,Frank,Sarah
+W2,Yesterday Anna and Frank were working at the school. Later Anna decided to give a cake to,Yesterday Anna and Frank were working at the school. Later David decided to give a cake to,Frank,Anna
+W2,Yesterday David and Frank were working at the station. Later Frank decided to give a coin to,Yesterday David and Frank were working at the station. Later Anna decided to give a coin to,David,Frank
+W2,Yesterday Paul and Susan were working at the school. Later Paul decided to give a gift to,Yesterday Paul and Susan were working at the school. Later Peter decided to give a gift to,Susan,Paul
+W2,Yesterday James and Mary were working at the market. Later Mary decided to give a ball to,Yesterday James and Mary were working at the market. Later Paul decided to give a ball to,James,Mary
+W2,Yesterday Susan and Paul were working at the office. Later Susan decided to give a coin to,Yesterday Susan and Paul were working at the office. Later Anna decided to give a coin to,Paul,Susan
+W2,Yesterday Emma and Lisa were working at the station. Later Emma decided to give a coin to,Yesterday Emma and Lisa were working at the station. Later Laura decided to give a coin to,Lisa,Emma
+W2,Yesterday David and Lisa were working at the market. Later Lisa decided to give a cake to,Yesterday David and Lisa were working at the market. Later Tom decided to give a cake to,David,Lisa
+W2,Yesterday Lisa and Frank were working at the station. Later Lisa decided to give a letter to,Yesterday Lisa and Frank were working at the station. Later Mark decided to give a letter to,Frank,Lisa
+W2,Yesterday Mary and Jack were working at the park. Later Mary decided to give a drink to,Yesterday Mary and Jack were working at the park. Later Alex decided to give a drink to,Jack,Mary
+W2,Yesterday Paul and Jack were working at the store. Later Paul decided to give a book to,Yesterday Paul and Jack were working at the store. Later Peter decided to give a book to,Jack,Paul
+W2,Yesterday Emma and David were working at the school. Later Emma decided to give a note to,Yesterday Emma and David were working at the school. Later Henry decided to give a note to,David,Emma
+W2,Yesterday Kate and Anna were working at the station. Later Kate decided to give a note to,Yesterday Kate and Anna were working at the station. Later James decided to give a note to,Anna,Kate
+W2,Yesterday James and Mary were working at the market. Later Mary decided to give a book to,Yesterday James and Mary were working at the market. Later Mark decided to give a book to,James,Mary
+W2,Yesterday Laura and Jack were working at the market. Later Jack decided to give a book to,Yesterday Laura and Jack were working at the market. Later Frank decided to give a book to,Laura,Jack
+W2,Yesterday Paul and Tom were working at the office. Later Tom decided to give a note to,Yesterday Paul and Tom were working at the office. Later David decided to give a note to,Paul,Tom
+W2,Yesterday James and Alex were working at the office. Later James decided to give a ball to,Yesterday James and Alex were working at the office. Later Peter decided to give a ball to,Alex,James
+W2,Yesterday Frank and John were working at the market. Later John decided to give a gift to,Yesterday Frank and John were working at the market. Later Susan decided to give a gift to,Frank,John
+W2,Yesterday Emma and David were working at the store. Later David decided to give a note to,Yesterday Emma and David were working at the store. Later Mark decided to give a note to,Emma,David
+W2,Yesterday Sarah and John were working at the office. Later John decided to give a coin to,Yesterday Sarah and John were working at the office. Later Emma decided to give a coin to,Sarah,John
+W2,Yesterday Alex and Jack were working at the station. Later Alex decided to give a ball to,Yesterday Alex and Jack were working at the station. Later Mark decided to give a ball to,Jack,Alex
+W2,Yesterday Emma and Anna were working at the store. Later Anna decided to give a cake to,Yesterday Emma and Anna were working at the store. Later Frank decided to give a cake to,Emma,Anna
+W2,Yesterday Susan and Grace were working at the park. Later Susan decided to give a cake to,Yesterday Susan and Grace were working at the park. Later John decided to give a cake to,Grace,Susan
+W2,Yesterday Anna and Tom were working at the school. Later Tom decided to give a letter to,Yesterday Anna and Tom were working at the school. Later Jack decided to give a letter to,Anna,Tom
+W2,Yesterday Mary and Emma were working at the park. Later Mary decided to give a coin to,Yesterday Mary and Emma were working at the park. Later Mark decided to give a coin to,Emma,Mary
+W2,Yesterday David and John were working at the school. Later David decided to give a letter to,Yesterday David and John were working at the school. Later Alex decided to give a letter to,John,David
+W2,Yesterday James and Mary were working at the park. Later Mary decided to give a ball to,Yesterday James and Mary were working at the park. Later Emma decided to give a ball to,James,Mary
+W2,Yesterday Laura and David were working at the beach. Later Laura decided to give a coin to,Yesterday Laura and David were working at the beach. Later Mark decided to give a coin to,David,Laura
+W2,Yesterday Emma and Paul were working at the office. Later Paul decided to give a cake to,Yesterday Emma and Paul were working at the office. Later Alex decided to give a cake to,Emma,Paul
+W2,Yesterday John and Jack were working at the market. Later John decided to give a note to,Yesterday John and Jack were working at the market. Later Susan decided to give a note to,Jack,John
+W2,Yesterday David and James were working at the garden. Later James decided to give a cake to,Yesterday David and James were working at the garden. Later Emma decided to give a cake to,David,James
+W2,Yesterday Jack and Peter were working at the office. Later Jack decided to give a ball to,Yesterday Jack and Peter were working at the office. Later Emma decided to give a ball to,Peter,Jack
+W2,Yesterday Laura and Henry were working at the office. Later Henry decided to give a cake to,Yesterday Laura and Henry were working at the office. Later Jack decided to give a cake to,Laura,Henry
+W2,Yesterday Emma and Laura were working at the park. Later Emma decided to give a coin to,Yesterday Emma and Laura were working at the park. Later Kate decided to give a coin to,Laura,Emma
+W2,Yesterday Susan and Mark were working at the store. Later Mark decided to give a ball to,Yesterday Susan and Mark were working at the store. Later Grace decided to give a ball to,Susan,Mark
+W2,Yesterday Henry and Sarah were working at the park. Later Henry decided to give a coin to,Yesterday Henry and Sarah were working at the park. Later Mark decided to give a coin to,Sarah,Henry
+W2,Yesterday Lisa and Emma were working at the beach. Later Emma decided to give a note to,Yesterday Lisa and Emma were working at the beach. Later Kate decided to give a note to,Lisa,Emma
+W2,Yesterday Mary and Alex were working at the store. Later Mary decided to give a book to,Yesterday Mary and Alex were working at the store. Later Kate decided to give a book to,Alex,Mary
+W2,Yesterday Jack and Emma were working at the station. Later Emma decided to give a ball to,Yesterday Jack and Emma were working at the station. Later Susan decided to give a ball to,Jack,Emma
+W2,Yesterday James and Alex were working at the park. Later Alex decided to give a note to,Yesterday James and Alex were working at the park. Later Grace decided to give a note to,James,Alex
+W2,Yesterday James and Kate were working at the market. Later Kate decided to give a coin to,Yesterday James and Kate were working at the market. Later Alex decided to give a coin to,James,Kate
+W2,Yesterday Peter and Alex were working at the beach. Later Peter decided to give a letter to,Yesterday Peter and Alex were working at the beach. Later Mark decided to give a letter to,Alex,Peter
+W2,Yesterday David and Mary were working at the beach. Later Mary decided to give a coin to,Yesterday David and Mary were working at the beach. Later Frank decided to give a coin to,David,Mary
+W2,Yesterday Sarah and Laura were working at the market. Later Sarah decided to give a gift to,Yesterday Sarah and Laura were working at the market. Later Henry decided to give a gift to,Laura,Sarah
+W3,"While Laura was waiting at the park, David walked in. After a minute David offered a cake to","While Laura was waiting at the park, David walked in. After a minute Tom offered a cake to",Laura,David
+W3,"While Paul was waiting at the park, James walked in. After a minute James offered a gift to","While Paul was waiting at the park, James walked in. After a minute Peter offered a gift to",Paul,James
+W3,"While Mary was waiting at the park, John walked in. After a minute Mary offered a gift to","While Mary was waiting at the park, John walked in. After a minute Emma offered a gift to",John,Mary
+W3,"While Anna was waiting at the market, Lisa walked in. After a minute Anna offered a letter to","While Anna was waiting at the market, Lisa walked in. After a minute Jack offered a letter to",Lisa,Anna
+W3,"While Emma was waiting at the beach, Grace walked in. After a minute Emma offered a letter to","While Emma was waiting at the beach, Grace walked in. After a minute Tom offered a letter to",Grace,Emma
+W3,"While Susan was waiting at the garden, Frank walked in. After a minute Susan offered a ball to","While Susan was waiting at the garden, Frank walked in. After a minute Peter offered a ball to",Frank,Susan
+W3,"While Susan was waiting at the office, Laura walked in. After a minute Laura offered a ball to","While Susan was waiting at the office, Laura walked in. After a minute Frank offered a ball to",Susan,Laura
+W3,"While Sarah was waiting at the garden, Frank walked in. After a minute Frank offered a book to","While Sarah was waiting at the garden, Frank walked in. After a minute Jack offered a book to",Sarah,Frank
+W3,"While James was waiting at the garden, Kate walked in. After a minute James offered a note to","While James was waiting at the garden, Kate walked in. After a minute Tom offered a note to",Kate,James
+W3,"While James was waiting at the market, Grace walked in. After a minute Grace offered a ball to","While James was waiting at the market, Grace walked in. After a minute Frank offered a ball to",James,Grace
+W3,"While Alex was waiting at the station, Peter walked in. After a minute Alex offered a ball to","While Alex was waiting at the station, Peter walked in. After a minute Grace offered a ball to",Peter,Alex
+W3,"While Anna was waiting at the store, Tom walked in. After a minute Anna offered a coin to","While Anna was waiting at the store, Tom walked in. After a minute Laura offered a coin to",Tom,Anna
+W3,"While John was waiting at the office, Henry walked in. After a minute Henry offered a letter to","While John was waiting at the office, Henry walked in. After a minute Emma offered a letter to",John,Henry
+W3,"While Alex was waiting at the market, Sarah walked in. After a minute Sarah offered a drink to","While Alex was waiting at the market, Sarah walked in. After a minute Tom offered a drink to",Alex,Sarah
+W3,"While Paul was waiting at the school, Tom walked in. After a minute Tom offered a drink to","While Paul was waiting at the school, Tom walked in. After a minute Henry offered a drink to",Paul,Tom
+W3,"While Emma was waiting at the station, Henry walked in. After a minute Henry offered a ball to","While Emma was waiting at the station, Henry walked in. After a minute James offered a ball to",Emma,Henry
+W3,"While Frank was waiting at the beach, Anna walked in. After a minute Frank offered a drink to","While Frank was waiting at the beach, Anna walked in. After a minute Mark offered a drink to",Anna,Frank
+W3,"While Kate was waiting at the beach, Peter walked in. After a minute Kate offered a book to","While Kate was waiting at the beach, Peter walked in. After a minute Sarah offered a book to",Peter,Kate
+W3,"While Alex was waiting at the market, Frank walked in. After a minute Alex offered a cake to","While Alex was waiting at the market, Frank walked in. After a minute Anna offered a cake to",Frank,Alex
+W3,"While Lisa was waiting at the market, Henry walked in. After a minute Henry offered a ball to","While Lisa was waiting at the market, Henry walked in. After a minute Paul offered a ball to",Lisa,Henry
+W3,"While Mary was waiting at the beach, Alex walked in. After a minute Alex offered a cake to","While Mary was waiting at the beach, Alex walked in. After a minute Laura offered a cake to",Mary,Alex
+W3,"While Laura was waiting at the store, Frank walked in. After a minute Frank offered a book to","While Laura was waiting at the store, Frank walked in. After a minute Henry offered a book to",Laura,Frank
+W3,"While Paul was waiting at the office, John walked in. After a minute Paul offered a note to","While Paul was waiting at the office, John walked in. After a minute Sarah offered a note to",John,Paul
+W3,"While James was waiting at the store, Alex walked in. After a minute James offered a book to","While James was waiting at the store, Alex walked in. After a minute Mark offered a book to",Alex,James
+W3,"While Frank was waiting at the beach, Sarah walked in. After a minute Frank offered a drink to","While Frank was waiting at the beach, Sarah walked in. After a minute Susan offered a drink to",Sarah,Frank
+W3,"While Mark was waiting at the garden, Henry walked in. After a minute Mark offered a cake to","While Mark was waiting at the garden, Henry walked in. After a minute Emma offered a cake to",Henry,Mark
+W3,"While Tom was waiting at the station, Lisa walked in. After a minute Lisa offered a ball to","While Tom was waiting at the station, Lisa walked in. After a minute Alex offered a ball to",Tom,Lisa
+W3,"While Grace was waiting at the office, Susan walked in. After a minute Susan offered a coin to","While Grace was waiting at the office, Susan walked in. After a minute Laura offered a coin to",Grace,Susan
+W3,"While Lisa was waiting at the park, Susan walked in. After a minute Susan offered a note to","While Lisa was waiting at the park, Susan walked in. After a minute Frank offered a note to",Lisa,Susan
+W3,"While Mark was waiting at the store, Mary walked in. After a minute Mark offered a gift to","While Mark was waiting at the store, Mary walked in. After a minute Peter offered a gift to",Mary,Mark
+W3,"While Susan was waiting at the beach, James walked in. After a minute James offered a ball to","While Susan was waiting at the beach, James walked in. After a minute Emma offered a ball to",Susan,James
+W3,"While Alex was waiting at the park, Paul walked in. After a minute Paul offered a book to","While Alex was waiting at the park, Paul walked in. After a minute David offered a book to",Alex,Paul
+W3,"While Laura was waiting at the school, Paul walked in. After a minute Laura offered a note to","While Laura was waiting at the school, Paul walked in. After a minute Mark offered a note to",Paul,Laura
+W3,"While Paul was waiting at the market, Mark walked in. After a minute Mark offered a book to","While Paul was waiting at the market, Mark walked in. After a minute James offered a book to",Paul,Mark
+W3,"While Anna was waiting at the beach, Lisa walked in. After a minute Anna offered a coin to","While Anna was waiting at the beach, Lisa walked in. After a minute Peter offered a coin to",Lisa,Anna
+W3,"While Mark was waiting at the school, Henry walked in. After a minute Mark offered a note to","While Mark was waiting at the school, Henry walked in. After a minute Mary offered a note to",Henry,Mark
+W3,"While Jack was waiting at the beach, John walked in. After a minute John offered a cake to","While Jack was waiting at the beach, John walked in. After a minute Mark offered a cake to",Jack,John
+W3,"While James was waiting at the store, Kate walked in. After a minute James offered a drink to","While James was waiting at the store, Kate walked in. After a minute Mark offered a drink to",Kate,James
+W3,"While Henry was waiting at the garden, David walked in. After a minute David offered a drink to","While Henry was waiting at the garden, David walked in. After a minute Kate offered a drink to",Henry,David
+W3,"While Kate was waiting at the garden, James walked in. After a minute Kate offered a coin to","While Kate was waiting at the garden, James walked in. After a minute John offered a coin to",James,Kate
+W3,"While David was waiting at the market, Laura walked in. After a minute Laura offered a letter to","While David was waiting at the market, Laura walked in. After a minute Lisa offered a letter to",David,Laura
+W3,"While Grace was waiting at the station, Lisa walked in. After a minute Grace offered a coin to","While Grace was waiting at the station, Lisa walked in. After a minute David offered a coin to",Lisa,Grace
+W3,"While Lisa was waiting at the office, Anna walked in. After a minute Lisa offered a coin to","While Lisa was waiting at the office, Anna walked in. After a minute Jack offered a coin to",Anna,Lisa
+W3,"While Laura was waiting at the school, Lisa walked in. After a minute Lisa offered a ball to","While Laura was waiting at the school, Lisa walked in. After a minute Mark offered a ball to",Laura,Lisa
+W3,"While James was waiting at the beach, Laura walked in. After a minute Laura offered a book to","While James was waiting at the beach, Laura walked in. After a minute Peter offered a book to",James,Laura
+W3,"While James was waiting at the office, John walked in. After a minute John offered a cake to","While James was waiting at the office, John walked in. After a minute Paul offered a cake to",James,John
+W3,"While Paul was waiting at the station, Anna walked in. After a minute Anna offered a drink to","While Paul was waiting at the station, Anna walked in. After a minute Frank offered a drink to",Paul,Anna
+W3,"While Tom was waiting at the office, Alex walked in. After a minute Alex offered a book to","While Tom was waiting at the office, Alex walked in. After a minute David offered a book to",Tom,Alex
+W3,"While Jack was waiting at the station, Susan walked in. After a minute Jack offered a gift to","While Jack was waiting at the station, Susan walked in. After a minute Kate offered a gift to",Susan,Jack
+W3,"While Alex was waiting at the park, Mary walked in. After a minute Mary offered a note to","While Alex was waiting at the park, Mary walked in. After a minute Frank offered a note to",Alex,Mary
+W3,"While Sarah was waiting at the market, Kate walked in. After a minute Sarah offered a gift to","While Sarah was waiting at the market, Kate walked in. After a minute Peter offered a gift to",Kate,Sarah
+W3,"While Emma was waiting at the garden, Mark walked in. After a minute Emma offered a gift to","While Emma was waiting at the garden, Mark walked in. After a minute John offered a gift to",Mark,Emma
+W3,"While James was waiting at the office, Grace walked in. After a minute Grace offered a drink to","While James was waiting at the office, Grace walked in. After a minute Lisa offered a drink to",James,Grace
+W3,"While Grace was waiting at the store, Peter walked in. After a minute Peter offered a coin to","While Grace was waiting at the store, Peter walked in. After a minute Lisa offered a coin to",Grace,Peter
+W3,"While Grace was waiting at the garden, Jack walked in. After a minute Grace offered a drink to","While Grace was waiting at the garden, Jack walked in. After a minute Alex offered a drink to",Jack,Grace
+W3,"While Susan was waiting at the market, Mark walked in. After a minute Mark offered a note to","While Susan was waiting at the market, Mark walked in. After a minute Sarah offered a note to",Susan,Mark
+W3,"While Frank was waiting at the park, Susan walked in. After a minute Frank offered a letter to","While Frank was waiting at the park, Susan walked in. After a minute Anna offered a letter to",Susan,Frank
+W3,"While Alex was waiting at the beach, Sarah walked in. After a minute Sarah offered a note to","While Alex was waiting at the beach, Sarah walked in. After a minute Emma offered a note to",Alex,Sarah
+W3,"While Mary was waiting at the park, Lisa walked in. After a minute Lisa offered a gift to","While Mary was waiting at the park, Lisa walked in. After a minute Paul offered a gift to",Mary,Lisa
+W3,"While Alex was waiting at the school, Jack walked in. After a minute Alex offered a drink to","While Alex was waiting at the school, Jack walked in. After a minute Frank offered a drink to",Jack,Alex
+W3,"While Peter was waiting at the market, Paul walked in. After a minute Paul offered a letter to","While Peter was waiting at the market, Paul walked in. After a minute John offered a letter to",Peter,Paul
+W3,"While Frank was waiting at the school, Laura walked in. After a minute Laura offered a book to","While Frank was waiting at the school, Laura walked in. After a minute Alex offered a book to",Frank,Laura
+W3,"While Kate was waiting at the park, Tom walked in. After a minute Tom offered a cake to","While Kate was waiting at the park, Tom walked in. After a minute Frank offered a cake to",Kate,Tom
+W3,"While Susan was waiting at the school, Paul walked in. After a minute Susan offered a gift to","While Susan was waiting at the school, Paul walked in. After a minute Kate offered a gift to",Paul,Susan
+W3,"While Mark was waiting at the station, Alex walked in. After a minute Alex offered a drink to","While Mark was waiting at the station, Alex walked in. After a minute Susan offered a drink to",Mark,Alex
+W3,"While Frank was waiting at the store, Anna walked in. After a minute Frank offered a drink to","While Frank was waiting at the store, Anna walked in. After a minute Tom offered a drink to",Anna,Frank
+W3,"While Grace was waiting at the store, James walked in. After a minute James offered a note to","While Grace was waiting at the store, James walked in. After a minute Kate offered a note to",Grace,James
+W3,"While James was waiting at the beach, Mark walked in. After a minute James offered a coin to","While James was waiting at the beach, Mark walked in. After a minute Kate offered a coin to",Mark,James
+W3,"While Henry was waiting at the store, Sarah walked in. After a minute Henry offered a letter to","While Henry was waiting at the store, Sarah walked in. After a minute Susan offered a letter to",Sarah,Henry
+W3,"While Laura was waiting at the station, Paul walked in. After a minute Laura offered a book to","While Laura was waiting at the station, Paul walked in. After a minute Sarah offered a book to",Paul,Laura
+W3,"While Susan was waiting at the station, Tom walked in. After a minute Tom offered a letter to","While Susan was waiting at the station, Tom walked in. After a minute Mark offered a letter to",Susan,Tom
+W3,"While Kate was waiting at the market, Laura walked in. After a minute Laura offered a letter to","While Kate was waiting at the market, Laura walked in. After a minute Tom offered a letter to",Kate,Laura
+W3,"While Mark was waiting at the market, Laura walked in. After a minute Laura offered a drink to","While Mark was waiting at the market, Laura walked in. After a minute Henry offered a drink to",Mark,Laura
+W3,"While Susan was waiting at the school, Laura walked in. After a minute Susan offered a gift to","While Susan was waiting at the school, Laura walked in. After a minute Alex offered a gift to",Laura,Susan
+W3,"While Kate was waiting at the station, Peter walked in. After a minute Peter offered a cake to","While Kate was waiting at the station, Peter walked in. After a minute James offered a cake to",Kate,Peter
+W3,"While David was waiting at the beach, Henry walked in. After a minute David offered a cake to","While David was waiting at the beach, Henry walked in. After a minute Sarah offered a cake to",Henry,David
+W3,"While Jack was waiting at the school, Grace walked in. After a minute Grace offered a note to","While Jack was waiting at the school, Grace walked in. After a minute Tom offered a note to",Jack,Grace
+W3,"While Tom was waiting at the school, Anna walked in. After a minute Anna offered a note to","While Tom was waiting at the school, Anna walked in. After a minute Susan offered a note to",Tom,Anna
+W3,"While James was waiting at the beach, Emma walked in. After a minute James offered a ball to","While James was waiting at the beach, Emma walked in. After a minute Lisa offered a ball to",Emma,James
+W3,"While Lisa was waiting at the store, Alex walked in. After a minute Lisa offered a drink to","While Lisa was waiting at the store, Alex walked in. After a minute Susan offered a drink to",Alex,Lisa
+W3,"While Paul was waiting at the station, Sarah walked in. After a minute Sarah offered a gift to","While Paul was waiting at the station, Sarah walked in. After a minute Susan offered a gift to",Paul,Sarah
+W3,"While John was waiting at the beach, Susan walked in. After a minute John offered a gift to","While John was waiting at the beach, Susan walked in. After a minute Anna offered a gift to",Susan,John
+W3,"While Lisa was waiting at the station, Jack walked in. After a minute Lisa offered a ball to","While Lisa was waiting at the station, Jack walked in. After a minute Susan offered a ball to",Jack,Lisa
+W3,"While Alex was waiting at the office, David walked in. After a minute David offered a gift to","While Alex was waiting at the office, David walked in. After a minute James offered a gift to",Alex,David
+W3,"While James was waiting at the park, David walked in. After a minute James offered a cake to","While James was waiting at the park, David walked in. After a minute Lisa offered a cake to",David,James
+W3,"While Emma was waiting at the school, Grace walked in. After a minute Emma offered a gift to","While Emma was waiting at the school, Grace walked in. After a minute Laura offered a gift to",Grace,Emma
+W3,"While John was waiting at the station, Lisa walked in. After a minute John offered a drink to","While John was waiting at the station, Lisa walked in. After a minute Alex offered a drink to",Lisa,John
+W3,"While Mark was waiting at the school, Emma walked in. After a minute Mark offered a coin to","While Mark was waiting at the school, Emma walked in. After a minute James offered a coin to",Emma,Mark
+W3,"While Susan was waiting at the park, Mark walked in. After a minute Susan offered a cake to","While Susan was waiting at the park, Mark walked in. After a minute Emma offered a cake to",Mark,Susan
+W3,"While Peter was waiting at the store, Mark walked in. After a minute Peter offered a drink to","While Peter was waiting at the store, Mark walked in. After a minute Anna offered a drink to",Mark,Peter
+W3,"While Mark was waiting at the store, Grace walked in. After a minute Mark offered a ball to","While Mark was waiting at the store, Grace walked in. After a minute Mary offered a ball to",Grace,Mark
+W3,"While Kate was waiting at the beach, Susan walked in. After a minute Susan offered a letter to","While Kate was waiting at the beach, Susan walked in. After a minute James offered a letter to",Kate,Susan
+W3,"While Henry was waiting at the station, Frank walked in. After a minute Henry offered a letter to","While Henry was waiting at the station, Frank walked in. After a minute Grace offered a letter to",Frank,Henry
+W3,"While Mary was waiting at the office, Paul walked in. After a minute Mary offered a cake to","While Mary was waiting at the office, Paul walked in. After a minute Sarah offered a cake to",Paul,Mary
+W3,"While Grace was waiting at the beach, Henry walked in. After a minute Henry offered a note to","While Grace was waiting at the beach, Henry walked in. After a minute Mark offered a note to",Grace,Henry
+W3,"While Anna was waiting at the office, Mark walked in. After a minute Mark offered a cake to","While Anna was waiting at the office, Mark walked in. After a minute Alex offered a cake to",Anna,Mark
+W3,"While John was waiting at the beach, Tom walked in. After a minute John offered a book to","While John was waiting at the beach, Tom walked in. After a minute Jack offered a book to",Tom,John
+W3,"While Laura was waiting at the station, Frank walked in. After a minute Frank offered a gift to","While Laura was waiting at the station, Frank walked in. After a minute Tom offered a gift to",Laura,Frank
+W3,"While David was waiting at the market, Paul walked in. After a minute Paul offered a note to","While David was waiting at the market, Paul walked in. After a minute Henry offered a note to",David,Paul
+W3,"While Mary was waiting at the beach, John walked in. After a minute John offered a drink to","While Mary was waiting at the beach, John walked in. After a minute Henry offered a drink to",Mary,John
+W4,"The coin was found at the market by John and David, so David handed it to","The coin was found at the market by John and David, so Emma handed it to",John,David
+W4,"The gift was found at the park by Sarah and John, so John handed it to","The gift was found at the park by Sarah and John, so Anna handed it to",Sarah,John
+W4,"The ball was found at the office by Paul and Kate, so Kate handed it to","The ball was found at the office by Paul and Kate, so Mary handed it to",Paul,Kate
+W4,"The drink was found at the market by Paul and Anna, so Anna handed it to","The drink was found at the market by Paul and Anna, so Lisa handed it to",Paul,Anna
+W4,"The drink was found at the school by Henry and Emma, so Emma handed it to","The drink was found at the school by Henry and Emma, so Mark handed it to",Henry,Emma
+W4,"The cake was found at the garden by Frank and James, so James handed it to","The cake was found at the garden by Frank and James, so Anna handed it to",Frank,James
+W4,"The book was found at the office by Tom and Kate, so Kate handed it to","The book was found at the office by Tom and Kate, so Henry handed it to",Tom,Kate
+W4,"The letter was found at the school by Henry and Laura, so Henry handed it to","The letter was found at the school by Henry and Laura, so Peter handed it to",Laura,Henry
+W4,"The cake was found at the store by Anna and Susan, so Susan handed it to","The cake was found at the store by Anna and Susan, so Frank handed it to",Anna,Susan
+W4,"The book was found at the station by Laura and Anna, so Anna handed it to","The book was found at the station by Laura and Anna, so David handed it to",Laura,Anna
+W4,"The book was found at the office by Tom and John, so John handed it to","The book was found at the office by Tom and John, so Sarah handed it to",Tom,John
+W4,"The letter was found at the station by Henry and Frank, so Henry handed it to","The letter was found at the station by Henry and Frank, so Jack handed it to",Frank,Henry
+W4,"The drink was found at the station by John and Lisa, so John handed it to","The drink was found at the station by John and Lisa, so Grace handed it to",Lisa,John
+W4,"The note was found at the office by Mark and John, so Mark handed it to","The note was found at the office by Mark and John, so Frank handed it to",John,Mark
+W4,"The book was found at the office by Tom and James, so Tom handed it to","The book was found at the office by Tom and James, so David handed it to",James,Tom
+W4,"The book was found at the school by Lisa and Frank, so Lisa handed it to","The book was found at the school by Lisa and Frank, so James handed it to",Frank,Lisa
+W4,"The cake was found at the school by John and Jack, so Jack handed it to","The cake was found at the school by John and Jack, so David handed it to",John,Jack
+W4,"The letter was found at the school by Emma and Anna, so Emma handed it to","The letter was found at the school by Emma and Anna, so Tom handed it to",Anna,Emma
+W4,"The drink was found at the office by Emma and Grace, so Grace handed it to","The drink was found at the office by Emma and Grace, so Tom handed it to",Emma,Grace
+W4,"The note was found at the office by Emma and Susan, so Susan handed it to","The note was found at the office by Emma and Susan, so Grace handed it to",Emma,Susan
+W4,"The book was found at the garden by Peter and John, so John handed it to","The book was found at the garden by Peter and John, so Tom handed it to",Peter,John
+W4,"The drink was found at the station by Henry and Tom, so Tom handed it to","The drink was found at the station by Henry and Tom, so Mary handed it to",Henry,Tom
+W4,"The book was found at the garden by Alex and David, so Alex handed it to","The book was found at the garden by Alex and David, so Laura handed it to",David,Alex
+W4,"The gift was found at the store by Sarah and Susan, so Susan handed it to","The gift was found at the store by Sarah and Susan, so Kate handed it to",Sarah,Susan
+W4,"The cake was found at the garden by Anna and John, so Anna handed it to","The cake was found at the garden by Anna and John, so Henry handed it to",John,Anna
+W4,"The drink was found at the station by Kate and Mark, so Kate handed it to","The drink was found at the station by Kate and Mark, so Susan handed it to",Mark,Kate
+W4,"The ball was found at the park by Frank and Anna, so Frank handed it to","The ball was found at the park by Frank and Anna, so Peter handed it to",Anna,Frank
+W4,"The note was found at the park by Mary and Lisa, so Lisa handed it to","The note was found at the park by Mary and Lisa, so John handed it to",Mary,Lisa
+W4,"The coin was found at the park by Emma and Henry, so Henry handed it to","The coin was found at the park by Emma and Henry, so Peter handed it to",Emma,Henry
+W4,"The coin was found at the beach by Tom and Mark, so Mark handed it to","The coin was found at the beach by Tom and Mark, so James handed it to",Tom,Mark
+W4,"The gift was found at the office by Susan and Jack, so Susan handed it to","The gift was found at the office by Susan and Jack, so David handed it to",Jack,Susan
+W4,"The cake was found at the school by Anna and James, so James handed it to","The cake was found at the school by Anna and James, so Paul handed it to",Anna,James
+W4,"The coin was found at the park by David and Emma, so David handed it to","The coin was found at the park by David and Emma, so Frank handed it to",Emma,David
+W4,"The coin was found at the store by Sarah and Frank, so Frank handed it to","The coin was found at the store by Sarah and Frank, so Emma handed it to",Sarah,Frank
+W4,"The letter was found at the school by John and Lisa, so Lisa handed it to","The letter was found at the school by John and Lisa, so Laura handed it to",John,Lisa
+W4,"The drink was found at the garden by Lisa and Anna, so Anna handed it to","The drink was found at the garden by Lisa and Anna, so John handed it to",Lisa,Anna
+W4,"The cake was found at the park by James and Henry, so Henry handed it to","The cake was found at the park by James and Henry, so Emma handed it to",James,Henry
+W4,"The book was found at the office by Anna and Emma, so Anna handed it to","The book was found at the office by Anna and Emma, so Susan handed it to",Emma,Anna
+W4,"The coin was found at the market by Paul and Peter, so Peter handed it to","The coin was found at the market by Paul and Peter, so Mark handed it to",Paul,Peter
+W4,"The cake was found at the store by Mary and Laura, so Laura handed it to","The cake was found at the store by Mary and Laura, so Mark handed it to",Mary,Laura
+W4,"The coin was found at the park by Anna and Susan, so Anna handed it to","The coin was found at the park by Anna and Susan, so Alex handed it to",Susan,Anna
+W4,"The drink was found at the garden by Henry and Sarah, so Sarah handed it to","The drink was found at the garden by Henry and Sarah, so Mary handed it to",Henry,Sarah
+W4,"The book was found at the garden by Susan and Henry, so Susan handed it to","The book was found at the garden by Susan and Henry, so David handed it to",Henry,Susan
+W4,"The book was found at the station by Mark and Mary, so Mark handed it to","The book was found at the station by Mark and Mary, so James handed it to",Mary,Mark
+W4,"The coin was found at the office by Paul and Jack, so Jack handed it to","The coin was found at the office by Paul and Jack, so Sarah handed it to",Paul,Jack
+W4,"The letter was found at the park by John and Kate, so Kate handed it to","The letter was found at the park by John and Kate, so Grace handed it to",John,Kate
+W4,"The letter was found at the station by John and Tom, so Tom handed it to","The letter was found at the station by John and Tom, so James handed it to",John,Tom
+W4,"The book was found at the store by Alex and Susan, so Susan handed it to","The book was found at the store by Alex and Susan, so Grace handed it to",Alex,Susan
+W4,"The coin was found at the office by Grace and Anna, so Grace handed it to","The coin was found at the office by Grace and Anna, so Tom handed it to",Anna,Grace
+W4,"The letter was found at the store by James and David, so David handed it to","The letter was found at the store by James and David, so Emma handed it to",James,David
+W4,"The letter was found at the beach by Alex and Anna, so Alex handed it to","The letter was found at the beach by Alex and Anna, so Henry handed it to",Anna,Alex
+W4,"The gift was found at the park by Paul and James, so Paul handed it to","The gift was found at the park by Paul and James, so Emma handed it to",James,Paul
+W4,"The book was found at the station by Grace and Anna, so Anna handed it to","The book was found at the station by Grace and Anna, so Peter handed it to",Grace,Anna
+W4,"The note was found at the school by Mark and Henry, so Mark handed it to","The note was found at the school by Mark and Henry, so Susan handed it to",Henry,Mark
+W4,"The gift was found at the office by Mary and Sarah, so Mary handed it to","The gift was found at the office by Mary and Sarah, so Alex handed it to",Sarah,Mary
+W4,"The gift was found at the office by Lisa and David, so Lisa handed it to","The gift was found at the office by Lisa and David, so Kate handed it to",David,Lisa
+W4,"The letter was found at the office by James and Grace, so Grace handed it to","The letter was found at the office by James and Grace, so Sarah handed it to",James,Grace
+W4,"The note was found at the office by Peter and Alex, so Alex handed it to","The note was found at the office by Peter and Alex, so Tom handed it to",Peter,Alex
+W4,"The drink was found at the station by David and Tom, so Tom handed it to","The drink was found at the station by David and Tom, so Lisa handed it to",David,Tom
+W4,"The ball was found at the station by Anna and Emma, so Anna handed it to","The ball was found at the station by Anna and Emma, so Mark handed it to",Emma,Anna
+W4,"The cake was found at the school by Kate and James, so James handed it to","The cake was found at the school by Kate and James, so John handed it to",Kate,James
+W4,"The book was found at the park by Paul and Jack, so Paul handed it to","The book was found at the park by Paul and Jack, so Mary handed it to",Jack,Paul
+W4,"The cake was found at the park by Kate and Frank, so Frank handed it to","The cake was found at the park by Kate and Frank, so James handed it to",Kate,Frank
+W4,"The note was found at the beach by Peter and Grace, so Grace handed it to","The note was found at the beach by Peter and Grace, so Mark handed it to",Peter,Grace
+W4,"The coin was found at the store by James and Sarah, so James handed it to","The coin was found at the store by James and Sarah, so Frank handed it to",Sarah,James
+W4,"The cake was found at the beach by Henry and Tom, so Tom handed it to","The cake was found at the beach by Henry and Tom, so Alex handed it to",Henry,Tom
+W4,"The note was found at the office by Emma and Anna, so Emma handed it to","The note was found at the office by Emma and Anna, so Tom handed it to",Anna,Emma
+W4,"The drink was found at the store by Peter and Mark, so Peter handed it to","The drink was found at the store by Peter and Mark, so Henry handed it to",Mark,Peter
+W4,"The book was found at the station by Tom and Lisa, so Tom handed it to","The book was found at the station by Tom and Lisa, so Mark handed it to",Lisa,Tom
+W4,"The letter was found at the beach by Mary and Alex, so Alex handed it to","The letter was found at the beach by Mary and Alex, so Tom handed it to",Mary,Alex
+W4,"The drink was found at the market by Peter and Tom, so Peter handed it to","The drink was found at the market by Peter and Tom, so Laura handed it to",Tom,Peter
+W4,"The ball was found at the market by Anna and Mark, so Anna handed it to","The ball was found at the market by Anna and Mark, so Alex handed it to",Mark,Anna
+W4,"The book was found at the station by Tom and Mary, so Mary handed it to","The book was found at the station by Tom and Mary, so Henry handed it to",Tom,Mary
+W4,"The coin was found at the garden by Emma and Grace, so Emma handed it to","The coin was found at the garden by Emma and Grace, so Kate handed it to",Grace,Emma
+W4,"The coin was found at the park by Peter and John, so John handed it to","The coin was found at the park by Peter and John, so Frank handed it to",Peter,John
+W4,"The note was found at the beach by Alex and Anna, so Alex handed it to","The note was found at the beach by Alex and Anna, so Peter handed it to",Anna,Alex
+W4,"The coin was found at the station by Henry and James, so James handed it to","The coin was found at the station by Henry and James, so Mark handed it to",Henry,James
+W4,"The note was found at the office by David and Emma, so David handed it to","The note was found at the office by David and Emma, so Tom handed it to",Emma,David
+W4,"The coin was found at the market by Henry and Kate, so Kate handed it to","The coin was found at the market by Henry and Kate, so James handed it to",Henry,Kate
+W4,"The note was found at the beach by Mark and John, so John handed it to","The note was found at the beach by Mark and John, so Anna handed it to",Mark,John
+W4,"The gift was found at the school by Anna and Alex, so Alex handed it to","The gift was found at the school by Anna and Alex, so Frank handed it to",Anna,Alex
+W4,"The coin was found at the park by Henry and John, so John handed it to","The coin was found at the park by Henry and John, so Peter handed it to",Henry,John
+W4,"The cake was found at the school by Grace and Mark, so Grace handed it to","The cake was found at the school by Grace and Mark, so Susan handed it to",Mark,Grace
+W4,"The gift was found at the garden by Mark and Peter, so Mark handed it to","The gift was found at the garden by Mark and Peter, so Henry handed it to",Peter,Mark
+W4,"The note was found at the station by John and Kate, so John handed it to","The note was found at the station by John and Kate, so Emma handed it to",Kate,John
+W4,"The gift was found at the station by Henry and Anna, so Henry handed it to","The gift was found at the station by Henry and Anna, so Mary handed it to",Anna,Henry
+W4,"The note was found at the beach by Paul and Susan, so Paul handed it to","The note was found at the beach by Paul and Susan, so Mark handed it to",Susan,Paul
+W4,"The drink was found at the park by Mark and James, so Mark handed it to","The drink was found at the park by Mark and James, so David handed it to",James,Mark
+W4,"The gift was found at the beach by Paul and Frank, so Paul handed it to","The gift was found at the beach by Paul and Frank, so Susan handed it to",Frank,Paul
+W4,"The cake was found at the station by Frank and Jack, so Jack handed it to","The cake was found at the station by Frank and Jack, so Emma handed it to",Frank,Jack
+W4,"The note was found at the market by Henry and Jack, so Jack handed it to","The note was found at the market by Henry and Jack, so Sarah handed it to",Henry,Jack
+W4,"The coin was found at the garden by Grace and Mary, so Grace handed it to","The coin was found at the garden by Grace and Mary, so Anna handed it to",Mary,Grace
+W4,"The note was found at the park by Sarah and Peter, so Peter handed it to","The note was found at the park by Sarah and Peter, so Mary handed it to",Sarah,Peter
+W4,"The note was found at the school by Laura and Lisa, so Lisa handed it to","The note was found at the school by Laura and Lisa, so Henry handed it to",Laura,Lisa
+W4,"The gift was found at the school by Kate and Frank, so Kate handed it to","The gift was found at the school by Kate and Frank, so Lisa handed it to",Frank,Kate
+W4,"The note was found at the office by James and Peter, so James handed it to","The note was found at the office by James and Peter, so Anna handed it to",Peter,James
+W4,"The cake was found at the garden by Emma and David, so David handed it to","The cake was found at the garden by Emma and David, so Lisa handed it to",Emma,David
+W4,"The ball was found at the office by Emma and Susan, so Emma handed it to","The ball was found at the office by Emma and Susan, so David handed it to",Susan,Emma
+W4,"The ball was found at the store by Alex and Susan, so Alex handed it to","The ball was found at the store by Alex and Susan, so Tom handed it to",Susan,Alex
+W4,"The coin was found at the market by John and Tom, so Tom handed it to","The coin was found at the market by John and Tom, so Henry handed it to",John,Tom
+W5,"Earlier today Kate and Grace met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a ball to","Earlier today Kate and Grace met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a ball to",Grace,Kate
+W5,"Earlier today Grace and Paul met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a coin to","Earlier today Grace and Paul met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a coin to",Grace,Paul
+W5,"Earlier today James and Sarah met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a gift to","Earlier today James and Sarah met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a gift to",Sarah,James
+W5,"Earlier today Alex and Frank met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a letter to","Earlier today Alex and Frank met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a letter to",Frank,Alex
+W5,"Earlier today Lisa and Anna met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a drink to","Earlier today Lisa and Anna met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a drink to",Anna,Lisa
+W5,"Earlier today James and Frank met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a cake to","Earlier today James and Frank met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a cake to",Frank,James
+W5,"Earlier today Grace and Susan met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a ball to","Earlier today Grace and Susan met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a ball to",Susan,Grace
+W5,"Earlier today James and Susan met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a ball to","Earlier today James and Susan met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a ball to",Susan,James
+W5,"Earlier today Sarah and Grace met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a cake to","Earlier today Sarah and Grace met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a cake to",Grace,Sarah
+W5,"Earlier today Grace and John met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a letter to","Earlier today Grace and John met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a letter to",Grace,John
+W5,"Earlier today Paul and Anna met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a gift to","Earlier today Paul and Anna met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a gift to",Anna,Paul
+W5,"Earlier today Frank and Tom met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a ball to","Earlier today Frank and Tom met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a ball to",Tom,Frank
+W5,"Earlier today Jack and Kate met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a book to","Earlier today Jack and Kate met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a book to",Kate,Jack
+W5,"Earlier today Peter and Anna met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a book to","Earlier today Peter and Anna met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a book to",Peter,Anna
+W5,"Earlier today Lisa and Mary met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a book to","Earlier today Lisa and Mary met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a book to",Mary,Lisa
+W5,"Earlier today Susan and Anna met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a ball to","Earlier today Susan and Anna met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a ball to",Anna,Susan
+W5,"Earlier today Susan and Peter met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a drink to","Earlier today Susan and Peter met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a drink to",Peter,Susan
+W5,"Earlier today David and Sarah met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a coin to","Earlier today David and Sarah met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mary lent a coin to",Sarah,David
+W5,"Earlier today Kate and Frank met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a letter to","Earlier today Kate and Frank met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a letter to",Kate,Frank
+W5,"Earlier today Alex and Paul met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a letter to","Earlier today Alex and Paul met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a letter to",Alex,Paul
+W5,"Earlier today Mark and Tom met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a drink to","Earlier today Mark and Tom met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a drink to",Tom,Mark
+W5,"Earlier today Henry and Mary met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a book to","Earlier today Henry and Mary met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a book to",Mary,Henry
+W5,"Earlier today Paul and Laura met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a note to","Earlier today Paul and Laura met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a note to",Paul,Laura
+W5,"Earlier today Frank and John met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a note to","Earlier today Frank and John met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a note to",John,Frank
+W5,"Earlier today Anna and Grace met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a drink to","Earlier today Anna and Grace met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a drink to",Anna,Grace
+W5,"Earlier today Mary and Alex met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mary lent a note to","Earlier today Mary and Alex met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a note to",Alex,Mary
+W5,"Earlier today Susan and Laura met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a drink to","Earlier today Susan and Laura met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a drink to",Laura,Susan
+W5,"Earlier today Kate and Frank met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a gift to","Earlier today Kate and Frank met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a gift to",Frank,Kate
+W5,"Earlier today James and Susan met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a drink to","Earlier today James and Susan met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a drink to",James,Susan
+W5,"Earlier today Jack and Susan met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a note to","Earlier today Jack and Susan met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a note to",Jack,Susan
+W5,"Earlier today Peter and Susan met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a letter to","Earlier today Peter and Susan met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a letter to",Peter,Susan
+W5,"Earlier today Paul and Lisa met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a letter to","Earlier today Paul and Lisa met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a letter to",Lisa,Paul
+W5,"Earlier today Grace and Mark met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a note to","Earlier today Grace and Mark met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a note to",Mark,Grace
+W5,"Earlier today Susan and Paul met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a drink to","Earlier today Susan and Paul met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a drink to",Susan,Paul
+W5,"Earlier today Jack and Lisa met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a note to","Earlier today Jack and Lisa met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a note to",Lisa,Jack
+W5,"Earlier today Kate and Jack met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a book to","Earlier today Kate and Jack met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a book to",Jack,Kate
+W5,"Earlier today Peter and John met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a gift to","Earlier today Peter and John met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a gift to",John,Peter
+W5,"Earlier today Laura and Anna met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a cake to","Earlier today Laura and Anna met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a cake to",Laura,Anna
+W5,"Earlier today Henry and Mark met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a letter to","Earlier today Henry and Mark met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a letter to",Henry,Mark
+W5,"Earlier today Frank and Grace met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a drink to","Earlier today Frank and Grace met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mary lent a drink to",Frank,Grace
+W5,"Earlier today Mary and Laura met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a coin to","Earlier today Mary and Laura met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a coin to",Mary,Laura
+W5,"Earlier today Mary and Lisa met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a gift to","Earlier today Mary and Lisa met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a gift to",Mary,Lisa
+W5,"Earlier today John and Henry met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a ball to","Earlier today John and Henry met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a ball to",John,Henry
+W5,"Earlier today Henry and Paul met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a coin to","Earlier today Henry and Paul met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a coin to",Paul,Henry
+W5,"Earlier today Laura and Anna met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a note to","Earlier today Laura and Anna met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a note to",Laura,Anna
+W5,"Earlier today Grace and Paul met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a ball to","Earlier today Grace and Paul met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a ball to",Paul,Grace
+W5,"Earlier today Peter and James met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a cake to","Earlier today Peter and James met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a cake to",James,Peter
+W5,"Earlier today Anna and Sarah met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a cake to","Earlier today Anna and Sarah met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a cake to",Anna,Sarah
+W5,"Earlier today James and Alex met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a cake to","Earlier today James and Alex met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a cake to",James,Alex
+W5,"Earlier today David and Mary met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mary lent a letter to","Earlier today David and Mary met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a letter to",David,Mary
+W5,"Earlier today Susan and Grace met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a coin to","Earlier today Susan and Grace met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a coin to",Grace,Susan
+W5,"Earlier today Tom and James met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a drink to","Earlier today Tom and James met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a drink to",James,Tom
+W5,"Earlier today Peter and David met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a gift to","Earlier today Peter and David met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a gift to",David,Peter
+W5,"Earlier today Grace and John met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Grace lent a gift to","Earlier today Grace and John met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a gift to",John,Grace
+W5,"Earlier today Mark and Tom met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a letter to","Earlier today Mark and Tom met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a letter to",Mark,Tom
+W5,"Earlier today John and Lisa met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a note to","Earlier today John and Lisa met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a note to",Lisa,John
+W5,"Earlier today Emma and Jack met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a cake to","Earlier today Emma and Jack met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a cake to",Jack,Emma
+W5,"Earlier today Mark and John met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a drink to","Earlier today Mark and John met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a drink to",Mark,John
+W5,"Earlier today Mary and Tom met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a coin to","Earlier today Mary and Tom met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a coin to",Mary,Tom
+W5,"Earlier today Paul and Alex met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a ball to","Earlier today Paul and Alex met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a ball to",Alex,Paul
+W5,"Earlier today Grace and Peter met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a gift to","Earlier today Grace and Peter met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a gift to",Grace,Peter
+W5,"Earlier today Frank and David met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a gift to","Earlier today Frank and David met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a gift to",Frank,David
+W5,"Earlier today Anna and David met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a gift to","Earlier today Anna and David met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a gift to",Anna,David
+W5,"Earlier today Emma and Mark met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a coin to","Earlier today Emma and Mark met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a coin to",Mark,Emma
+W5,"Earlier today Henry and Emma met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a gift to","Earlier today Henry and Emma met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a gift to",Henry,Emma
+W5,"Earlier today Alex and Emma met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a coin to","Earlier today Alex and Emma met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a coin to",Alex,Emma
+W5,"Earlier today Lisa and Mark met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a letter to","Earlier today Lisa and Mark met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a letter to",Mark,Lisa
+W5,"Earlier today Grace and Anna met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a ball to","Earlier today Grace and Anna met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a ball to",Grace,Anna
+W5,"Earlier today Jack and Mary met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a note to","Earlier today Jack and Mary met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a note to",Mary,Jack
+W5,"Earlier today Alex and Lisa met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a cake to","Earlier today Alex and Lisa met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a cake to",Lisa,Alex
+W5,"Earlier today Tom and Jack met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a cake to","Earlier today Tom and Jack met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a cake to",Tom,Jack
+W5,"Earlier today Paul and Frank met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a note to","Earlier today Paul and Frank met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a note to",Frank,Paul
+W5,"Earlier today Lisa and Laura met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a coin to","Earlier today Lisa and Laura met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a coin to",Laura,Lisa
+W5,"Earlier today Henry and Paul met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a ball to","Earlier today Henry and Paul met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a ball to",Paul,Henry
+W5,"Earlier today Sarah and David met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a book to","Earlier today Sarah and David met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a book to",Sarah,David
+W5,"Earlier today Anna and Mark met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a gift to","Earlier today Anna and Mark met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a gift to",Anna,Mark
+W5,"Earlier today Jack and Susan met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Jack lent a letter to","Earlier today Jack and Susan met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a letter to",Susan,Jack
+W5,"Earlier today Tom and Paul met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a book to","Earlier today Tom and Paul met at the garden. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a book to",Paul,Tom
+W5,"Earlier today Alex and Anna met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a gift to","Earlier today Alex and Anna met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a gift to",Alex,Anna
+W5,"Earlier today Jack and Laura met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a letter to","Earlier today Jack and Laura met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a letter to",Jack,Laura
+W5,"Earlier today Jack and Sarah met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a coin to","Earlier today Jack and Sarah met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mary lent a coin to",Jack,Sarah
+W5,"Earlier today Grace and Mark met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mark lent a gift to","Earlier today Grace and Mark met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a gift to",Grace,Mark
+W5,"Earlier today Paul and Emma met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a gift to","Earlier today Paul and Emma met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a gift to",Paul,Emma
+W5,"Earlier today Jack and Sarah met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a gift to","Earlier today Jack and Sarah met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a gift to",Jack,Sarah
+W5,"Earlier today Susan and Lisa met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a note to","Earlier today Susan and Lisa met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Anna lent a note to",Lisa,Susan
+W5,"Earlier today Mark and John met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a cake to","Earlier today Mark and John met at the office. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Alex lent a cake to",Mark,John
+W5,"Earlier today Henry and Tom met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a cake to","Earlier today Henry and Tom met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a cake to",Tom,Henry
+W5,"Earlier today David and Lisa met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a ball to","Earlier today David and Lisa met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Sarah lent a ball to",David,Lisa
+W5,"Earlier today Laura and Lisa met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a letter to","Earlier today Laura and Lisa met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a letter to",Laura,Lisa
+W5,"Earlier today James and Henry met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a ball to","Earlier today James and Henry met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a ball to",James,Henry
+W5,"Earlier today Henry and Sarah met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a note to","Earlier today Henry and Sarah met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a note to",Sarah,Henry
+W5,"Earlier today David and Kate met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, David lent a letter to","Earlier today David and Kate met at the store. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Susan lent a letter to",Kate,David
+W5,"Earlier today Paul and Lisa met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a ball to","Earlier today Paul and Lisa met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, James lent a ball to",Lisa,Paul
+W5,"Earlier today Sarah and Mary met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Mary lent a coin to","Earlier today Sarah and Mary met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Peter lent a coin to",Sarah,Mary
+W5,"Earlier today David and Laura met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Laura lent a gift to","Earlier today David and Laura met at the park. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a gift to",David,Laura
+W5,"Earlier today John and Mark met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, John lent a letter to","Earlier today John and Mark met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Tom lent a letter to",Mark,John
+W5,"Earlier today Lisa and Emma met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Emma lent a cake to","Earlier today Lisa and Emma met at the school. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Kate lent a cake to",Lisa,Emma
+W5,"Earlier today Lisa and Jack met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Lisa lent a coin to","Earlier today Lisa and Jack met at the beach. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a coin to",Jack,Lisa
+W5,"Earlier today Alex and Paul met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Paul lent a gift to","Earlier today Alex and Paul met at the station. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a gift to",Alex,Paul
+W5,"Earlier today Frank and Mary met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Frank lent a drink to","Earlier today Frank and Mary met at the market. It was cold, the rain had not stopped, and nobody else was there. Before leaving, Henry lent a drink to",Mary,Frank
+W6,I think John and Peter are at the station because John wanted to buy a drink for,I think John and Peter are at the station because Henry wanted to buy a drink for,Peter,John
+W6,I think Mark and Tom are at the station because Tom wanted to buy a coin for,I think Mark and Tom are at the station because David wanted to buy a coin for,Mark,Tom
+W6,I think Emma and Lisa are at the garden because Emma wanted to buy a note for,I think Emma and Lisa are at the garden because Laura wanted to buy a note for,Lisa,Emma
+W6,I think Anna and Mark are at the station because Mark wanted to buy a coin for,I think Anna and Mark are at the station because Kate wanted to buy a coin for,Anna,Mark
+W6,I think Kate and Paul are at the school because Paul wanted to buy a cake for,I think Kate and Paul are at the school because Anna wanted to buy a cake for,Kate,Paul
+W6,I think Tom and Paul are at the school because Paul wanted to buy a coin for,I think Tom and Paul are at the school because James wanted to buy a coin for,Tom,Paul
+W6,I think Henry and Lisa are at the station because Lisa wanted to buy a note for,I think Henry and Lisa are at the station because Mark wanted to buy a note for,Henry,Lisa
+W6,I think Sarah and Frank are at the office because Frank wanted to buy a gift for,I think Sarah and Frank are at the office because Peter wanted to buy a gift for,Sarah,Frank
+W6,I think Paul and Grace are at the office because Grace wanted to buy a gift for,I think Paul and Grace are at the office because Henry wanted to buy a gift for,Paul,Grace
+W6,I think Sarah and Grace are at the station because Grace wanted to buy a cake for,I think Sarah and Grace are at the station because Kate wanted to buy a cake for,Sarah,Grace
+W6,I think Emma and Jack are at the beach because Emma wanted to buy a cake for,I think Emma and Jack are at the beach because Susan wanted to buy a cake for,Jack,Emma
+W6,I think Sarah and Alex are at the store because Sarah wanted to buy a coin for,I think Sarah and Alex are at the store because Anna wanted to buy a coin for,Alex,Sarah
+W6,I think James and Tom are at the station because James wanted to buy a note for,I think James and Tom are at the station because Henry wanted to buy a note for,Tom,James
+W6,I think Henry and Emma are at the office because Henry wanted to buy a book for,I think Henry and Emma are at the office because John wanted to buy a book for,Emma,Henry
+W6,I think Kate and James are at the garden because Kate wanted to buy a letter for,I think Kate and James are at the garden because Emma wanted to buy a letter for,James,Kate
+W6,I think Tom and John are at the garden because Tom wanted to buy a ball for,I think Tom and John are at the garden because Henry wanted to buy a ball for,John,Tom
+W6,I think Paul and Laura are at the market because Laura wanted to buy a letter for,I think Paul and Laura are at the market because John wanted to buy a letter for,Paul,Laura
+W6,I think Mark and Mary are at the store because Mary wanted to buy a note for,I think Mark and Mary are at the store because Lisa wanted to buy a note for,Mark,Mary
+W6,I think Mary and Anna are at the store because Mary wanted to buy a gift for,I think Mary and Anna are at the store because Paul wanted to buy a gift for,Anna,Mary
+W6,I think Paul and Susan are at the park because Paul wanted to buy a drink for,I think Paul and Susan are at the park because Grace wanted to buy a drink for,Susan,Paul
+W6,I think Mary and Henry are at the office because Mary wanted to buy a coin for,I think Mary and Henry are at the office because James wanted to buy a coin for,Henry,Mary
+W6,I think Mary and Jack are at the beach because Mary wanted to buy a letter for,I think Mary and Jack are at the beach because Kate wanted to buy a letter for,Jack,Mary
+W6,I think Emma and Laura are at the beach because Emma wanted to buy a cake for,I think Emma and Laura are at the beach because Paul wanted to buy a cake for,Laura,Emma
+W6,I think Jack and John are at the market because Jack wanted to buy a drink for,I think Jack and John are at the market because Paul wanted to buy a drink for,John,Jack
+W6,I think Susan and Lisa are at the station because Lisa wanted to buy a cake for,I think Susan and Lisa are at the station because Sarah wanted to buy a cake for,Susan,Lisa
+W6,I think Mark and James are at the beach because Mark wanted to buy a ball for,I think Mark and James are at the beach because David wanted to buy a ball for,James,Mark
+W6,I think Anna and Lisa are at the school because Anna wanted to buy a book for,I think Anna and Lisa are at the school because Kate wanted to buy a book for,Lisa,Anna
+W6,I think Laura and Frank are at the office because Frank wanted to buy a gift for,I think Laura and Frank are at the office because Grace wanted to buy a gift for,Laura,Frank
+W6,I think Tom and John are at the station because Tom wanted to buy a note for,I think Tom and John are at the station because Henry wanted to buy a note for,John,Tom
+W6,I think Grace and Tom are at the market because Grace wanted to buy a letter for,I think Grace and Tom are at the market because Kate wanted to buy a letter for,Tom,Grace
+W6,I think James and Emma are at the garden because Emma wanted to buy a cake for,I think James and Emma are at the garden because John wanted to buy a cake for,James,Emma
+W6,I think Mark and Paul are at the store because Mark wanted to buy a drink for,I think Mark and Paul are at the store because Peter wanted to buy a drink for,Paul,Mark
+W6,I think Tom and Frank are at the garden because Frank wanted to buy a coin for,I think Tom and Frank are at the garden because Alex wanted to buy a coin for,Tom,Frank
+W6,I think Grace and Laura are at the office because Grace wanted to buy a letter for,I think Grace and Laura are at the office because Lisa wanted to buy a letter for,Laura,Grace
+W6,I think Grace and John are at the school because John wanted to buy a coin for,I think Grace and John are at the school because Sarah wanted to buy a coin for,Grace,John
+W6,I think Mary and Frank are at the park because Frank wanted to buy a coin for,I think Mary and Frank are at the park because Emma wanted to buy a coin for,Mary,Frank
+W6,I think John and Alex are at the store because John wanted to buy a book for,I think John and Alex are at the store because Mary wanted to buy a book for,Alex,John
+W6,I think John and Frank are at the beach because John wanted to buy a cake for,I think John and Frank are at the beach because Paul wanted to buy a cake for,Frank,John
+W6,I think Tom and Frank are at the market because Tom wanted to buy a note for,I think Tom and Frank are at the market because Peter wanted to buy a note for,Frank,Tom
+W6,I think Laura and Anna are at the school because Laura wanted to buy a cake for,I think Laura and Anna are at the school because Sarah wanted to buy a cake for,Anna,Laura
+W6,I think Peter and Kate are at the beach because Kate wanted to buy a note for,I think Peter and Kate are at the beach because Henry wanted to buy a note for,Peter,Kate
+W6,I think James and Frank are at the station because Frank wanted to buy a gift for,I think James and Frank are at the station because Emma wanted to buy a gift for,James,Frank
+W6,I think Lisa and Emma are at the store because Lisa wanted to buy a book for,I think Lisa and Emma are at the store because Sarah wanted to buy a book for,Emma,Lisa
+W6,I think Frank and Jack are at the station because Jack wanted to buy a letter for,I think Frank and Jack are at the station because Kate wanted to buy a letter for,Frank,Jack
+W6,I think Kate and Susan are at the office because Susan wanted to buy a cake for,I think Kate and Susan are at the office because David wanted to buy a cake for,Kate,Susan
+W6,I think Sarah and Laura are at the station because Sarah wanted to buy a gift for,I think Sarah and Laura are at the station because Tom wanted to buy a gift for,Laura,Sarah
+W6,I think Henry and Emma are at the garden because Henry wanted to buy a letter for,I think Henry and Emma are at the garden because Peter wanted to buy a letter for,Emma,Henry
+W6,I think Susan and Frank are at the park because Susan wanted to buy a gift for,I think Susan and Frank are at the park because Mary wanted to buy a gift for,Frank,Susan
+W6,I think Paul and Tom are at the office because Tom wanted to buy a letter for,I think Paul and Tom are at the office because Mary wanted to buy a letter for,Paul,Tom
+W6,I think Lisa and Susan are at the school because Susan wanted to buy a book for,I think Lisa and Susan are at the school because Mark wanted to buy a book for,Lisa,Susan
+W6,I think Tom and Emma are at the beach because Emma wanted to buy a letter for,I think Tom and Emma are at the beach because Susan wanted to buy a letter for,Tom,Emma
+W6,I think Sarah and Frank are at the station because Sarah wanted to buy a gift for,I think Sarah and Frank are at the station because Alex wanted to buy a gift for,Frank,Sarah
+W6,I think Lisa and Mark are at the school because Mark wanted to buy a coin for,I think Lisa and Mark are at the school because Susan wanted to buy a coin for,Lisa,Mark
+W6,I think Susan and Henry are at the park because Henry wanted to buy a note for,I think Susan and Henry are at the park because Frank wanted to buy a note for,Susan,Henry
+W6,I think Mary and Lisa are at the beach because Mary wanted to buy a book for,I think Mary and Lisa are at the beach because Emma wanted to buy a book for,Lisa,Mary
+W6,I think Alex and David are at the station because Alex wanted to buy a cake for,I think Alex and David are at the station because Mark wanted to buy a cake for,David,Alex
+W6,I think Emma and Mark are at the station because Emma wanted to buy a coin for,I think Emma and Mark are at the station because Henry wanted to buy a coin for,Mark,Emma
+W6,I think Jack and Laura are at the office because Jack wanted to buy a book for,I think Jack and Laura are at the office because Mark wanted to buy a book for,Laura,Jack
+W6,I think Jack and Emma are at the school because Jack wanted to buy a cake for,I think Jack and Emma are at the school because Tom wanted to buy a cake for,Emma,Jack
+W6,I think Emma and John are at the store because John wanted to buy a drink for,I think Emma and John are at the store because Frank wanted to buy a drink for,Emma,John
+W6,I think Peter and David are at the office because David wanted to buy a note for,I think Peter and David are at the office because Jack wanted to buy a note for,Peter,David
+W6,I think Mary and Mark are at the office because Mark wanted to buy a gift for,I think Mary and Mark are at the office because Kate wanted to buy a gift for,Mary,Mark
+W6,I think Emma and Paul are at the beach because Paul wanted to buy a cake for,I think Emma and Paul are at the beach because Mark wanted to buy a cake for,Emma,Paul
+W6,I think Tom and Alex are at the station because Tom wanted to buy a coin for,I think Tom and Alex are at the station because Mary wanted to buy a coin for,Alex,Tom
+W6,I think James and Mary are at the office because Mary wanted to buy a cake for,I think James and Mary are at the office because Lisa wanted to buy a cake for,James,Mary
+W6,I think Lisa and David are at the office because David wanted to buy a note for,I think Lisa and David are at the office because Peter wanted to buy a note for,Lisa,David
+W6,I think Mary and Lisa are at the store because Mary wanted to buy a coin for,I think Mary and Lisa are at the store because Alex wanted to buy a coin for,Lisa,Mary
+W6,I think Anna and Mary are at the market because Anna wanted to buy a letter for,I think Anna and Mary are at the market because Sarah wanted to buy a letter for,Mary,Anna
+W6,I think Sarah and Frank are at the store because Frank wanted to buy a book for,I think Sarah and Frank are at the store because Anna wanted to buy a book for,Sarah,Frank
+W6,I think Emma and Jack are at the beach because Emma wanted to buy a cake for,I think Emma and Jack are at the beach because Susan wanted to buy a cake for,Jack,Emma
+W6,I think Frank and David are at the market because Frank wanted to buy a cake for,I think Frank and David are at the market because Laura wanted to buy a cake for,David,Frank
+W6,I think Sarah and Susan are at the station because Sarah wanted to buy a note for,I think Sarah and Susan are at the station because Emma wanted to buy a note for,Susan,Sarah
+W6,I think Sarah and Mark are at the garden because Sarah wanted to buy a note for,I think Sarah and Mark are at the garden because Paul wanted to buy a note for,Mark,Sarah
+W6,I think Susan and Henry are at the garden because Susan wanted to buy a gift for,I think Susan and Henry are at the garden because Tom wanted to buy a gift for,Henry,Susan
+W6,I think Peter and Susan are at the market because Susan wanted to buy a book for,I think Peter and Susan are at the market because James wanted to buy a book for,Peter,Susan
+W6,I think Lisa and Tom are at the office because Tom wanted to buy a drink for,I think Lisa and Tom are at the office because James wanted to buy a drink for,Lisa,Tom
+W6,I think Sarah and David are at the store because Sarah wanted to buy a cake for,I think Sarah and David are at the store because Jack wanted to buy a cake for,David,Sarah
+W6,I think David and John are at the market because John wanted to buy a cake for,I think David and John are at the market because Peter wanted to buy a cake for,David,John
+W6,I think Laura and Emma are at the station because Laura wanted to buy a ball for,I think Laura and Emma are at the station because Mark wanted to buy a ball for,Emma,Laura
+W6,I think Jack and Tom are at the store because Tom wanted to buy a coin for,I think Jack and Tom are at the store because Grace wanted to buy a coin for,Jack,Tom
+W6,I think Henry and Susan are at the school because Susan wanted to buy a drink for,I think Henry and Susan are at the school because Grace wanted to buy a drink for,Henry,Susan
+W6,I think Sarah and John are at the store because Sarah wanted to buy a book for,I think Sarah and John are at the store because Alex wanted to buy a book for,John,Sarah
+W6,I think David and Paul are at the beach because Paul wanted to buy a coin for,I think David and Paul are at the beach because Mark wanted to buy a coin for,David,Paul
+W6,I think Alex and David are at the office because David wanted to buy a coin for,I think Alex and David are at the office because Henry wanted to buy a coin for,Alex,David
+W6,I think David and Emma are at the station because David wanted to buy a drink for,I think David and Emma are at the station because James wanted to buy a drink for,Emma,David
+W6,I think Henry and Emma are at the park because Emma wanted to buy a note for,I think Henry and Emma are at the park because Mary wanted to buy a note for,Henry,Emma
+W6,I think David and Frank are at the market because David wanted to buy a note for,I think David and Frank are at the market because Susan wanted to buy a note for,Frank,David
+W6,I think Tom and John are at the station because John wanted to buy a coin for,I think Tom and John are at the station because Alex wanted to buy a coin for,Tom,John
+W6,I think Lisa and Sarah are at the park because Sarah wanted to buy a drink for,I think Lisa and Sarah are at the park because Grace wanted to buy a drink for,Lisa,Sarah
+W6,I think Paul and Grace are at the office because Grace wanted to buy a book for,I think Paul and Grace are at the office because Henry wanted to buy a book for,Paul,Grace
+W6,I think Frank and Jack are at the station because Jack wanted to buy a letter for,I think Frank and Jack are at the station because Paul wanted to buy a letter for,Frank,Jack
+W6,I think James and Anna are at the beach because James wanted to buy a note for,I think James and Anna are at the beach because Mark wanted to buy a note for,Anna,James
+W6,I think Laura and Sarah are at the station because Sarah wanted to buy a letter for,I think Laura and Sarah are at the station because Anna wanted to buy a letter for,Laura,Sarah
+W6,I think Peter and Henry are at the market because Henry wanted to buy a drink for,I think Peter and Henry are at the market because James wanted to buy a drink for,Peter,Henry
+W6,I think Kate and Mary are at the school because Kate wanted to buy a cake for,I think Kate and Mary are at the school because Emma wanted to buy a cake for,Mary,Kate
+W6,I think Alex and Grace are at the office because Alex wanted to buy a book for,I think Alex and Grace are at the office because Tom wanted to buy a book for,Grace,Alex
+W6,I think Henry and Emma are at the park because Henry wanted to buy a gift for,I think Henry and Emma are at the park because Lisa wanted to buy a gift for,Emma,Henry
+W6,I think Lisa and James are at the school because Lisa wanted to buy a coin for,I think Lisa and James are at the school because Frank wanted to buy a coin for,James,Lisa
+W6,I think Tom and Lisa are at the garden because Tom wanted to buy a note for,I think Tom and Lisa are at the garden because Paul wanted to buy a note for,Lisa,Tom
+W6,I think Sarah and James are at the school because James wanted to buy a cake for,I think Sarah and James are at the school because Peter wanted to buy a cake for,Sarah,James
+W7,Question: Grace and Emma were at the station and Grace gave a ball to someone. Who was it? Answer:,Question: Grace and Emma were at the station and Jack gave a ball to someone. Who was it? Answer:,Emma,Grace
+W7,Question: Henry and Jack were at the garden and Henry gave a ball to someone. Who was it? Answer:,Question: Henry and Jack were at the garden and James gave a ball to someone. Who was it? Answer:,Jack,Henry
+W7,Question: Paul and Mark were at the school and Paul gave a letter to someone. Who was it? Answer:,Question: Paul and Mark were at the school and David gave a letter to someone. Who was it? Answer:,Mark,Paul
+W7,Question: Henry and Sarah were at the beach and Sarah gave a book to someone. Who was it? Answer:,Question: Henry and Sarah were at the beach and Emma gave a book to someone. Who was it? Answer:,Henry,Sarah
+W7,Question: Anna and Tom were at the office and Tom gave a gift to someone. Who was it? Answer:,Question: Anna and Tom were at the office and Peter gave a gift to someone. Who was it? Answer:,Anna,Tom
+W7,Question: Emma and Tom were at the market and Emma gave a cake to someone. Who was it? Answer:,Question: Emma and Tom were at the market and Mark gave a cake to someone. Who was it? Answer:,Tom,Emma
+W7,Question: Tom and Emma were at the market and Tom gave a ball to someone. Who was it? Answer:,Question: Tom and Emma were at the market and Lisa gave a ball to someone. Who was it? Answer:,Emma,Tom
+W7,Question: Mary and Alex were at the school and Alex gave a letter to someone. Who was it? Answer:,Question: Mary and Alex were at the school and Lisa gave a letter to someone. Who was it? Answer:,Mary,Alex
+W7,Question: Laura and James were at the office and Laura gave a ball to someone. Who was it? Answer:,Question: Laura and James were at the office and David gave a ball to someone. Who was it? Answer:,James,Laura
+W7,Question: Peter and Henry were at the station and Henry gave a coin to someone. Who was it? Answer:,Question: Peter and Henry were at the station and Susan gave a coin to someone. Who was it? Answer:,Peter,Henry
+W7,Question: Grace and Frank were at the station and Grace gave a cake to someone. Who was it? Answer:,Question: Grace and Frank were at the station and Mary gave a cake to someone. Who was it? Answer:,Frank,Grace
+W7,Question: James and Susan were at the garden and Susan gave a drink to someone. Who was it? Answer:,Question: James and Susan were at the garden and Paul gave a drink to someone. Who was it? Answer:,James,Susan
+W7,Question: Lisa and Henry were at the market and Lisa gave a cake to someone. Who was it? Answer:,Question: Lisa and Henry were at the market and Mark gave a cake to someone. Who was it? Answer:,Henry,Lisa
+W7,Question: Grace and Kate were at the office and Grace gave a cake to someone. Who was it? Answer:,Question: Grace and Kate were at the office and Susan gave a cake to someone. Who was it? Answer:,Kate,Grace
+W7,Question: Sarah and Jack were at the station and Sarah gave a cake to someone. Who was it? Answer:,Question: Sarah and Jack were at the station and Frank gave a cake to someone. Who was it? Answer:,Jack,Sarah
+W7,Question: Jack and Tom were at the school and Tom gave a gift to someone. Who was it? Answer:,Question: Jack and Tom were at the school and Lisa gave a gift to someone. Who was it? Answer:,Jack,Tom
+W7,Question: Sarah and John were at the office and John gave a ball to someone. Who was it? Answer:,Question: Sarah and John were at the office and Alex gave a ball to someone. Who was it? Answer:,Sarah,John
+W7,Question: Sarah and Peter were at the store and Peter gave a coin to someone. Who was it? Answer:,Question: Sarah and Peter were at the store and Tom gave a coin to someone. Who was it? Answer:,Sarah,Peter
+W7,Question: Paul and Lisa were at the school and Paul gave a gift to someone. Who was it? Answer:,Question: Paul and Lisa were at the school and James gave a gift to someone. Who was it? Answer:,Lisa,Paul
+W7,Question: Sarah and Grace were at the office and Sarah gave a drink to someone. Who was it? Answer:,Question: Sarah and Grace were at the office and Jack gave a drink to someone. Who was it? Answer:,Grace,Sarah
+W7,Question: Tom and James were at the school and Tom gave a note to someone. Who was it? Answer:,Question: Tom and James were at the school and Lisa gave a note to someone. Who was it? Answer:,James,Tom
+W7,Question: Jack and John were at the office and John gave a coin to someone. Who was it? Answer:,Question: Jack and John were at the office and Anna gave a coin to someone. Who was it? Answer:,Jack,John
+W7,Question: Lisa and John were at the station and John gave a gift to someone. Who was it? Answer:,Question: Lisa and John were at the station and Grace gave a gift to someone. Who was it? Answer:,Lisa,John
+W7,Question: Anna and Sarah were at the market and Anna gave a book to someone. Who was it? Answer:,Question: Anna and Sarah were at the market and Emma gave a book to someone. Who was it? Answer:,Sarah,Anna
+W7,Question: Mary and Sarah were at the station and Mary gave a note to someone. Who was it? Answer:,Question: Mary and Sarah were at the station and Susan gave a note to someone. Who was it? Answer:,Sarah,Mary
+W7,Question: Kate and Frank were at the office and Frank gave a letter to someone. Who was it? Answer:,Question: Kate and Frank were at the office and Sarah gave a letter to someone. Who was it? Answer:,Kate,Frank
+W7,Question: Emma and Alex were at the market and Emma gave a cake to someone. Who was it? Answer:,Question: Emma and Alex were at the market and Mary gave a cake to someone. Who was it? Answer:,Alex,Emma
+W7,Question: Frank and Mary were at the station and Frank gave a letter to someone. Who was it? Answer:,Question: Frank and Mary were at the station and James gave a letter to someone. Who was it? Answer:,Mary,Frank
+W7,Question: David and Mark were at the garden and David gave a drink to someone. Who was it? Answer:,Question: David and Mark were at the garden and James gave a drink to someone. Who was it? Answer:,Mark,David
+W7,Question: Laura and Mark were at the park and Mark gave a note to someone. Who was it? Answer:,Question: Laura and Mark were at the park and Grace gave a note to someone. Who was it? Answer:,Laura,Mark
+W7,Question: Sarah and David were at the market and David gave a gift to someone. Who was it? Answer:,Question: Sarah and David were at the market and Emma gave a gift to someone. Who was it? Answer:,Sarah,David
+W7,Question: Mary and Kate were at the school and Kate gave a ball to someone. Who was it? Answer:,Question: Mary and Kate were at the school and Laura gave a ball to someone. Who was it? Answer:,Mary,Kate
+W7,Question: Jack and Mark were at the market and Mark gave a cake to someone. Who was it? Answer:,Question: Jack and Mark were at the market and Susan gave a cake to someone. Who was it? Answer:,Jack,Mark
+W7,Question: Laura and Jack were at the market and Laura gave a cake to someone. Who was it? Answer:,Question: Laura and Jack were at the market and Peter gave a cake to someone. Who was it? Answer:,Jack,Laura
+W7,Question: Frank and Sarah were at the garden and Sarah gave a ball to someone. Who was it? Answer:,Question: Frank and Sarah were at the garden and Emma gave a ball to someone. Who was it? Answer:,Frank,Sarah
+W7,Question: Tom and Mary were at the store and Tom gave a drink to someone. Who was it? Answer:,Question: Tom and Mary were at the store and James gave a drink to someone. Who was it? Answer:,Mary,Tom
+W7,Question: James and Peter were at the store and Peter gave a letter to someone. Who was it? Answer:,Question: James and Peter were at the store and Kate gave a letter to someone. Who was it? Answer:,James,Peter
+W7,Question: Mark and Anna were at the store and Anna gave a gift to someone. Who was it? Answer:,Question: Mark and Anna were at the store and Jack gave a gift to someone. Who was it? Answer:,Mark,Anna
+W7,Question: Frank and Jack were at the park and Frank gave a note to someone. Who was it? Answer:,Question: Frank and Jack were at the park and Mark gave a note to someone. Who was it? Answer:,Jack,Frank
+W7,Question: Jack and Mary were at the school and Jack gave a letter to someone. Who was it? Answer:,Question: Jack and Mary were at the school and Grace gave a letter to someone. Who was it? Answer:,Mary,Jack
+W7,Question: Paul and Sarah were at the station and Paul gave a cake to someone. Who was it? Answer:,Question: Paul and Sarah were at the station and Laura gave a cake to someone. Who was it? Answer:,Sarah,Paul
+W7,Question: Mary and Peter were at the store and Mary gave a gift to someone. Who was it? Answer:,Question: Mary and Peter were at the store and Tom gave a gift to someone. Who was it? Answer:,Peter,Mary
+W7,Question: John and Anna were at the garden and John gave a ball to someone. Who was it? Answer:,Question: John and Anna were at the garden and Frank gave a ball to someone. Who was it? Answer:,Anna,John
+W7,Question: Jack and Susan were at the garden and Susan gave a cake to someone. Who was it? Answer:,Question: Jack and Susan were at the garden and Henry gave a cake to someone. Who was it? Answer:,Jack,Susan
+W7,Question: Mark and Peter were at the beach and Peter gave a cake to someone. Who was it? Answer:,Question: Mark and Peter were at the beach and Paul gave a cake to someone. Who was it? Answer:,Mark,Peter
+W7,Question: Mark and Frank were at the station and Frank gave a letter to someone. Who was it? Answer:,Question: Mark and Frank were at the station and Sarah gave a letter to someone. Who was it? Answer:,Mark,Frank
+W7,Question: Anna and Sarah were at the beach and Anna gave a book to someone. Who was it? Answer:,Question: Anna and Sarah were at the beach and John gave a book to someone. Who was it? Answer:,Sarah,Anna
+W7,Question: David and Mary were at the school and Mary gave a gift to someone. Who was it? Answer:,Question: David and Mary were at the school and Kate gave a gift to someone. Who was it? Answer:,David,Mary
+W7,Question: James and John were at the school and John gave a coin to someone. Who was it? Answer:,Question: James and John were at the school and Kate gave a coin to someone. Who was it? Answer:,James,John
+W7,Question: John and Kate were at the store and Kate gave a ball to someone. Who was it? Answer:,Question: John and Kate were at the store and Grace gave a ball to someone. Who was it? Answer:,John,Kate
+W7,Question: Emma and James were at the station and Emma gave a gift to someone. Who was it? Answer:,Question: Emma and James were at the station and Anna gave a gift to someone. Who was it? Answer:,James,Emma
+W7,Question: Alex and John were at the office and Alex gave a drink to someone. Who was it? Answer:,Question: Alex and John were at the office and Mark gave a drink to someone. Who was it? Answer:,John,Alex
+W7,Question: Peter and Henry were at the market and Henry gave a coin to someone. Who was it? Answer:,Question: Peter and Henry were at the market and Mark gave a coin to someone. Who was it? Answer:,Peter,Henry
+W7,Question: Frank and Sarah were at the beach and Sarah gave a cake to someone. Who was it? Answer:,Question: Frank and Sarah were at the beach and Jack gave a cake to someone. Who was it? Answer:,Frank,Sarah
+W7,Question: David and Peter were at the garden and David gave a cake to someone. Who was it? Answer:,Question: David and Peter were at the garden and Alex gave a cake to someone. Who was it? Answer:,Peter,David
+W7,Question: David and Lisa were at the school and Lisa gave a letter to someone. Who was it? Answer:,Question: David and Lisa were at the school and Kate gave a letter to someone. Who was it? Answer:,David,Lisa
+W7,Question: Lisa and Mark were at the store and Mark gave a drink to someone. Who was it? Answer:,Question: Lisa and Mark were at the store and Paul gave a drink to someone. Who was it? Answer:,Lisa,Mark
+W7,Question: David and Emma were at the garden and Emma gave a note to someone. Who was it? Answer:,Question: David and Emma were at the garden and Mark gave a note to someone. Who was it? Answer:,David,Emma
+W7,Question: David and John were at the station and John gave a book to someone. Who was it? Answer:,Question: David and John were at the station and Laura gave a book to someone. Who was it? Answer:,David,John
+W7,Question: Sarah and Alex were at the store and Alex gave a cake to someone. Who was it? Answer:,Question: Sarah and Alex were at the store and Kate gave a cake to someone. Who was it? Answer:,Sarah,Alex
+W7,Question: John and Jack were at the school and John gave a drink to someone. Who was it? Answer:,Question: John and Jack were at the school and Sarah gave a drink to someone. Who was it? Answer:,Jack,John
+W7,Question: Mary and David were at the station and David gave a note to someone. Who was it? Answer:,Question: Mary and David were at the station and Emma gave a note to someone. Who was it? Answer:,Mary,David
+W7,Question: Emma and Laura were at the store and Emma gave a note to someone. Who was it? Answer:,Question: Emma and Laura were at the store and Henry gave a note to someone. Who was it? Answer:,Laura,Emma
+W7,Question: Sarah and Frank were at the station and Sarah gave a note to someone. Who was it? Answer:,Question: Sarah and Frank were at the station and Grace gave a note to someone. Who was it? Answer:,Frank,Sarah
+W7,Question: Emma and Peter were at the store and Emma gave a letter to someone. Who was it? Answer:,Question: Emma and Peter were at the store and Paul gave a letter to someone. Who was it? Answer:,Peter,Emma
+W7,Question: Alex and Henry were at the park and Henry gave a book to someone. Who was it? Answer:,Question: Alex and Henry were at the park and Grace gave a book to someone. Who was it? Answer:,Alex,Henry
+W7,Question: Mary and Sarah were at the station and Sarah gave a gift to someone. Who was it? Answer:,Question: Mary and Sarah were at the station and Peter gave a gift to someone. Who was it? Answer:,Mary,Sarah
+W7,Question: Sarah and Alex were at the market and Alex gave a gift to someone. Who was it? Answer:,Question: Sarah and Alex were at the market and Emma gave a gift to someone. Who was it? Answer:,Sarah,Alex
+W7,Question: Mary and Susan were at the beach and Susan gave a letter to someone. Who was it? Answer:,Question: Mary and Susan were at the beach and Kate gave a letter to someone. Who was it? Answer:,Mary,Susan
+W7,Question: Sarah and Paul were at the store and Sarah gave a drink to someone. Who was it? Answer:,Question: Sarah and Paul were at the store and Tom gave a drink to someone. Who was it? Answer:,Paul,Sarah
+W7,Question: Mary and David were at the store and Mary gave a drink to someone. Who was it? Answer:,Question: Mary and David were at the store and Susan gave a drink to someone. Who was it? Answer:,David,Mary
+W7,Question: Peter and John were at the school and John gave a cake to someone. Who was it? Answer:,Question: Peter and John were at the school and David gave a cake to someone. Who was it? Answer:,Peter,John
+W7,Question: Susan and Jack were at the park and Jack gave a letter to someone. Who was it? Answer:,Question: Susan and Jack were at the park and Grace gave a letter to someone. Who was it? Answer:,Susan,Jack
+W7,Question: David and Henry were at the market and David gave a coin to someone. Who was it? Answer:,Question: David and Henry were at the market and Jack gave a coin to someone. Who was it? Answer:,Henry,David
+W7,Question: Lisa and Alex were at the garden and Lisa gave a gift to someone. Who was it? Answer:,Question: Lisa and Alex were at the garden and John gave a gift to someone. Who was it? Answer:,Alex,Lisa
+W7,Question: Mary and Laura were at the park and Laura gave a ball to someone. Who was it? Answer:,Question: Mary and Laura were at the park and Susan gave a ball to someone. Who was it? Answer:,Mary,Laura
+W7,Question: Paul and Anna were at the station and Anna gave a gift to someone. Who was it? Answer:,Question: Paul and Anna were at the station and Laura gave a gift to someone. Who was it? Answer:,Paul,Anna
+W7,Question: Mary and Susan were at the park and Susan gave a cake to someone. Who was it? Answer:,Question: Mary and Susan were at the park and Sarah gave a cake to someone. Who was it? Answer:,Mary,Susan
+W7,Question: Susan and Anna were at the store and Anna gave a ball to someone. Who was it? Answer:,Question: Susan and Anna were at the store and Sarah gave a ball to someone. Who was it? Answer:,Susan,Anna
+W7,Question: Emma and Susan were at the store and Emma gave a book to someone. Who was it? Answer:,Question: Emma and Susan were at the store and John gave a book to someone. Who was it? Answer:,Susan,Emma
+W7,Question: Kate and Susan were at the store and Susan gave a letter to someone. Who was it? Answer:,Question: Kate and Susan were at the store and Paul gave a letter to someone. Who was it? Answer:,Kate,Susan
+W7,Question: James and David were at the school and James gave a letter to someone. Who was it? Answer:,Question: James and David were at the school and Grace gave a letter to someone. Who was it? Answer:,David,James
+W7,Question: Laura and Emma were at the park and Laura gave a cake to someone. Who was it? Answer:,Question: Laura and Emma were at the park and Mark gave a cake to someone. Who was it? Answer:,Emma,Laura
+W7,Question: Grace and James were at the garden and Grace gave a letter to someone. Who was it? Answer:,Question: Grace and James were at the garden and Frank gave a letter to someone. Who was it? Answer:,James,Grace
+W7,Question: Grace and Anna were at the beach and Anna gave a ball to someone. Who was it? Answer:,Question: Grace and Anna were at the beach and Sarah gave a ball to someone. Who was it? Answer:,Grace,Anna
+W7,Question: Susan and David were at the park and Susan gave a cake to someone. Who was it? Answer:,Question: Susan and David were at the park and Mark gave a cake to someone. Who was it? Answer:,David,Susan
+W7,Question: John and Laura were at the school and Laura gave a note to someone. Who was it? Answer:,Question: John and Laura were at the school and Susan gave a note to someone. Who was it? Answer:,John,Laura
+W7,Question: Mary and Laura were at the station and Mary gave a cake to someone. Who was it? Answer:,Question: Mary and Laura were at the station and James gave a cake to someone. Who was it? Answer:,Laura,Mary
+W7,Question: Anna and Kate were at the beach and Kate gave a book to someone. Who was it? Answer:,Question: Anna and Kate were at the beach and Frank gave a book to someone. Who was it? Answer:,Anna,Kate
+W7,Question: Tom and Peter were at the market and Tom gave a note to someone. Who was it? Answer:,Question: Tom and Peter were at the market and John gave a note to someone. Who was it? Answer:,Peter,Tom
+W7,Question: Peter and Mark were at the beach and Mark gave a coin to someone. Who was it? Answer:,Question: Peter and Mark were at the beach and Sarah gave a coin to someone. Who was it? Answer:,Peter,Mark
+W7,Question: Mark and Laura were at the store and Mark gave a coin to someone. Who was it? Answer:,Question: Mark and Laura were at the store and Alex gave a coin to someone. Who was it? Answer:,Laura,Mark
+W7,Question: Mark and Frank were at the store and Mark gave a drink to someone. Who was it? Answer:,Question: Mark and Frank were at the store and Kate gave a drink to someone. Who was it? Answer:,Frank,Mark
+W7,Question: Paul and Mary were at the store and Paul gave a gift to someone. Who was it? Answer:,Question: Paul and Mary were at the store and Tom gave a gift to someone. Who was it? Answer:,Mary,Paul
+W7,Question: Mary and Peter were at the beach and Peter gave a ball to someone. Who was it? Answer:,Question: Mary and Peter were at the beach and Henry gave a ball to someone. Who was it? Answer:,Mary,Peter
+W7,Question: Paul and Alex were at the store and Alex gave a cake to someone. Who was it? Answer:,Question: Paul and Alex were at the store and Tom gave a cake to someone. Who was it? Answer:,Paul,Alex
+W7,Question: Peter and Grace were at the store and Peter gave a cake to someone. Who was it? Answer:,Question: Peter and Grace were at the store and Mark gave a cake to someone. Who was it? Answer:,Grace,Peter
+W7,Question: Kate and Emma were at the market and Emma gave a coin to someone. Who was it? Answer:,Question: Kate and Emma were at the market and Anna gave a coin to someone. Who was it? Answer:,Kate,Emma
+W7,Question: John and Alex were at the park and Alex gave a cake to someone. Who was it? Answer:,Question: John and Alex were at the park and Paul gave a cake to someone. Who was it? Answer:,John,Alex
+W7,Question: Emma and Tom were at the market and Tom gave a ball to someone. Who was it? Answer:,Question: Emma and Tom were at the market and Laura gave a ball to someone. Who was it? Answer:,Emma,Tom
+W8,"The long meeting at the garden had tired out Sarah and Tom, and in the end Tom left the cake with","The long meeting at the garden had tired out Sarah and Tom, and in the end Alex left the cake with",Sarah,Tom
+W8,"The long meeting at the school had tired out Lisa and Tom, and in the end Lisa left the letter with","The long meeting at the school had tired out Lisa and Tom, and in the end David left the letter with",Tom,Lisa
+W8,"The long meeting at the office had tired out David and Paul, and in the end David left the book with","The long meeting at the office had tired out David and Paul, and in the end James left the book with",Paul,David
+W8,"The long meeting at the beach had tired out Jack and James, and in the end James left the cake with","The long meeting at the beach had tired out Jack and James, and in the end Henry left the cake with",Jack,James
+W8,"The long meeting at the store had tired out Mary and Frank, and in the end Mary left the coin with","The long meeting at the store had tired out Mary and Frank, and in the end Laura left the coin with",Frank,Mary
+W8,"The long meeting at the station had tired out Emma and Paul, and in the end Emma left the letter with","The long meeting at the station had tired out Emma and Paul, and in the end David left the letter with",Paul,Emma
+W8,"The long meeting at the market had tired out Peter and Tom, and in the end Peter left the gift with","The long meeting at the market had tired out Peter and Tom, and in the end James left the gift with",Tom,Peter
+W8,"The long meeting at the beach had tired out Emma and Laura, and in the end Laura left the gift with","The long meeting at the beach had tired out Emma and Laura, and in the end John left the gift with",Emma,Laura
+W8,"The long meeting at the store had tired out Henry and Kate, and in the end Henry left the letter with","The long meeting at the store had tired out Henry and Kate, and in the end Anna left the letter with",Kate,Henry
+W8,"The long meeting at the park had tired out Peter and Frank, and in the end Frank left the gift with","The long meeting at the park had tired out Peter and Frank, and in the end David left the gift with",Peter,Frank
+W8,"The long meeting at the beach had tired out Frank and Anna, and in the end Anna left the ball with","The long meeting at the beach had tired out Frank and Anna, and in the end Sarah left the ball with",Frank,Anna
+W8,"The long meeting at the store had tired out Sarah and Paul, and in the end Sarah left the note with","The long meeting at the store had tired out Sarah and Paul, and in the end Alex left the note with",Paul,Sarah
+W8,"The long meeting at the station had tired out Paul and Mark, and in the end Mark left the book with","The long meeting at the station had tired out Paul and Mark, and in the end Henry left the book with",Paul,Mark
+W8,"The long meeting at the station had tired out Alex and Mary, and in the end Mary left the gift with","The long meeting at the station had tired out Alex and Mary, and in the end Frank left the gift with",Alex,Mary
+W8,"The long meeting at the market had tired out David and Henry, and in the end Henry left the letter with","The long meeting at the market had tired out David and Henry, and in the end Sarah left the letter with",David,Henry
+W8,"The long meeting at the market had tired out Paul and Tom, and in the end Tom left the book with","The long meeting at the market had tired out Paul and Tom, and in the end Lisa left the book with",Paul,Tom
+W8,"The long meeting at the store had tired out David and Henry, and in the end David left the book with","The long meeting at the store had tired out David and Henry, and in the end Sarah left the book with",Henry,David
+W8,"The long meeting at the beach had tired out Susan and James, and in the end James left the note with","The long meeting at the beach had tired out Susan and James, and in the end Tom left the note with",Susan,James
+W8,"The long meeting at the school had tired out Alex and Paul, and in the end Paul left the cake with","The long meeting at the school had tired out Alex and Paul, and in the end James left the cake with",Alex,Paul
+W8,"The long meeting at the market had tired out Peter and Frank, and in the end Peter left the book with","The long meeting at the market had tired out Peter and Frank, and in the end Sarah left the book with",Frank,Peter
+W8,"The long meeting at the office had tired out Tom and Frank, and in the end Frank left the book with","The long meeting at the office had tired out Tom and Frank, and in the end Peter left the book with",Tom,Frank
+W8,"The long meeting at the market had tired out Frank and Henry, and in the end Frank left the cake with","The long meeting at the market had tired out Frank and Henry, and in the end James left the cake with",Henry,Frank
+W8,"The long meeting at the park had tired out Anna and Susan, and in the end Susan left the gift with","The long meeting at the park had tired out Anna and Susan, and in the end Laura left the gift with",Anna,Susan
+W8,"The long meeting at the school had tired out Mary and John, and in the end Mary left the cake with","The long meeting at the school had tired out Mary and John, and in the end Henry left the cake with",John,Mary
+W8,"The long meeting at the store had tired out Tom and Mary, and in the end Tom left the drink with","The long meeting at the store had tired out Tom and Mary, and in the end Mark left the drink with",Mary,Tom
+W8,"The long meeting at the station had tired out Mary and Alex, and in the end Mary left the drink with","The long meeting at the station had tired out Mary and Alex, and in the end Emma left the drink with",Alex,Mary
+W8,"The long meeting at the garden had tired out Laura and Mark, and in the end Laura left the drink with","The long meeting at the garden had tired out Laura and Mark, and in the end David left the drink with",Mark,Laura
+W8,"The long meeting at the market had tired out Emma and Alex, and in the end Alex left the coin with","The long meeting at the market had tired out Emma and Alex, and in the end Lisa left the coin with",Emma,Alex
+W8,"The long meeting at the school had tired out Mary and Anna, and in the end Anna left the coin with","The long meeting at the school had tired out Mary and Anna, and in the end John left the coin with",Mary,Anna
+W8,"The long meeting at the market had tired out John and Grace, and in the end Grace left the cake with","The long meeting at the market had tired out John and Grace, and in the end Anna left the cake with",John,Grace
+W8,"The long meeting at the market had tired out Peter and Henry, and in the end Peter left the gift with","The long meeting at the market had tired out Peter and Henry, and in the end Susan left the gift with",Henry,Peter
+W8,"The long meeting at the school had tired out Paul and Lisa, and in the end Paul left the ball with","The long meeting at the school had tired out Paul and Lisa, and in the end James left the ball with",Lisa,Paul
+W8,"The long meeting at the beach had tired out Kate and James, and in the end Kate left the note with","The long meeting at the beach had tired out Kate and James, and in the end Henry left the note with",James,Kate
+W8,"The long meeting at the market had tired out Lisa and Grace, and in the end Lisa left the letter with","The long meeting at the market had tired out Lisa and Grace, and in the end Tom left the letter with",Grace,Lisa
+W8,"The long meeting at the store had tired out Paul and Jack, and in the end Jack left the letter with","The long meeting at the store had tired out Paul and Jack, and in the end Kate left the letter with",Paul,Jack
+W8,"The long meeting at the market had tired out Jack and Sarah, and in the end Jack left the book with","The long meeting at the market had tired out Jack and Sarah, and in the end Peter left the book with",Sarah,Jack
+W8,"The long meeting at the store had tired out Laura and Lisa, and in the end Laura left the cake with","The long meeting at the store had tired out Laura and Lisa, and in the end Mark left the cake with",Lisa,Laura
+W8,"The long meeting at the park had tired out Peter and Paul, and in the end Peter left the drink with","The long meeting at the park had tired out Peter and Paul, and in the end James left the drink with",Paul,Peter
+W8,"The long meeting at the park had tired out Grace and Emma, and in the end Emma left the coin with","The long meeting at the park had tired out Grace and Emma, and in the end John left the coin with",Grace,Emma
+W8,"The long meeting at the station had tired out Sarah and James, and in the end Sarah left the coin with","The long meeting at the station had tired out Sarah and James, and in the end Alex left the coin with",James,Sarah
+W8,"The long meeting at the office had tired out Mary and Tom, and in the end Mary left the ball with","The long meeting at the office had tired out Mary and Tom, and in the end Mark left the ball with",Tom,Mary
+W8,"The long meeting at the school had tired out Mark and Lisa, and in the end Lisa left the letter with","The long meeting at the school had tired out Mark and Lisa, and in the end Laura left the letter with",Mark,Lisa
+W8,"The long meeting at the office had tired out Peter and Mark, and in the end Mark left the book with","The long meeting at the office had tired out Peter and Mark, and in the end Frank left the book with",Peter,Mark
+W8,"The long meeting at the store had tired out Lisa and Jack, and in the end Lisa left the letter with","The long meeting at the store had tired out Lisa and Jack, and in the end Tom left the letter with",Jack,Lisa
+W8,"The long meeting at the station had tired out Mark and Tom, and in the end Tom left the letter with","The long meeting at the station had tired out Mark and Tom, and in the end Sarah left the letter with",Mark,Tom
+W8,"The long meeting at the beach had tired out Frank and Jack, and in the end Jack left the letter with","The long meeting at the beach had tired out Frank and Jack, and in the end Grace left the letter with",Frank,Jack
+W8,"The long meeting at the station had tired out Henry and James, and in the end James left the book with","The long meeting at the station had tired out Henry and James, and in the end Lisa left the book with",Henry,James
+W8,"The long meeting at the beach had tired out Henry and Sarah, and in the end Sarah left the drink with","The long meeting at the beach had tired out Henry and Sarah, and in the end Anna left the drink with",Henry,Sarah
+W8,"The long meeting at the station had tired out Anna and Peter, and in the end Anna left the coin with","The long meeting at the station had tired out Anna and Peter, and in the end Mary left the coin with",Peter,Anna
+W8,"The long meeting at the market had tired out Laura and James, and in the end James left the cake with","The long meeting at the market had tired out Laura and James, and in the end Anna left the cake with",Laura,James
+W8,"The long meeting at the office had tired out Anna and Henry, and in the end Henry left the cake with","The long meeting at the office had tired out Anna and Henry, and in the end Peter left the cake with",Anna,Henry
+W8,"The long meeting at the school had tired out Sarah and Alex, and in the end Sarah left the letter with","The long meeting at the school had tired out Sarah and Alex, and in the end Paul left the letter with",Alex,Sarah
+W8,"The long meeting at the park had tired out Tom and Susan, and in the end Tom left the letter with","The long meeting at the park had tired out Tom and Susan, and in the end Laura left the letter with",Susan,Tom
+W8,"The long meeting at the beach had tired out Jack and David, and in the end David left the ball with","The long meeting at the beach had tired out Jack and David, and in the end Mary left the ball with",Jack,David
+W8,"The long meeting at the station had tired out Mary and Kate, and in the end Kate left the ball with","The long meeting at the station had tired out Mary and Kate, and in the end Lisa left the ball with",Mary,Kate
+W8,"The long meeting at the beach had tired out Jack and Grace, and in the end Grace left the book with","The long meeting at the beach had tired out Jack and Grace, and in the end Susan left the book with",Jack,Grace
+W8,"The long meeting at the park had tired out Emma and Paul, and in the end Emma left the letter with","The long meeting at the park had tired out Emma and Paul, and in the end Laura left the letter with",Paul,Emma
+W8,"The long meeting at the office had tired out Lisa and Tom, and in the end Tom left the note with","The long meeting at the office had tired out Lisa and Tom, and in the end Sarah left the note with",Lisa,Tom
+W8,"The long meeting at the office had tired out Frank and Jack, and in the end Jack left the coin with","The long meeting at the office had tired out Frank and Jack, and in the end John left the coin with",Frank,Jack
+W8,"The long meeting at the school had tired out Sarah and Paul, and in the end Paul left the ball with","The long meeting at the school had tired out Sarah and Paul, and in the end Frank left the ball with",Sarah,Paul
+W8,"The long meeting at the park had tired out Lisa and David, and in the end Lisa left the coin with","The long meeting at the park had tired out Lisa and David, and in the end Frank left the coin with",David,Lisa
+W8,"The long meeting at the school had tired out Susan and Henry, and in the end Henry left the gift with","The long meeting at the school had tired out Susan and Henry, and in the end Frank left the gift with",Susan,Henry
+W8,"The long meeting at the market had tired out Tom and Paul, and in the end Tom left the letter with","The long meeting at the market had tired out Tom and Paul, and in the end Frank left the letter with",Paul,Tom
+W8,"The long meeting at the school had tired out David and Paul, and in the end David left the gift with","The long meeting at the school had tired out David and Paul, and in the end Mark left the gift with",Paul,David
+W8,"The long meeting at the store had tired out Alex and Lisa, and in the end Alex left the letter with","The long meeting at the store had tired out Alex and Lisa, and in the end Laura left the letter with",Lisa,Alex
+W8,"The long meeting at the office had tired out Kate and Jack, and in the end Jack left the book with","The long meeting at the office had tired out Kate and Jack, and in the end Laura left the book with",Kate,Jack
+W8,"The long meeting at the store had tired out Emma and Henry, and in the end Emma left the ball with","The long meeting at the store had tired out Emma and Henry, and in the end Anna left the ball with",Henry,Emma
+W8,"The long meeting at the market had tired out Peter and Jack, and in the end Peter left the book with","The long meeting at the market had tired out Peter and Jack, and in the end Paul left the book with",Jack,Peter
+W8,"The long meeting at the station had tired out John and David, and in the end David left the ball with","The long meeting at the station had tired out John and David, and in the end Tom left the ball with",John,David
+W8,"The long meeting at the store had tired out Anna and Lisa, and in the end Anna left the ball with","The long meeting at the store had tired out Anna and Lisa, and in the end Kate left the ball with",Lisa,Anna
+W8,"The long meeting at the park had tired out Susan and Anna, and in the end Anna left the cake with","The long meeting at the park had tired out Susan and Anna, and in the end John left the cake with",Susan,Anna
+W8,"The long meeting at the office had tired out Jack and David, and in the end David left the note with","The long meeting at the office had tired out Jack and David, and in the end Mark left the note with",Jack,David
+W8,"The long meeting at the school had tired out John and Laura, and in the end Laura left the coin with","The long meeting at the school had tired out John and Laura, and in the end Sarah left the coin with",John,Laura
+W8,"The long meeting at the station had tired out Paul and Tom, and in the end Paul left the note with","The long meeting at the station had tired out Paul and Tom, and in the end Susan left the note with",Tom,Paul
+W8,"The long meeting at the station had tired out Lisa and Sarah, and in the end Sarah left the note with","The long meeting at the station had tired out Lisa and Sarah, and in the end John left the note with",Lisa,Sarah
+W8,"The long meeting at the beach had tired out Kate and Susan, and in the end Susan left the ball with","The long meeting at the beach had tired out Kate and Susan, and in the end Mark left the ball with",Kate,Susan
+W8,"The long meeting at the office had tired out Jack and Kate, and in the end Jack left the cake with","The long meeting at the office had tired out Jack and Kate, and in the end Peter left the cake with",Kate,Jack
+W8,"The long meeting at the station had tired out James and Paul, and in the end Paul left the letter with","The long meeting at the station had tired out James and Paul, and in the end Anna left the letter with",James,Paul
+W8,"The long meeting at the office had tired out Anna and Jack, and in the end Jack left the gift with","The long meeting at the office had tired out Anna and Jack, and in the end Henry left the gift with",Anna,Jack
+W8,"The long meeting at the market had tired out Mary and Sarah, and in the end Sarah left the note with","The long meeting at the market had tired out Mary and Sarah, and in the end Alex left the note with",Mary,Sarah
+W8,"The long meeting at the park had tired out Mark and Sarah, and in the end Mark left the gift with","The long meeting at the park had tired out Mark and Sarah, and in the end Susan left the gift with",Sarah,Mark
+W8,"The long meeting at the garden had tired out Henry and James, and in the end Henry left the coin with","The long meeting at the garden had tired out Henry and James, and in the end Paul left the coin with",James,Henry
+W8,"The long meeting at the store had tired out Emma and Henry, and in the end Emma left the ball with","The long meeting at the store had tired out Emma and Henry, and in the end Sarah left the ball with",Henry,Emma
+W8,"The long meeting at the park had tired out James and Sarah, and in the end Sarah left the note with","The long meeting at the park had tired out James and Sarah, and in the end John left the note with",James,Sarah
+W8,"The long meeting at the garden had tired out Anna and Jack, and in the end Jack left the drink with","The long meeting at the garden had tired out Anna and Jack, and in the end Peter left the drink with",Anna,Jack
+W8,"The long meeting at the school had tired out Henry and John, and in the end John left the coin with","The long meeting at the school had tired out Henry and John, and in the end Mark left the coin with",Henry,John
+W8,"The long meeting at the beach had tired out Lisa and Henry, and in the end Henry left the note with","The long meeting at the beach had tired out Lisa and Henry, and in the end Kate left the note with",Lisa,Henry
+W8,"The long meeting at the garden had tired out Anna and Kate, and in the end Anna left the gift with","The long meeting at the garden had tired out Anna and Kate, and in the end James left the gift with",Kate,Anna
+W8,"The long meeting at the garden had tired out Kate and Mary, and in the end Kate left the drink with","The long meeting at the garden had tired out Kate and Mary, and in the end Susan left the drink with",Mary,Kate
+W8,"The long meeting at the school had tired out Kate and Grace, and in the end Kate left the book with","The long meeting at the school had tired out Kate and Grace, and in the end Anna left the book with",Grace,Kate
+W8,"The long meeting at the office had tired out Frank and Mary, and in the end Mary left the ball with","The long meeting at the office had tired out Frank and Mary, and in the end Peter left the ball with",Frank,Mary
+W8,"The long meeting at the school had tired out Paul and Mary, and in the end Paul left the ball with","The long meeting at the school had tired out Paul and Mary, and in the end Henry left the ball with",Mary,Paul
+W8,"The long meeting at the station had tired out Mary and Mark, and in the end Mary left the letter with","The long meeting at the station had tired out Mary and Mark, and in the end Kate left the letter with",Mark,Mary
+W8,"The long meeting at the market had tired out Mary and Emma, and in the end Mary left the note with","The long meeting at the market had tired out Mary and Emma, and in the end John left the note with",Emma,Mary
+W8,"The long meeting at the beach had tired out John and Henry, and in the end Henry left the letter with","The long meeting at the beach had tired out John and Henry, and in the end Laura left the letter with",John,Henry
+W8,"The long meeting at the market had tired out Lisa and Kate, and in the end Lisa left the coin with","The long meeting at the market had tired out Lisa and Kate, and in the end Mark left the coin with",Kate,Lisa
+W8,"The long meeting at the market had tired out Anna and Peter, and in the end Peter left the cake with","The long meeting at the market had tired out Anna and Peter, and in the end Paul left the cake with",Anna,Peter
+W8,"The long meeting at the station had tired out Grace and Alex, and in the end Grace left the note with","The long meeting at the station had tired out Grace and Alex, and in the end David left the note with",Alex,Grace
+W8,"The long meeting at the market had tired out Emma and John, and in the end John left the coin with","The long meeting at the market had tired out Emma and John, and in the end Laura left the coin with",Emma,John
+W8,"The long meeting at the garden had tired out Jack and Sarah, and in the end Sarah left the drink with","The long meeting at the garden had tired out Jack and Sarah, and in the end John left the drink with",Jack,Sarah
