@@ -21,9 +21,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements-rerun.txt --extra-index-url https://download.pytorch.org/whl/cpu
       - run: python -m pytest -q tests
-      - run: python scripts/extract_notebook_evidence.py
-      - name: The published page matches the saved results
-        run: python scripts/build_site.py && git diff --exit-code -- site
+      - name: The published tables and page match the notebook and the saved results
+        run: python scripts/extract_notebook_evidence.py && python scripts/build_site.py && git diff --exit-code -- results site
   experiment:
     # The full experiments take up to an hour, so they only run on demand.
     if: github.event_name == 'workflow_dispatch'
