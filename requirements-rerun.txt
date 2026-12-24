@@ -1,4 +1,4 @@
-# For scripts/rerun.py (plain Hugging Face model, CPU is enough)
+# For everything in scripts/ and tests/ (plain Hugging Face model, CPU is enough)
 torch
 transformers>=5
 numpy
@@ -6,3 +6,4 @@ scipy
 pandas
 matplotlib
 pytest
+reportlab
