@@ -2,7 +2,7 @@
 
 A mechanistic-interpretability study of **GPT-2 Small** on the Indirect Object Identification (IOI) task — e.g. *"When Mary and John went to the store, John gave a drink to ___"* → **Mary**. Using activation patching and ablation, it measures which attention heads and MLP layers the model actually relies on, and checks whether those findings hold up when the prompts change.
 
-📄 **[Read the paper (PDF)](output/pdf/gpt2_ioi_research_paper.pdf)** · [Full report](REPORT.md) · [Results audit](RESULTS.md) · [Notebook](ioi_activation_patching.ipynb)
+🔎 **[Explore the results](https://haiderimran019.github.io/Gpt2-ioi-Mechinterp/)** · 📄 **[Read the paper (PDF)](output/pdf/gpt2_ioi_research_paper.pdf)** · [Full report](REPORT.md) · [Results audit](RESULTS.md) · [Notebook](ioi_activation_patching.ipynb)
 
 ![Per-head activation patching and zero-ablation heatmaps for GPT-2 Small on IOI](results/figures/notebook_figure_01.png)
 
@@ -15,6 +15,10 @@ A mechanistic-interpretability study of **GPT-2 Small** on the Indirect Object I
 - **MLPs matter too:** patching whole MLP outputs has large effects, especially at layer 0 (0.973) and layer 5 (0.224).
 - **It reproduces:** a separate implementation (Hugging Face and PyTorch hooks instead of TransformerLens) gives the same scores to within **0.0005**.
 - **Heads and MLPs are not independent:** in 65 of 144 head and MLP pairs, patching both differs from the sum of patching each, in the same direction on all three prompt sets. Patching **MLP5** already does about a third of what patching L8H6 does.
+
+- **What feeds the strongest head:** path patching shows that L8H6 reads mostly from **L5H5** (21% to 23% of the gap) and **L6H9** (10% to 11%), through its value input. **MLP5** also feeds it directly (about 7%), so part of their overlap is a real route.
+
+![Direct inputs to L8H6, by sender and by query, key and value](results/path_patching/paths_into_L8H6.png)
 
 ![Interaction between the 12 strongest heads and all 12 MLP layers, on three prompt sets](results/rerun/head_mlp_interaction.png)
 
@@ -36,7 +40,7 @@ In plain terms: an intervention temporarily swaps or removes an internal signal 
 ## What this repository does not claim
 
 - No new IOI circuit or novelty is claimed.
-- An interaction shows that two components overlap. It doesn't show the route between them. That needs path patching, which was not run.
+- An interaction shows that two components overlap, not the route between them. Path patching tests routes, and it was run only into the 12 strongest heads. It is not a complete circuit.
 - The re-run uses the same prompts as the notebook, so it checks the code and the library, not new data.
 - Everything here is one model, GPT-2 Small, on short template sentences.
 
@@ -49,6 +53,10 @@ scripts/extract_notebook_evidence.py   extracts the stored evidence; does not ru
 results/                               evidence tables and figures taken from the notebook
 results/rerun/                         independent re-run: every head, MLP, pair and prompt
 scripts/rerun.py                       runs the study again and adds the head-by-MLP test
+results/path_patching/                 every path tested, with intervals and per-prompt values
+scripts/path_patch.py                  path patching into the 12 strongest heads
+scripts/try_prompt.py                  runs the head analysis on a sentence you type
+scripts/build_site.py                  builds the explorer page from the saved results
 tests/                                 checks the patching code on a tiny model
 output/pdf/gpt2_ioi_research_paper.pdf  readable PDF of the current paper draft
 scripts/build_paper_pdf.py              rebuilds the PDF from REPORT.md
@@ -57,6 +65,17 @@ REPORT.md                              full paper draft with methods, results, l
 LOG.md                                 chronological project and audit record
 literature/                            reading notes and literature index
 ```
+
+## Try your own sentence
+
+```bash
+pip install -r requirements-rerun.txt
+```
+```bash
+python scripts/try_prompt.py "When Mary and John went to the store, John gave a drink to" --answer Mary --other John
+```
+
+It prints the model's guesses, builds the corrupted sentence for you, and ranks the heads that carry the answer. The first run downloads GPT-2 Small (about 550 MB). No GPU is needed.
 
 ## Quick audit
 
@@ -71,11 +90,12 @@ This only extracts the notebook's stored outputs. It doesn't download a model.
 ```bash
 pip install -r requirements-rerun.txt
 python scripts/rerun.py
+python scripts/path_patch.py
 python -m pytest tests
 ```
 
-This downloads GPT-2 Small (about 550 MB) and needs no GPU. It took about 50 minutes on a GitHub Actions runner, before a later change that skips unneeded work. `requirements.txt` lists the packages the original notebook used.
+This downloads GPT-2 Small (about 550 MB) and needs no GPU. `rerun.py` took about 50 minutes on a GitHub Actions runner, before a later change that skips unneeded work. `requirements.txt` lists the packages the original notebook used.
 
 ## Paper status
 
-The paper covers the original study, the independent re-run and the head-by-MLP test. The natural next step is path patching from MLP5 into L8H6, to test whether that overlap is a direct route.
+The paper covers the original study, the independent re-run, the head-by-MLP test and path patching. The natural next step is new prompts: every experiment here uses the same three sets of 100 template sentences.

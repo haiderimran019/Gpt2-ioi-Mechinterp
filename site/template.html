@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside GPT-2: who does the work?</title>
+<meta name="description" content="Explore which attention heads GPT-2 Small uses to finish a sentence with the right name, and what feeds them.">
+<style>
+:root{color-scheme:light;--bg:#f7f7f5;--card:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--mid:#efefec;--pos:#1c5cab;--neg:#c23130;--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111;--card:#191919;--ink:#efefef;--ink2:#a3a3a3;--grid:#2c2c2c;--axis:#4a4a4a;--mid:#2b2b2b;--pos:#6da7ec;--neg:#f07a78;--s1:#3987e5;--s2:#d95926;--s3:#199e70}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:40px 16px 64px}h1{font-size:clamp(26px,4.5vw,38px);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:20px;line-height:1.3;margin:0 0 4px}p{margin:0 0 12px;max-width:70ch}.sub{color:var(--ink2);font-size:14.5px}a{color:var(--s1)}
+section{background:var(--card);border:1px solid var(--grid);border-radius:12px;padding:22px;margin-top:18px;min-width:0}
+.task{font-size:18px;margin:18px 0 0;max-width:none}.task b{border-bottom:2px solid var(--s1)}
+.controls{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;margin:14px 0 0;font-size:14px}select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--axis);border-radius:8px;padding:6px 10px;margin-left:6px}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.map{display:grid;gap:2px;margin-top:14px;font-size:11.5px;font-variant-numeric:tabular-nums}.map span{color:var(--ink2);display:grid;place-items:center;min-width:0}.map .l{justify-content:end;padding-right:6px}
+.map button{appearance:none;border:0;border-radius:3px;aspect-ratio:1.25;min-width:0;padding:0;font:inherit;color:var(--ink);cursor:pointer;overflow:hidden}.map button:focus-visible,.map button[aria-pressed=true]{outline:2.5px solid var(--ink);outline-offset:1px;z-index:1}
+.map button:disabled{cursor:default}@media(max-width:560px){.map button,.map .n{font-size:0}.map .n{font-size:10px}}
+.key{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);margin-top:12px}.key i{flex:0 1 180px;height:10px;border-radius:3px;background:linear-gradient(90deg,var(--neg),var(--mid),var(--pos))}
+.big{font-size:40px;line-height:1.1;letter-spacing:-.03em;font-weight:700;margin:4px 0 8px}.big small{font-size:15px;font-weight:400;letter-spacing:0;color:var(--ink2)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 6px;border-bottom:1px solid var(--grid)}th:first-child,td:first-child{text-align:left}th{color:var(--ink2);font-weight:500}
+svg{display:block;width:100%;height:auto;font:12px system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:10px}svg text{fill:var(--ink2)}svg .strong{fill:var(--ink)}svg .go{cursor:pointer;text-decoration:underline;fill:var(--s1)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--ink2);margin-top:12px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.trail{font-size:14px;margin-top:12px;min-height:1.6em}.trail button{appearance:none;background:none;border:0;padding:0;font:inherit;color:var(--s1);cursor:pointer;text-decoration:underline}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:7px 10px;border-radius:8px;opacity:0;z-index:9;max-width:260px;white-space:pre-line}
+footer{color:var(--ink2);font-size:14px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<h1>A handful of GPT-2's 144 attention heads decide who gets the drink</h1>
+<p class="sub">Each part of the model is swapped, one at a time, with its value from a sentence that lacks the clue. If the right answer fades, that part was carrying it. <a href="https://github.com/haiderimran019/Gpt2-ioi-Mechinterp">Code, paper and data</a></p>
+<p class="task">When Mary and John went to the store, John gave a drink to <b>Mary</b></p>
+
+<section><h2>Every head, one at a time</h2><p class="sub">Share of the model's preference for the right name that is lost when the head is swapped. Select a head to see its numbers.</p>
+<div class="controls"><label>Prompts<select id="ds"><option value="D0">Main set</option><option value="D1">Reworded sentence</option><option value="D2">New names and places</option></select></label>
+<label>Method<select id="how"><option value="0">Swap in the corrupted value</option><option value="3">Remove the head</option></select></label></div>
+<div class="two"><div><div class="map" id="heads" role="group" aria-label="Heads by layer"></div><div class="key"><span>Works against</span><i></i><span>Carries the answer</span></div></div><div id="detail" aria-live="polite"></div></div></section>
+
+<section><h2>What feeds a head?</h2><p class="sub">Now only one connection is changed: what the chosen head reads from one earlier part. Select an underlined head to follow the signal back.</p>
+<div class="controls"><label>Head<select id="rec"></select></label></div><div class="trail" id="trail"></div>
+<div class="legend"><span><i style="background:var(--s1)"></i>Main set</span><span><i style="background:var(--s2)"></i>Reworded</span><span><i style="background:var(--s3)"></i>New names</span></div>
+<div id="paths"></div><p class="sub" id="pathnote"></p></section>
+
+<section><h2>Which heads and MLP layers overlap?</h2><p class="sub">Swap a head and an MLP layer together. Red means the pair loses less than the two losses added up, so they share some of the work. Dimmed cells are not statistically clear. The layer 0 column is a ceiling effect: that layer alone removes 97%.</p>
+<div class="map" id="pairs" role="group" aria-label="Overlap between heads and MLP layers"></div><div class="trail" id="pairnote" aria-live="polite"></div></section>
+
+<footer>GPT-2 Small, 100 prompts per set. Lines and brackets are bootstrap 95% intervals. This is one small model on short template sentences, and no new circuit is claimed. The heads found here match the roles in <a href="https://arxiv.org/abs/2211.00593">Wang et al. (2022)</a>.</footer>
+</main>
+<div id="tip" role="status"></div>
+<script>
+const D=/*DATA*/,$=i=>document.getElementById(i),NS="http://www.w3.org/2000/svg",SETS=["D0","D1","D2"],SN={D0:"Main set",D1:"Reworded",D2:"New names"},COL=["var(--s1)","var(--s2)","var(--s3)"];
+const pc=(v,d=1)=>(v<0?"−":"")+Math.abs(v*100).toFixed(d)+"%",el=(p,t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;p.append(e);return e};
+const ROLE={"8|6":"S-inhibition head","8|10":"S-inhibition head","7|9":"S-inhibition head","7|3":"S-inhibition head","5|5":"Induction head","6|9":"Induction head","5|8":"Induction head","5|9":"Induction head","3|0":"Duplicate-token head","0|1":"Duplicate-token head","9|9":"Name mover","10|0":"Name mover","9|6":"Name mover","10|7":"Negative name mover","11|10":"Negative name mover"};
+const tip=$("tip"),show=(e,t)=>{tip.textContent=t;tip.style.opacity=1;const r=tip.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(e.clientX+14,innerWidth-r.width-8))+"px";tip.style.top=(e.clientY+r.height+24>innerHeight?e.clientY-r.height-12:e.clientY+16)+"px"},hide=()=>tip.style.opacity=0;
+const fill=(v,m)=>`color-mix(in srgb, var(${v<0?"--neg":"--pos"}) ${Math.round(Math.min(1,Math.abs(v)/m)*72)}%, var(--mid))`;
+const id=k=>"L"+k.replace("|","H"),cell=(p,text)=>{const s=document.createElement("span");s.textContent=text;p.append(s);return s};
+let sel="8|6",rec="L8H6",trail=["L8H6"],pair=null;
+
+function heads(){const g=$("heads"),ds=$("ds").value,how=+$("how").value;g.style.gridTemplateColumns="34px repeat(12,minmax(0,1fr))";g.replaceChildren();cell(g,"");
+ for(let h=0;h<12;h++)cell(g,h).className="n";
+ for(let l=0;l<12;l++){cell(g,"L"+l).className="l";for(let h=0;h<12;h++){const k=l+"|"+h,v=D.heads[ds][k][how],b=document.createElement("button");b.style.background=fill(v,.4);b.textContent=Math.abs(v)>=.05?Math.round(v*100):"";b.setAttribute("aria-label",`${id(k)}, ${pc(v)}`);b.setAttribute("aria-pressed",k===sel);
+  b.onclick=()=>{sel=k;heads();detail();if(D.receivers.includes(id(k)))go(id(k),true);g.querySelector("[aria-pressed=true]").focus()};b.onpointermove=e=>show(e,`${id(k)}: ${pc(v)}`+(ROLE[k]?"\n"+ROLE[k]:""));b.onpointerleave=hide;g.append(b)}}}
+function detail(){const d=$("detail"),v=D.heads[$("ds").value][sel],how=+$("how").value;d.replaceChildren();
+ const h=document.createElement("h2");h.style.marginTop="14px";h.textContent=id(sel)+(ROLE[sel]?`: ${ROLE[sel][0]==="S"?ROLE[sel]:ROLE[sel].toLowerCase()}`:"");const b=document.createElement("div");b.className="big";b.innerHTML=`${pc(v[how])} <small>of the preference</small>`;
+ const p=document.createElement("p");p.className="sub";p.textContent=v[0]<-.02?"Swapping this head makes the right answer stronger, so it normally holds the answer back.":v[0]<.02?"Swapping this head barely changes the answer.":"Swapping this head weakens the right answer.";
+ const t=document.createElement("table");t.innerHTML="<tr><th>Prompts</th><th>Swapped</th><th>95% interval</th><th>Removed</th></tr>"+SETS.map(s=>{const x=D.heads[s][sel];return`<tr><td>${SN[s]}</td><td>${pc(x[0])}</td><td>${pc(x[1])} to ${pc(x[2])}</td><td>${pc(x[3])}</td></tr>`}).join("");d.append(h,b,p,t)}
+
+function go(r,fresh){rec=r;const i=trail.indexOf(r);trail=fresh?[r]:i>=0?trail.slice(0,i+1):[...trail,r];$("rec").value=r;drawPaths()}
+function drawPaths(){const t=$("trail"),box=$("paths");t.replaceChildren();trail.forEach((r,i)=>{if(i)t.append(" reads from ");if(i<trail.length-1){const b=document.createElement("button");b.textContent=r;b.onclick=()=>go(r);t.append(b)}else t.append(r)});
+ const list=Object.keys(D.paths.D0).filter(k=>k.startsWith(rec+"|")).map(k=>k.split("|")[1]).sort((a,b)=>Math.abs(D.paths.D0[rec+"|"+b][0])-Math.abs(D.paths.D0[rec+"|"+a][0]));
+ const W=Math.max(340,Math.min(1000,box.clientWidth||900)),row=30,L=82,R=16,B=40,H=list.length*row+B+6,all=list.flatMap(s=>SETS.map(d=>D.paths[d][rec+"|"+s])),lo=Math.min(0,...all.map(v=>v[1])),hi=Math.max(.05,...all.map(v=>v[2])),X=v=>L+(v-lo)/(hi-lo)*(W-L-R),s=document.createElementNS(NS,"svg");
+ s.setAttribute("viewBox",`0 0 ${W} ${H}`);s.setAttribute("role","img");s.setAttribute("aria-label",`Strongest direct inputs to ${rec}`);box.replaceChildren(s);
+ const step=[.02,.05,.1,.2].find(x=>(hi-lo)/x<=W/90)||.2;for(let v=Math.ceil(lo/step)*step;v<=hi+1e-9;v+=step){el(s,"line",{x1:X(v),x2:X(v),y1:0,y2:H-B,stroke:Math.abs(v)<1e-9?"var(--axis)":"var(--grid)"});el(s,"text",{x:X(v),y:H-B+16,"text-anchor":"middle"},pc(v,0))}
+ el(s,"text",{x:(L+W-R)/2,y:H-4,"text-anchor":"middle"},"Share of the preference carried by this one connection");
+ list.forEach((n,i)=>{const y=i*row+row/2+2,on=D.receivers.includes(n),x=el(s,"text",{x:L-10,y:y+4,"text-anchor":"end",class:on?"go":"strong"},n);
+  if(on){x.setAttribute("tabindex",0);x.setAttribute("role","button");x.setAttribute("aria-label","Follow the signal back to "+n);x.onclick=()=>go(n);x.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go(n)}}}
+  SETS.forEach((d,j)=>{const v=D.paths[d][rec+"|"+n],yy=y+(j-1)*7;el(s,"line",{x1:X(v[1]),x2:X(v[2]),y1:yy,y2:yy,stroke:COL[j],"stroke-width":2,"stroke-linecap":"round",opacity:.55});el(s,"circle",{cx:X(v[0]),cy:yy,r:3.8,fill:COL[j]})});
+  const q=rec==="L8H6"?"\nMain set by input: "+["q","k","v"].map((c,z)=>["query ","key ","value "][z]+pc(D.split.D0[n+"|"+c][0])).join(", "):"",hit=el(s,"rect",{x:L,y:y-row/2,width:W-L-R,height:row,fill:"transparent"});hit.onpointermove=e=>show(e,`${n} into ${rec}\n`+SETS.map(d=>`${SN[d]}: ${pc(D.paths[d][rec+"|"+n][0])}`).join("\n")+q);hit.onpointerleave=hide});
+ const S=D.summary,m=S.MLP5_to_L8H6_direct_path.qkv,f=o=>SETS.map(d=>o[d][0]),rg=a=>{const l=(Math.min(...a)*100).toFixed(0),h=(Math.max(...a)*100).toFixed(0);return l===h?`about ${l}%`:`${l} to ${h}%`};
+ $("pathnote").textContent=rec==="L8H6"?`L8H6 reads mostly from L5H5 and L6H9. MLP5 also feeds it directly (${rg(f(m))}). Swapping MLP5 costs ${rg(f(S.MLP5_total_effect))}, or ${rg(f(S.MLP5_effect_with_L8H6_held_clean))} if L8H6 is held at its normal value, so a little under half of MLP5's effect depends on L8H6.`:"The 12 strongest inputs, ranked on the main set."}
+
+function pairs(){const g=$("pairs"),ds=$("ds").value;g.style.gridTemplateColumns="50px repeat(12,minmax(0,1fr))";g.replaceChildren();cell(g,"");for(let m=0;m<12;m++)cell(g,m).className="n";
+ D.receivers.forEach(r=>{cell(g,r).className="l";for(let m=0;m<12;m++){const k=r+"|"+m,v=D.pairs[ds][k],b=document.createElement("button");b.style.background=fill(v[0],.15);b.style.aspectRatio=2;if(v[3]>=.05)b.style.opacity=.4;b.textContent=v[3]<.05&&Math.abs(v[0])>=.02?Math.round(v[0]*100):"";b.setAttribute("aria-label",`${r} and MLP${m}, ${pc(v[0])}`);b.setAttribute("aria-pressed",k===pair);
+  b.onclick=()=>{pair=k;pairs();g.querySelector("[aria-pressed=true]").focus()};b.onpointermove=e=>show(e,`${r} and MLP${m}: ${pc(v[0])}`);b.onpointerleave=hide;g.append(b)}});
+ if(pair){const [r,m]=pair.split("|");$("pairnote").textContent=`${r} and MLP${m}: `+SETS.map(d=>{const v=D.pairs[d][pair];return`${SN[d].toLowerCase()} ${pc(v[0])} (${pc(v[1])} to ${pc(v[2])}${v[3]<.05?"":", not clear"})`}).join(" · ")}else $("pairnote").textContent="Columns are MLP layers. Select a cell for all three prompt sets."}
+D.receivers.forEach(r=>$("rec").add(new Option(r,r)));$("rec").onchange=e=>go(e.target.value,true);$("ds").onchange=()=>{heads();detail();pairs()};$("how").onchange=()=>{heads();detail()};
+let w=innerWidth;addEventListener("resize",()=>{if(innerWidth!==w){w=innerWidth;drawPaths()}});heads();detail();go("L8H6",true);pairs();
+</script>
+</body>
+</html>

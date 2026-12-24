@@ -29,10 +29,16 @@ Actions completed:
 - Ran the head-by-MLP factorial test that the paper had listed as future work, and added the results to the paper.
 - After that run, changed the script to compute only the last position's output. A check with a randomly initialised model gave identical values. The committed results come from the version before this change.
 
+## Path patching, 24 December 2026
+
+- Added `scripts/path_patch.py` with tests, and ran it on GitHub Actions (CPU, PyTorch 2.16.0, Transformers 5.27.1).
+- MLP5 feeds L8H6 directly with about 7% of the gap. L5H5 is the largest input, at 21% to 23%.
+- Added the result to the paper as Section 5.9, an explorer page, and a script for trying other sentences.
+
 ## Reproducibility status
 
 **Reproduced.** The notebook's raw tensors and original runtime are not in this repository. The re-run is separate, saves every per-prompt result, and does not overwrite the stored notebook evidence.
 
 ## Paper status
 
-The paper and its PDF include the re-run and the factorial test. Path patching has not been done, and no new circuit is claimed.
+The paper and its PDF include the re-run, the factorial test and path patching. No new circuit is claimed.

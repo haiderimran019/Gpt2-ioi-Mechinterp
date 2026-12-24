@@ -4,29 +4,41 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      script:
+        description: Which experiment to run
+        type: choice
+        options: [path_patch, rerun, try_prompt]
+        default: path_patch
 permissions:
   contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -r requirements-rerun.txt --extra-index-url https://download.pytorch.org/whl/cpu
       - run: python -m pytest -q tests
       - run: python scripts/extract_notebook_evidence.py
+      - name: The published page matches the saved results
+        run: python scripts/build_site.py && git diff --exit-code -- site
   experiment:
-    # The full experiment takes up to an hour, so it only runs on demand.
+    # The full experiments take up to an hour, so they only run on demand.
     if: github.event_name == 'workflow_dispatch'
     needs: test
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -r requirements-rerun.txt --extra-index-url https://download.pytorch.org/whl/cpu
-      - run: python scripts/rerun.py --out rerun
-      - uses: actions/upload-artifact@v4
-        with: {name: rerun, path: rerun}
+      - if: inputs.script == 'try_prompt'
+        run: python scripts/try_prompt.py "When Mary and John went to the store, John gave a drink to" --answer Mary --other John
+      - if: inputs.script != 'try_prompt'
+        run: python scripts/${{ inputs.script }}.py --out out
+      - if: inputs.script != 'try_prompt'
+        uses: actions/upload-artifact@v7
+        with: {name: "${{ inputs.script }}", path: out}
