@@ -16,7 +16,7 @@ Large language models often produce correct answers without showing us how they 
 
 The original notebook evaluated one main prompt set with 100 examples and two held out prompt sets. The first held out set changed the wording. The second used different names, places, and objects. The notebook reported a clean logit difference of 3.60 on the main set and 100 percent pairwise accuracy. Corrupted activation patching ranked L8H6 as the strongest head, with a score of 0.379 and a bootstrap 95 percent interval from 0.350 to 0.409. The ranking was similar on the held out wording set, with Spearman correlation 0.933 and ten of ten top heads shared. It was also similar on the held out vocabulary set, with correlation 0.912 and ten of ten top heads shared.
 
-The notebook also tested complete MLP outputs. MLP layer 0 and MLP layer 5 had large effects under these interventions. An independent run with a different library reproduced the stored head scores to within 0.0005. It also added a factorial experiment that patched the twelve strongest heads and all twelve MLP layers separately and together. In 65 of 144 pairs the joint effect differed from the sum of the separate effects, in the same direction on all three prompt sets. The clearest case away from MLP0 is L8H6 with MLP5, where the overlap is about a third of the L8H6 effect. This is evidence of interaction, not of a route, because path patching was not performed. The paper does not claim a new circuit.
+The notebook also tested complete MLP outputs. MLP layer 0 and MLP layer 5 had large effects under these interventions. An independent run with a different library reproduced the stored head scores to within 0.0005. It also added a factorial experiment that patched the twelve strongest heads and all twelve MLP layers separately and together. In 65 of 144 pairs the joint effect differed from the sum of the separate effects, in the same direction on all three prompt sets. The clearest case away from MLP0 is L8H6 with MLP5, where the overlap is about a third of the L8H6 effect. Path patching then showed that part of this overlap is a direct route. MLP5 feeds L8H6 directly with about 7 percent of the gap, while the induction head L5H5 is its largest input at 21 to 23 percent. The paper does not claim a new circuit.
 
 The top ten heads also line up with roles described in the published IOI circuit work. L8H6, L8H10, L7H9, and L7H3 are commonly described as S inhibition heads. L5H5 and L6H9 are induction related heads, L3H0 is a duplicate token head, and L9H9 and L10H0 are name mover heads. This is a comparison with a published circuit, not a new circuit discovery. The notebook also recorded negative patching scores for L10H7 at negative 0.483 and L11H10 at negative 0.251. In this metric, those scores mean that patching the head increased the clean IO over subject gap. This sign is consistent with negative name mover behavior, but the stored run did not reproduce the full causal analysis from the published work.
 
@@ -224,6 +224,26 @@ Pairs with MLP0 have the largest values, such as -0.365 for L8H6, but they say l
 
 The L8H6 and MLP5 overlap is about a third of the L8H6 effect of 0.379. When MLP5 carries the corrupted signal, part of what patching L8H6 would do has already happened.
 
+### 5.9 Path patching
+
+Path patching tests a route instead of an overlap. For a sender and a receiver head in a later layer, only what the receiver reads from that sender is replaced with its corrupted value. Everything between the two stays clean. The receiver's new output is then placed in the clean run, and later layers respond. Every earlier head, MLP and the embedding was tested as a sender into each of the twelve strongest heads, 1,013 paths in total. The test used the same prompts as before, a t test on each path, and Holm correction within each prompt set.
+
+Two checks have an exact answer. Changing all senders at once must equal patching the whole head, and it did to within 0.00004 logits. The hand written forward pass also matched the library to within 0.00004.
+
+| Path into L8H6 | D0 | D1 | D2 |
+| --- | --- | --- | --- |
+| L5H5 | 0.210 | 0.220 | 0.227 |
+| L6H9 | 0.111 | 0.109 | 0.099 |
+| MLP5 | 0.073 | 0.066 | 0.066 |
+| L3H0 | 0.055 | 0.048 | 0.048 |
+| MLP3 | -0.029 | -0.025 | -0.022 |
+
+MLP5 does feed L8H6 directly. The path carries about 7 percent of the gap (D0 bootstrap 95% CI 0.063 to 0.083), through the value and key inputs and not the query. It is not the main input. L5H5 carries about three times as much, almost all of it through the value input.
+
+Holding L8H6 at its clean output while MLP5 is patched shows how much of MLP5's effect depends on L8H6. The effect falls from 0.224 to 0.121 on D0, from 0.231 to 0.130 on D1, and from 0.235 to 0.130 on D2. So a little under half of it needs L8H6. The direct path is smaller than that difference, which suggests MLP5 also reaches L8H6 through components in between.
+
+Further along, L8H6 feeds the name mover heads L9H9 (0.124, 0.101 and 0.083) and L10H0 (0.072, 0.085 and 0.074) directly. Of the 1,013 paths, 290 were significant with the same sign on all three sets. Most of these are very small.
+
 ## 6. Discussion
 
 ### 6.1 What the results mean in simple terms
@@ -240,13 +260,13 @@ The MLP finding is a useful starting point for a stronger follow up study. A beg
 
 The factorial intervention in Section 5.8 tests this. For one selected head and one selected MLP, measure four conditions on the same prompts. The first condition leaves both components unchanged. The second intervenes on the head only. The third intervenes on the MLP only. The fourth intervenes on both. The combined effect can then be compared with the sum of the two separate effects.
 
-The combined effect was reliably smaller than the sum for L8H6 and MLP5. MLP5 comes before layer 8, so any influence between them must run from MLP5 to L8H6. That fits a picture in which L8H6 reads something MLP5 helped to write. It is not proof. Overlap can also come from layer normalisation, from self repair by other heads [3], or from both components feeding the same later heads. Path patching from MLP5 into L8H6 would separate these explanations.
+The combined effect was reliably smaller than the sum for L8H6 and MLP5. MLP5 comes before layer 8, so any influence between them must run from MLP5 to L8H6. That fits a picture in which L8H6 reads something MLP5 helped to write. It is not proof. Overlap can also come from layer normalisation, from self repair by other heads [3], or from both components feeding the same later heads. Section 5.9 separates these explanations. A direct route exists and carries about 7 percent of the gap. It explains part of the overlap, and the rest runs through other components.
 
 ### 6.3 Relationship to prior IOI research
 
 The result is consistent with the broader picture from Wang et al. [1], where multiple heads with different roles contribute to IOI. The present top ten can be mapped cautiously onto that published picture: L8H6, L8H10, L7H9, and L7H3 match the S inhibition group; L5H5 and L6H9 match induction related support; L3H0 matches duplicate token detection; and L9H9 and L10H0 match name mover roles. The negative scores for L10H7 and L11H10 also agree in sign with the published negative name mover group. This is a role comparison, not a replacement for the published circuit analysis. Wang and colleagues used a wider set of causal tests and evaluated their explanation using faithfulness, completeness, and minimality.
 
-The result also fits the warning from ACDC [2] and related work [3, 4]. Finding components with large marginal effects is an important step, but a circuit explanation requires studying connections and interactions. The current project has completed the component ranking stage and a first interaction test. It has not studied connections directly.
+The result also fits the warning from ACDC [2] and related work [3, 4]. Finding components with large marginal effects is an important step, but a circuit explanation requires studying connections and interactions. The current project has completed the component ranking stage and a first interaction test. Section 5.9 studies direct connections into twelve heads. The strong paths from induction heads into S inhibition heads, mostly through values, and from S inhibition heads into name movers agree with the published circuit. Edges between other components have not been tested.
 
 ## 7. Limitations
 
@@ -272,7 +292,7 @@ The stored notebook gives bootstrap intervals for several D0 head scores, and th
 
 ### 7.6 Interaction is not a path
 
-The factorial experiment shows that some heads and MLP layers overlap. It does not show that information travels from one to the other. Path patching was not run. The interaction is also measured only for replacement with corrupted activations, and other interventions could give different values.
+The factorial experiment shows that some heads and MLP layers overlap. It does not show that information travels from one to the other. Path patching tests that, but only for direct connections into the twelve strongest heads. The receivers were chosen on D0. The interaction is also measured only for replacement with corrupted activations, and other interventions could give different values.
 
 ### 7.7 Historical documentation errors
 
@@ -282,15 +302,15 @@ The original repository contained conflicting prose about the D2 correlation and
 
 The original notebook remains the historical source. The manifest in `configs/executed_notebook_manifest.json` records the model, data splits, metric, interventions, and known evidence limits. The extractor script creates `results/executed_notebook_evidence.json`, `results/baseline_summary.csv`, and `results/head_patching_summary.csv`. It also extracts the four figures embedded in the notebook.
 
-The independent run is in `scripts/rerun.py`, with tests in `tests`. Its results are in `results/rerun`, including every prompt level logit difference. The generated PDF is stored at `output/pdf/gpt2_ioi_research_paper.pdf` and is built from this report by `scripts/build_paper_pdf.py`.
+The independent run is in `scripts/rerun.py`, with tests in `tests`. Its results are in `results/rerun`, including every prompt level logit difference. Path patching is in `scripts/path_patch.py`, with results in `results/path_patching`. The generated PDF is stored at `output/pdf/gpt2_ioi_research_paper.pdf` and is built from this report by `scripts/build_paper_pdf.py`.
 
 ## 9. Conclusion
 
 This project provides a clear and limited result. In GPT 2 Small on the IOI task, corrupted activation patching produced a stable attention head ranking across one held out wording template and one held out vocabulary set. The main D0 result identified L8H6 as the strongest head, and the top ten overlap was complete in both held out comparisons. A separate implementation gave the same scores.
 
-The experiment also showed that whole MLP interventions can strongly affect the same metric. The factorial experiment then showed that heads and MLP layers often overlap instead of adding up, most clearly for L8H6 and MLP5. The contribution of this paper is a documented replication, a check of how stable its ranking is, and a first measurement of those interactions.
+The experiment also showed that whole MLP interventions can strongly affect the same metric. The factorial experiment then showed that heads and MLP layers often overlap instead of adding up, most clearly for L8H6 and MLP5. Path patching showed that MLP5 feeds L8H6 directly, but that L8H6 reads mainly from the induction heads L5H5 and L6H9. The contribution of this paper is a documented replication, a check of how stable its ranking is, and a measurement of those interactions and routes.
 
-The next experiment is path patching from MLP5 into L8H6. It would show whether their overlap is a direct route or a side effect of something both share.
+The next experiment is to repeat the path analysis on new prompts with more varied wording. Every experiment here uses the same three sets of template sentences.
 
 ## Acknowledgements and credit
 
