@@ -32,6 +32,8 @@ def build(tok, prompt: str, answer: str, other: str, third: str | None = None) -
         if one(n) is None:
             raise SystemExit(f"GPT-2 splits {n} into several tokens. Pick a more common English first name.")
     third = third or next(n for n in NAMES if one(n) is not None and not re.search(rf"\b{n}\b", prompt))
+    if re.search(rf"\b{re.escape(third)}\b", prompt):
+        raise SystemExit(f"{third} is already in the sentence. The third name must be a new one.")
     last = list(re.finditer(rf"\b{re.escape(other)}\b", prompt))[-1]
     corrupted = prompt[:last.start()] + third + prompt[last.end():]
     a, b = ([tok.bos_token_id] + tok.encode(t) for t in (prompt, corrupted))

@@ -31,7 +31,8 @@ def test_only_the_last_mention_is_swapped():
 
 @pytest.mark.parametrize("answer, other, third, message", [
     ("Anna", "John", None, "does not mention Anna"),
-    ("Mary", "John", "Zebulon", "changes the number of tokens")])
+    ("Mary", "John", "Zebulon", "changes the number of tokens"),
+    ("Mary", "John", "Mary", "already in the sentence")])
 def test_unusable_sentences_are_refused(answer, other, third, message):
     with pytest.raises(SystemExit, match=message):
         T.build(Words(), S, answer, other, third)
