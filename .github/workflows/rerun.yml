@@ -8,7 +8,7 @@ on:
       script:
         description: Which experiment to run
         type: choice
-        options: [path_patch, rerun]
+        options: [path_patch, rerun, try_prompt]
         default: path_patch
 permissions:
   contents: read
@@ -35,6 +35,10 @@ jobs:
       - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -r requirements-rerun.txt --extra-index-url https://download.pytorch.org/whl/cpu
-      - run: python scripts/${{ inputs.script }}.py --out out
-      - uses: actions/upload-artifact@v7
+      - if: inputs.script == 'try_prompt'
+        run: python scripts/try_prompt.py "When Mary and John went to the store, John gave a drink to" --answer Mary --other John
+      - if: inputs.script != 'try_prompt'
+        run: python scripts/${{ inputs.script }}.py --out out
+      - if: inputs.script != 'try_prompt'
+        uses: actions/upload-artifact@v7
         with: {name: "${{ inputs.script }}", path: out}
