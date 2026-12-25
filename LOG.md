@@ -35,10 +35,25 @@ Actions completed:
 - MLP5 feeds L8H6 directly with about 7% of the gap. L5H5 is the largest input, at 21% to 23%.
 - Added the result to the paper as Section 5.9, an explorer page, and a script for trying other sentences.
 
+## New wording, 24 December 2026
+
+- Added `scripts/new_prompts.py` with tests: eight new sentence structures and one control, 100 prompts each. The rule for "the ranking holds" was committed (58d2654) before the run.
+- Ran it on GitHub Actions (run 51529397223, 34 minutes, CPU, PyTorch 2.16.0, Transformers 5.27.1).
+- The ranking did not hold. GPT-2 could do the task on seven of the eight wordings, five of those kept at least 8 of the top 10 heads, and none reached a rank correlation of 0.8. The control reached 0.97.
+- After seeing this, split the correlation into the 30 strongest heads and the other 114. The disagreement is mostly in the weak heads. The file is named `after_the_fact.csv` for that reason.
+- Added the result to the paper as Section 5.10 and to the explorer page.
+
+## Clean-up, 24 December 2026
+
+- `scripts/extract_notebook_evidence.py` rewrote `results/README.md` and deleted the notes added by hand. It no longer touches that file, and the tests on GitHub now check that running it changes nothing.
+- Moved the notebook manifest from `configs/` to `results/`, and corrected its claims that no re-run or factorial test existed.
+- Shortened `README.md` and `RESULTS.md`, which repeated the paper, and moved the reproduction notes to `docs/reproduce.md`.
+- Corrected the first author of reference 5 in the paper (Catherine Olsson).
+
 ## Reproducibility status
 
 **Reproduced.** The notebook's raw tensors and original runtime are not in this repository. The re-run is separate, saves every per-prompt result, and does not overwrite the stored notebook evidence.
 
 ## Paper status
 
-The paper and its PDF include the re-run, the factorial test and path patching. No new circuit is claimed.
+The paper and its PDF include the re-run, the factorial test, path patching and the new wording. No new circuit is claimed.

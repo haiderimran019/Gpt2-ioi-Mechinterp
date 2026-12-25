@@ -1,0 +1,39 @@
+{
+  "prompts_per_dataset": 100,
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1",
+  "machine": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "rule": {
+    "min_accuracy": 0.9,
+    "min_gap": 1.0,
+    "min_top10_shared": 8,
+    "min_spearman": 0.8,
+    "min_testable": 6
+  },
+  "templates": {
+    "C0": "When {first} and {second} went to the {p}, {subj} gave a {o} to",
+    "W1": "Then {first} and {second} had a long argument, and afterwards {subj} said to",
+    "W2": "Yesterday {first} and {second} were working at the {p}. Later {subj} decided to give a {o} to",
+    "W3": "While {first} was waiting at the {p}, {second} walked in. After a minute {subj} offered a {o} to",
+    "W4": "The {o} was found at the {p} by {first} and {second}, so {subj} handed it to",
+    "W5": "Earlier today {first} and {second} met at the {p}. It was cold, the rain had not stopped, and nobody else was there. Before leaving, {subj} lent a {o} to",
+    "W6": "I think {first} and {second} are at the {p} because {subj} wanted to buy a {o} for",
+    "W7": "Question: {first} and {second} were at the {p} and {subj} gave a {o} to someone. Who was it? Answer:",
+    "W8": "The long meeting at the {p} had tired out {first} and {second}, and in the end {subj} left the {o} with"
+  },
+  "seeds": {
+    "C0": 100,
+    "W1": 101,
+    "W2": 102,
+    "W3": 103,
+    "W4": 104,
+    "W5": 105,
+    "W6": 106,
+    "W7": 107,
+    "W8": 108
+  },
+  "testable": 7,
+  "holds": 0,
+  "best_head_first": 3,
+  "ranking_holds_on_new_wording": "no"
+}

@@ -68,11 +68,6 @@ def main() -> None:
                 image_count += 1
                 if isinstance(png, list): png = "".join(png)
                 (figures / f"notebook_figure_{image_count:02d}.png").write_bytes(base64.b64decode(png))
-    (RESULTS / "README.md").write_text(
-        f"# Stored execution evidence\n\nGenerated from `{NOTEBOOK.name}` without rerunning GPT-2. "
-        f"It contains {image_count} figures embedded in the original notebook, plus checked printed summaries. "
-        "See `../REPORT.md` for interpretation and limitations.\n"
-    )
     print(f"Wrote evidence tables and {image_count} embedded notebook figures to {RESULTS.relative_to(ROOT)}")
 
 if __name__ == "__main__":

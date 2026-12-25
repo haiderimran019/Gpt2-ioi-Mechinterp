@@ -88,3 +88,14 @@ def test_full_sweep_shapes(p, d):
     r = R.sweep(p, d)
     assert r["head_patch"].shape == (3, 4, 12) and r["mlp_zero"].shape == (3, 12)
     assert R.factorial(p, d, [(0, 1), (2, 2)]).shape == (2, 3, 12)
+
+
+def test_published_head_table_follows_from_the_saved_per_prompt_values():
+    import pandas as pd
+    saved = np.load(R.ROOT / "results" / "rerun" / "per_prompt_logit_differences.npz")
+    table = pd.read_csv(R.ROOT / "results" / "rerun" / "heads.csv")
+    boots = np.random.default_rng(0).integers(0, 100, (2000, 100))
+    for k, t in table.groupby("dataset"):
+        r = {n: saved[f"{k}_{n}"].astype(float) for n in ("clean", "corrupt", "head_patch")}
+        lo, hi = np.quantile(R.resampled_heads(r, boots), [0.025, 0.975], axis=0)
+        np.testing.assert_allclose(t[["patch", "ci_low", "ci_high"]], np.stack([R.drop(r, r["head_patch"]), lo, hi], -1).reshape(-1, 3), atol=6e-5)
